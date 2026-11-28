@@ -73,6 +73,9 @@ h1,h2,h3,p{margin:0}
 .input{padding:0 12px}
 .select:hover,.input:hover,.icon-btn:hover,.btn:hover{border-color:var(--line-3)}
 .icon-btn{width:38px;flex:none;display:inline-grid;place-items:center;cursor:pointer;padding:0}
+.language-control{position:relative}
+.language-control:focus-within{outline:2px solid var(--home-ink);outline-offset:2px}
+#langSelect{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
 .btn{display:inline-flex;align-items:center;gap:6px;padding:0 14px;font-weight:600;font-size:13.5px;cursor:pointer;text-decoration:none}
 .btn:hover{background:var(--surface-2)}
 #weekSelect{width:auto;min-width:170px}
@@ -87,8 +90,7 @@ h1,h2,h3,p{margin:0}
 @media(min-width:861px){.site-header{position:sticky;top:0}}
 @media(max-width:860px){
   .controls{flex:1 1 100%;flex-wrap:wrap}
-  #weekSelect{flex:1 1 0;width:auto}
-  #langSelect{display:none}
+  #weekSelect{flex:1 1 0;width:auto;min-width:0}
   .search{flex:1 1 100%;order:3}
   .search .input{width:100%}
   .results{left:0;right:0;width:auto}
@@ -400,7 +402,7 @@ footer .langs button[aria-current=true]{color:var(--text);text-decoration:underl
       <div id="searchResults" class="results" hidden></div>
     </div>
     <label class="sr-only" for="langSelect" data-i18n="language">Language</label>
-    <select id="langSelect" class="select" data-i18n-aria="language"></select>
+    <div class="icon-btn language-control"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><select id="langSelect" data-i18n-aria="language"></select></div>
     <button id="themeToggle" class="icon-btn" type="button"></button>
     <button id="copyLink" class="icon-btn" type="button" data-i18n-aria="copy_link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></button>
   </div>
@@ -462,7 +464,7 @@ const MOON='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="
 function theme(){const light=document.documentElement.dataset.theme==='light';$('#themeToggle').innerHTML=light?MOON:SUN;$('#themeToggle').setAttribute('aria-label',t(light?'theme_dark':'theme_light'));$('#themeToggle').title=t(light?'theme_dark':'theme_light');$('meta[name="theme-color"]').content=light?'#f4f4f2':'#000000'}
 function measureHeader(){for(const [sel,key] of [['#siteHeader','--header-h'],['.tabs-bar','--tabs-h']]){const h=$(sel)?.offsetHeight;if(h)document.documentElement.style.setProperty(key,h+'px')}}
 function chrome(){
-  document.documentElement.lang=lang;i18n();theme();$('#langSelect').value=lang;
+  document.documentElement.lang=lang;i18n();theme();$('#langSelect').value=lang;$('#langSelect').title=t('language');
   $('#weekSelect').innerHTML=manifest.slice().reverse().map(w=>`<option value="${esc(w.id)}" title="${esc(date(w.id))} · vs ${esc(team(w.opponent))}">${esc(w.id)} [${esc(w.opponent?.tag||'')}]</option>`).join('');
   $('#weekSelect').value=state.week||'';
   $('#viewTabs').innerHTML=VIEWS.map(v=>`<button type="button" class="tab" id="tab-${v}" role="tab" aria-controls="view" aria-selected="${v===state.view}" tabindex="${v===state.view?0:-1}" data-view="${v}">${esc(viewLabel(v))}</button>`).join('');
@@ -742,7 +744,7 @@ async function trends(token){if(manifest.length<2){$('#view').innerHTML=`<div cl
 function stages(){return `<div class="grid two">${(window.VS_STAGES?.stages||[]).map(s=>`<section class="card stage-card"><div class="eyebrow">${esc(day(s.day_code))} · ${esc(winsLabel(s.wins_awarded))}</div><h2 class="stage-name">${esc(t('stage_'+s.day_index))}</h2><p class="muted small">${esc(t('stage_desc_'+s.day_index))}</p><ul lang="en">${s.activities.map(a=>`<li>${esc(a)}</li>`).join('')}</ul></section>`).join('')}</div>`}
 function exportCard(snapshots){const datasets=[...BOARDS,'members'].map(d=>({d,label:d==='members'?t('members'):day(d),len:(d==='members'?data.members:data.boards[d])?.length})).filter(x=>x.len);
   const rows=datasets.map(({d,label,len})=>`<li><div><strong>${esc(label)}</strong> <span class="small dim">· ${esc(t('rows'))}: ${n(len)}</span></div><div class="actions">${['csv','json'].map(format=>{const action=esc(`${t('download_'+format)} · ${label}`);return `<button type="button" class="btn" data-download="${d}" data-format="${format}" aria-label="${action}" title="${action}">${format.toUpperCase()}</button>`}).join('')}</div></li>`).join('');
-  return `<section class="card"><div class="card-h"><h2>${esc(t('downloads'))}</h2>${Object.values(snapshots).some(s=>s?.source==='screenshots')?`<a class="small" href="https://github.com/${SITE.repo}/tree/main/data/weeks/${encodeURIComponent(state.week)}/screenshots" target="_blank" rel="noopener">${esc(t('screenshots'))} ↗</a>`:''}</div>${rows?`<ul class="exports" role="list">${rows}</ul>`:`<p class="muted">${esc(t('not_captured_short'))}</p>`}</section>`}
+  return `<section class="card"><div class="card-h"><h2>${esc(t('downloads'))}</h2>${Object.values(snapshots).some(s=>s?.source==='screenshots')?`<a class="small" href="https://github.com/${SITE.repo}/tree/main/../../data/weeks/${encodeURIComponent(state.week)}/screenshots" target="_blank" rel="noopener">${esc(t('screenshots'))} ↗</a>`:''}</div>${rows?`<ul class="exports" role="list">${rows}</ul>`:`<p class="muted">${esc(t('not_captured_short'))}</p>`}</section>`}
 function dataView(){const s=data.summary,integrity=s.integrity||{},checks=integrity.checksum,snapshots=s.snapshots||{},derived=derivedWeek(data),issues=integrity.checksum_issues||[];
   const snapRows=BOARDS.map(d=>{const snap=snapshots[d],label=esc(day(d));if(d==='week'&&derived)return `<tr><td>${label}</td><td colspan="3">${esc(t('derived_board'))}</td></tr>`;if(!snap?.at)return `<tr><td>${label}</td><td colspan="3">${data.boards[d]?.length?'—':esc(t('not_captured_short'))}</td></tr>`;
     const srcKey='source_'+String(snap.source||'').replace(/\s+/g,'_'),srcLabel=window.I18N?.[lang]?.[srcKey]?t(srcKey):(snap.source||'—');return `<tr><td>${label}</td><td title="${esc(timeLocal(snap.at))}">${esc(`${snap.approximate?'≈ ':''}${capture(snap.at)}`)}</td><td>${esc(srcLabel)}</td><td>${esc(t(snap.approximate?'yes':'no'))}</td></tr>`}).join('');

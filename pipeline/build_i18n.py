@@ -517,6 +517,7 @@ stage_5_short|Full Military Prep|Prépa militaire complète|Полная вое�
 achievements|Achievements|Succès|Достижения|Başarımlar|Osiągnięcia|Logros|Conquistas|Erfolge|업적|成就
 achievements_sub|Award types: {n} · Recipients: {m}|Types de récompenses : {n} · Lauréats : {m}|Видов наград: {n} · Получателей: {m}|Ödül türü: {n} · Ödül alan: {m}|Typy nagród: {n} · Laureaci: {m}|Tipos de premio: {n} · Premiados: {m}|Tipos de prêmio: {n} · Premiados: {m}|Auszeichnungsarten: {n} · Ausgezeichnete: {m}|상 {n}종 · 수상자 {m}명|{n} 类奖项 · {m} 位得主
 provisional_short|Provisional|Provisoire|Предварительно|Geçici|Wstępne|Provisional|Provisório|Vorläufig|잠정|暂定
+more_awards|More awards ({n})|Autres récompenses ({n})|Другие награды ({n})|Diğer ödüller ({n})|Pozostałe nagrody ({n})|Otros premios ({n})|Outros prêmios ({n})|Weitere Auszeichnungen ({n})|다른 상 보기 ({n})|其他奖项（{n}）
 rarity_legendary|Legendary|Légendaire|Легендарное|Efsanevi|Legendarne|Legendario|Lendário|Legendär|전설|传奇
 rarity_rare|Rare|Rare|Редкое|Nadir|Rzadkie|Raro|Raro|Selten|희귀|稀有
 rarity_common|Common|Courant|Обычное|Yaygın|Zwykłe|Común|Comum|Häufig|일반|普通
