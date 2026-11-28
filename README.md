@@ -8,7 +8,7 @@ multi-week trends.
 (`?week=2026-10-03&view=members&player=…&lang=fr&theme=light`), works offline from `file://`, laid out for phones and desktop.
 
 - **Overview:** score and day-by-day results, quota check (who is below the 11.4M quota, who missed twice in a row,
-  with new members listed separately and exempt from the below-quota list and repeat-miss warnings), key takeaways, top performers, biggest movers vs the previous captured week, stage points, rank tiers.
+  with new members listed separately and exempt from the below-quota list and repeat-miss warnings), key takeaways, top performers, biggest movers vs the previous captured week, stage points, rank tiers. Select a day in the scorecard to open its leaderboard. Expand an achievement’s recipient count to see all players who earned it.
 - **Week by week** (`view=record`): every member × every tracked week, colour-coded met / near / below / not in alliance
   / week not captured, with quota record, current streak, average and trend. Filters for "below this week", "missed
   any week", "never missed" and "on a streak". OCR look-alikes (0/O, 1/l/I) are folded so a player matches across weeks.
@@ -18,7 +18,8 @@ multi-week trends.
   the quota line.
 - **Members**, **Leaderboards**, **Opponent**, **Trends**, **Stages**, **Data:** this week's roster with daily heat
   cells (relative to each day's alliance median), full server boards, opponent scouting, alliance-level trends
-  (quota compliance by week, stage win rate), stage rules, capture integrity and downloads.
+  (quota compliance by week, stage win rate), stage rules, capture integrity and downloads. The Data view shows which
+  boards have exports and whether weekly totals were captured or calculated from daily boards.
 
 Sister project: [S117 Capitol War rankings](https://jeffxlabs.github.io/ZR-S117-Capitol/).
 
