@@ -65,9 +65,6 @@ h1,h2,h3,p{margin:0}
 /* Header */
 .site-header{position:relative;z-index:40;background:var(--header-bg);padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid var(--line)}
 .header-row{display:flex;align-items:center;gap:10px 12px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
-.brand{flex:1 1 auto;min-width:0}
-.brand-name{display:block;font:700 16px/1.15 var(--font-display);letter-spacing:.02em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.brand-sub{display:block;font-size:12px;color:var(--text-3)}
 .controls{display:flex;gap:8px;align-items:center;min-width:0}
 .select,.input,.icon-btn,.btn{height:38px;background:var(--surface);border:1px solid var(--line-2);border-radius:9px;color:var(--text);min-width:0}
 .select{padding:0 30px 0 12px;appearance:none;-webkit-appearance:none;cursor:pointer;max-width:100%;text-overflow:ellipsis;
@@ -95,7 +92,6 @@ h1,h2,h3,p{margin:0}
   .search{flex:1 1 100%;order:3}
   .search .input{width:100%}
   .results{left:0;right:0;width:auto}
-  .brand-sub{display:none}
 }
 
 @media(min-width:560px) and (max-width:860px){.search{flex:1 1 180px;order:0}}
@@ -394,7 +390,6 @@ footer .langs button[aria-current=true]{color:var(--text);text-decoration:underl
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="site-header" id="siteHeader"><div class="wrap header-row">
-  <div class="brand"><span class="brand-name" id="brandName">VS Intel</span><span class="brand-sub" id="brandSub">Z Route: Redemption</span></div>
   <div class="controls">
     <label class="sr-only" for="weekSelect" data-i18n="week">Week</label>
     <select id="weekSelect" class="select" data-i18n-aria="week"></select>
@@ -419,7 +414,7 @@ footer .langs button[aria-current=true]{color:var(--text);text-decoration:underl
 <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
 <div id="toast" role="status" class="toast" hidden></div>
 <script>
-const SITE=Object.assign({repo:'JeffxLabs/P1MP-VS',home_tag:'',home_name:'',server:''},window.VS_SITE||{});(()=>{try{const label=SITE.home_tag?`[${SITE.home_tag}] ${SITE.home_name}`:'';document.title=(label?label+' · ':'')+'VS Intel';const b=document.getElementById('brandName');if(b)b.textContent=(label?label+' · ':'')+'VS Intel';const sub=document.getElementById('brandSub');if(sub)sub.textContent='Z Route: Redemption'+(SITE.server?' · '+SITE.server:'');const r=document.getElementById('repoLink');if(r)r.href='https://github.com/'+SITE.repo;}catch(e){}})();
+const SITE=Object.assign({repo:'JeffxLabs/P1MP-VS',home_tag:'',home_name:'',server:''},window.VS_SITE||{});(()=>{try{const label=SITE.home_tag?`[${SITE.home_tag}] ${SITE.home_name}`:'';document.title=(label?label+' · ':'')+'VS Intel';const r=document.getElementById('repoLink');if(r)r.href='https://github.com/'+SITE.repo;}catch(e){}})();
 
 'use strict';
 (function(){
@@ -450,8 +445,8 @@ function fmtTime(v,opts){if(!v)return '—';const d=parseTime(v);return Number.i
 const capture=v=>fmtTime(v,{dateStyle:'medium',timeStyle:'short',timeZone:'Etc/GMT+2'});
 const latestCapture=s=>s.captured_at_server||s.capture_window_server?.at(-1)||s.capture_window_server?.[0];
 function snapshotHour(v){if(!v)return '';const ms=+parseTime(v);if(!Number.isFinite(ms))return '';
-  const rounded=new Date(Math.round(ms/3600000)*3600000),hour=new Intl.DateTimeFormat(locale(),{hour:'numeric',timeZone:'Etc/GMT+2'}).format(rounded);
-  return '~'+(lang==='en'?hour.replace(/\s/g,''):hour)+' (UTC-2)'}
+  const rounded=new Date(Math.round(ms/3600000)*3600000),clock=new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:'Etc/GMT+2'});
+  return '~'+clock.format(rounded)+' (UTC-2)'}
 const timeLocal=v=>fmtTime(v,{dateStyle:'medium',timeStyle:'short'});
 const team=o=>o?`[${o.tag}] ${o.name}`:'—', day=d=>t(d==='week'?'week_board':d), pill=(text,cls='')=>`<span class="pill ${cls}">${esc(text)}</span>`;
 const sum=a=>a.reduce((x,y)=>x+(y||0),0);
@@ -537,7 +532,7 @@ function spark(values,title){const v=values.filter(x=>x!=null);if(v.length<2)ret
 // ---------- header / event bar ----------
 function overviewSnapshot(){const at=latestCapture(data.summary),label=snapshotHour(at);if(!label)return '';
   const tip=`${t('snapshot')}: ${capture(at)} (UTC-2)\n${t('local_time')}: ${timeLocal(at)}`;
-  return `<span class="pill" title="${esc(tip)}"><span class="sr-only">${esc(t('snapshot'))}: </span>${esc(label)}</span>`}
+  return `<span class="pill" title="${esc(tip)}">${esc(t('snapshot'))}: ${esc(label)}</span>`}
 function eventBar(){const s=data.summary,decided=s.decided||(s.score.home>=7?'home':s.score.opp>=7?'opp':null),live=s.status==='in_progress';
   const side=(o,cls)=>`<span class="match-side ${cls}"><span class="match-tag">[${esc(o.tag)}]${o.server?` <small>${esc(o.server)}</small>`:''}</span><span class="match-name">${esc(o.name)}</span></span>`;
   $('#eventBar').innerHTML=`<div class="eyebrow">${esc(t('vs_week'))} · ${esc(date(s.id))}</div><h1 class="event-title">${side(s.home,'home')}<span class="match-total"><span class="match-label">${esc(t('score_label'))}</span><span class="score num">${n(s.score.home)} : ${n(s.score.opp)}</span></span>${side(s.opponent,'opp')}</h1><div class="pills">${live?pill(t('in_progress'),'pill-live'):''}${decided?pill(t(live?'clinched':'won_by',{name:'['+(decided==='home'?s.home.tag:s.opponent.tag)+']'}),decided==='home'?'pill-good':'pill-opp'):pill(t('wins_remaining',{n:n(s.wins_remaining)}))}${overviewSnapshot()}${pill(t('quota_target',{n:n(s.quota,true)}))}</div>`}
@@ -730,7 +725,7 @@ function boardTable(){const rows=visibleBoard(),home=data.summary.home.tag,opp=d
 const derivedWeek=w=>w.boards.week?.some(r=>r.raw==='synthesized_from_days');
 function leaderboards(){const snap=data.summary.snapshots?.[state.tab],hasRows=!!data.boards[state.tab]?.length,derived=state.tab==='week'&&derivedWeek(data);const snapText=snapshotHour(snap?.at);const snapTip=snap?.at?`${t('local_time')}: ${timeLocal(snap.at)}`:'';
   return `<section class="card" id="boardPanel" role="tabpanel" aria-labelledby="board-${state.tab}"><div class="segmented" role="tablist" aria-label="${esc(t('leaderboards'))}" style="margin-bottom:14px">${BOARDS.map(d=>`<button id="board-${d}" role="tab" aria-selected="${state.tab===d}" tabindex="${state.tab===d?0:-1}" aria-controls="boardPanel" data-board="${d}">${esc(day(d))}</button>`).join('')}</div>
-  ${hasRows?`<div class="pills" style="margin-bottom:12px">${derived?pill(t('derived_board')):snapText?`<span class="pill" title="${esc(snapTip)}"><span class="sr-only">${esc(t('snapshot'))}: </span>${esc(snapText)}</span>`:''}${isLive(data)&&(data.summary.live_tabs||[]).includes(state.tab)?pill(t('live'),'pill-live'):''}</div>${isLive(data)&&(data.summary.live_tabs||[]).includes(state.tab)?`<p class="note">${esc(t('live_note'))}</p>`:''}
+  ${hasRows?`<div class="pills" style="margin-bottom:12px">${derived?pill(t('derived_board')):snapText?`<span class="pill" title="${esc(snapTip)}">${esc(t('snapshot'))}: ${esc(snapText)}</span>`:''}${isLive(data)&&(data.summary.live_tabs||[]).includes(state.tab)?pill(t('live'),'pill-live'):''}</div>${isLive(data)&&(data.summary.live_tabs||[]).includes(state.tab)?`<p class="note">${esc(t('live_note'))}</p>`:''}
   <div class="toolbar"><input id="boardSearch" class="input" type="search" value="${esc(state.query)}" placeholder="${esc(t('search'))}" aria-label="${esc(t('search'))}"><label class="sr-only" for="sideFilter">${esc(t('filter'))}</label><select id="sideFilter" class="select"><option value="all">${esc(t('all'))}</option><option value="home" ${state.side==='home'?'selected':''}>${esc(team(data.summary.home))}</option><option value="opponent" ${state.side==='opponent'?'selected':''}>${esc(team(data.summary.opponent))}</option><option value="others" ${state.side==='others'?'selected':''}>${esc(t('rest'))}</option></select><button class="btn" data-download="visible" data-format="csv">${esc(t('download_csv'))}</button></div><div id="boardTable">${boardTable()}</div>`:`<p class="empty">${esc(t('not_captured_short'))}</p>`}</section>`}
 
 // ---------- trends (alliance level) ----------
