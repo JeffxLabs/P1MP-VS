@@ -103,8 +103,16 @@ h1,h2,h3,p{margin:0}
 .event-bar{padding-top:clamp(10px,1.4vw,18px);padding-bottom:8px}
 .event-bar>.eyebrow{margin-bottom:3px}
 .eyebrow{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);font-weight:600;margin-bottom:6px}
-.event-title{font:700 clamp(21px,3.6vw,32px)/1.15 var(--font-display);text-transform:uppercase;letter-spacing:.01em;margin:0 0 10px;overflow-wrap:anywhere}
-.event-title .vs{color:var(--text-3);font-size:.7em;margin:0 .25em}
+.event-title{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(8px,2vw,24px);align-items:center;margin:0 0 10px}
+.match-side{display:grid;min-width:0;gap:1px;overflow-wrap:anywhere}
+.match-side.opp{text-align:right}
+.match-tag,.match-label{font:650 12px/1.25 var(--font);letter-spacing:.04em}
+.match-tag small{font-size:inherit;color:var(--text-3);font-weight:500}
+.match-name{font:700 clamp(16px,3vw,28px)/1.12 var(--font-display);color:var(--text)}
+.match-total{display:grid;justify-items:center;gap:1px}
+.match-label{color:var(--text-2);font-size:11px;text-transform:uppercase}
+.score{font:700 clamp(30px,4vw,46px)/1 var(--font-display);white-space:nowrap}
+@media(max-width:520px){.match-tag{font-size:11px}.match-label{max-width:10em;text-align:center}}
 .pills{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
 .pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;border:1px solid var(--line-2);color:var(--text-2);white-space:nowrap;background:none;line-height:1.5}
 .pill-home{color:var(--home-ink);border-color:color-mix(in srgb,var(--home) 50%,transparent)}
@@ -154,26 +162,15 @@ summary{cursor:pointer;color:var(--home-ink);font-size:13px;font-weight:600}
 
 /* Scoreboard */
 .scoreboard{padding:14px 16px}
-.duel-summary{display:grid;align-items:center;gap:12px}
 .scoreboard .balance{min-width:0}
 .scoreboard .balance .card-title{margin:0 0 5px;font-size:11px}
 .scoreboard .balance-legend{margin-bottom:5px}
-@media(min-width:800px){
-  .duel-summary{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,40px)}
-  .scoreboard .balance{border-inline-start:1px solid var(--line-2);padding-inline-start:clamp(16px,3vw,40px)}
-}
 .kpi-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--line)}
 .kpi-strip .tile{border:0;border-radius:0;padding:9px 13px}
 .kpi-strip .tile strong{margin:1px 0;line-height:1.1}
 @media(max-width:700px){.kpi-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:800px){.capture-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:14px}}
 @media(max-width:799px){.capture-grid>*+*{margin-top:14px}}
-.score-row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;text-align:center}
-.team-name{font:700 clamp(14px,2.4vw,22px)/1.2 var(--font-display);text-transform:uppercase;overflow-wrap:break-word}
-@media(max-width:520px){.team-name{font-size:clamp(11px,3.2vw,13px)}.score-row{gap:6px}.score-sub{max-width:112px;margin-left:auto;margin-right:auto;font-size:11.5px}}
-.team-sub{font-size:12.5px;color:var(--text-3);margin-top:2px}
-.score{font:700 clamp(40px,8vw,72px)/1 var(--font-display);letter-spacing:.02em;white-space:nowrap}
-.score-sub{font-size:12px;color:var(--text-3);margin-top:4px}
 .balance-legend{display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;font-size:13px;margin-bottom:8px}
 .key{display:inline-flex;align-items:center;gap:7px}
 .key i{width:10px;height:10px;border-radius:2px;display:inline-block;flex:none}
@@ -315,9 +312,6 @@ th.sel,td.sel{box-shadow:inset 2px 0 0 var(--home-ink),inset -2px 0 0 var(--home
 
 /* Achievements */
 .badges{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr))}
-.award-highlights{grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:8px}
-.award-highlights .badge{padding:9px;grid-template-columns:32px minmax(0,1fr);gap:8px}
-.award-highlights .b-ic{width:32px;height:32px;border-radius:8px;font-size:18px}
 .award-catalog{border-top:1px solid var(--line);margin-top:10px}
 .award-catalog>summary{padding:8px 0 0}
 .award-catalog[open]>.badges{margin-top:8px}
@@ -327,7 +321,22 @@ th.sel,td.sel{box-shadow:inset 2px 0 0 var(--home-ink),inset -2px 0 0 var(--home
 .badge.legendary .b-ic{background:color-mix(in srgb,var(--gold) 22%,var(--surface-3))}
 .badge.rare{border-color:color-mix(in srgb,var(--rare) 50%,var(--line))}
 .badge.rare .b-ic{background:color-mix(in srgb,var(--rare) 20%,var(--surface-3))}
-.b-name{font-weight:650;font-size:14px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.b-name{font-weight:650;font-size:14px;display:flex;gap:3px 8px;align-items:baseline;flex-wrap:wrap}
+.badges{align-items:start}
+.award-highlights{display:flex;flex-direction:column;align-items:stretch;gap:0}
+.award-highlights .badge{grid-template-columns:30px minmax(0,1fr);align-items:start;gap:10px;padding:9px 0;border:0;border-radius:0;background:none}
+.award-highlights .badge+.badge{border-top:1px solid var(--line)}
+.award-highlights .b-ic{width:30px;height:30px;border-radius:7px;font-size:17px}
+.award-highlights .b-name{font-size:15px;line-height:1.3}
+.award-highlights .b-title{overflow-wrap:anywhere}
+.award-highlights .b-rar{font-size:11px;letter-spacing:.035em}
+.award-highlights .b-desc,.award-highlights .b-holders,.award-highlights .player-button{font-size:13px;line-height:1.4}
+.award-highlights .b-holders{margin-top:4px}
+@media(min-width:720px){
+ .award-highlights .b-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:20px;align-items:start}
+ .award-highlights .b-desc{grid-column:1}
+ .award-highlights .b-body>.b-holders{grid-column:2;grid-row:1 / span 2;align-self:center;margin:0}
+}
 .b-rar{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
 .legendary .b-rar{color:var(--gold)}.rare .b-rar{color:var(--rare-ink)}
 .b-desc{font-size:12.5px;color:var(--text-2);margin-top:2px}
@@ -524,7 +533,8 @@ function spark(values,title){const v=values.filter(x=>x!=null);if(v.length<2)ret
 // ---------- header / event bar ----------
 function overviewSnapshot(){const s=data?.summary;if(!s)return '';const win=s.capture_window_server||(s.captured_at_server?[s.captured_at_server,s.captured_at_server]:null);if(!win)return '';const first=timeServer(win[0]),last=timeServer(win[1]||win[0]);const approx=!!s.captured_at_approximate;const label=(approx?'≈ ':'')+t('snapshot_window',{first,last})+(approx?` (${t('approximate')})`:'');const tip=`${t('local_time')}: ${timeLocalShort(win[0])} – ${timeLocalShort(win[1]||win[0])}\n${t('snapshot_final_note')}`;return `<span class="pill" title="${esc(tip)}">${esc(label)}</span>`}
 function eventBar(){const s=data.summary,decided=s.decided||(s.score.home>=7?'home':s.score.opp>=7?'opp':null),live=s.status==='in_progress';
-  $('#eventBar').innerHTML=`<div class="eyebrow">${esc(t('vs_week'))} · ${esc(date(s.id))}</div><h1 class="event-title"><span class="home">[${esc(s.home.tag)}]</span> ${esc(s.home.name)}<span class="vs">vs</span><span class="opp">[${esc(s.opponent.tag)}]</span> ${esc(s.opponent.name)}</h1><div class="pills">${live?pill(t('in_progress'),'pill-live'):''}${decided?pill(t(live?'clinched':'won_by',{name:team(decided==='home'?s.home:s.opponent)}),decided==='home'?'pill-good':'pill-opp'):pill(t('wins_remaining',{n:n(s.wins_remaining)}))}${overviewSnapshot()}${pill(t('quota_target',{n:n(s.quota,true)}))}</div>`}
+  const rule=t('wins_of',{n:n(s.total_wins||13),k:n(s.wins_to_clinch||7)}),side=(o,cls)=>`<span class="match-side ${cls}"><span class="match-tag">[${esc(o.tag)}]${o.server?` <small>${esc(o.server)}</small>`:''}</span><span class="match-name">${esc(o.name)}</span></span>`;
+  $('#eventBar').innerHTML=`<div class="eyebrow">${esc(t('vs_week'))} · ${esc(date(s.id))}</div><h1 class="event-title">${side(s.home,'home')}<span class="match-total"><span class="match-label">${esc(t('score_label'))}</span><span class="score num">${n(s.score.home)} : ${n(s.score.opp)}</span></span>${side(s.opponent,'opp')}</h1><div class="pills">${live?pill(t('in_progress'),'pill-live'):''}${decided?pill(t(live?'clinched':'won_by',{name:'['+(decided==='home'?s.home.tag:s.opponent.tag)+']'}),decided==='home'?'pill-good':'pill-opp'):pill(t('wins_remaining',{n:n(s.wins_remaining)}))}${overviewSnapshot()}${pill(t('quota_target',{n:n(s.quota,true)}))}<span class="small dim">${esc(rule)}</span></div>`}
 const viewLabel=v=>t(v==='record'?'week_by_week':v);
 function heading(v,sub=''){return `<div class="view-h"><h1>${esc(viewLabel(v))}</h1>${sub?`<p>${sub}</p>`:''}</div>`}
 
@@ -581,8 +591,8 @@ function overview(){const s=data.summary,h=s.weekly_points.home,o=s.weekly_point
     ${top?tile(t('top_performer'),`<button class="player-button" style="max-width:100%" data-player="${esc(top.key)}">${esc(top.player)}</button>`,`${n(top.weekly_points,true)} · ${pct(top.share)}`,'name'):''}
   </div>`;
   return `<div class="stack">
-  <section class="card scoreboard"><div class="duel-summary"><div class="score-row" role="group" aria-label="${esc(t('score_label'))}"><div><div class="team-name home">${esc('['+s.home.tag+']')}<br>${esc(s.home.name)}</div><div class="team-sub">${esc(s.home.server)}</div></div><div><div class="score num">${n(s.score.home)} : ${n(s.score.opp)}</div><div class="score-sub">${esc(t('wins_of',{n:n(s.total_wins||13),k:n(s.wins_to_clinch||7)}))}</div></div><div><div class="team-name opp">${esc('['+s.opponent.tag+']')}<br>${esc(s.opponent.name)}</div><div class="team-sub">${esc(s.opponent.server)}</div></div></div>
-  <div class="balance"><h2 class="card-title">${esc(t('weekly_points'))}</h2><div class="balance-legend"><span class="key"><i style="background:var(--home)"></i><span class="sr-only">${esc(team(s.home))}: </span><b class="num">${n(h)}</b> <span class="dim">${pct(h+o?100*h/(h+o):0)}</span></span><span class="key"><span class="sr-only">${esc(team(s.opponent))}: </span><span class="dim">${pct(h+o?100*o/(h+o):0)}</span> <b class="num">${n(o)}</b><i style="background:var(--opp)"></i></span></div>${split(h,o)}</div></div>
+  <section class="card scoreboard">
+  <div class="balance"><h2 class="card-title">${esc(t('weekly_points'))}</h2><div class="balance-legend"><span class="key"><i style="background:var(--home)"></i><span class="sr-only">${esc(team(s.home))}: </span><b class="num">${n(h)}</b> <span class="dim">${pct(h+o?100*h/(h+o):0)}</span></span><span class="key"><span class="sr-only">${esc(team(s.opponent))}: </span><span class="dim">${pct(h+o?100*o/(h+o):0)}</span> <b class="num">${n(o)}</b><i style="background:var(--opp)"></i></span></div>${split(h,o)}</div>
   ${dayStrip()}${s.status==='in_progress'?`<p class="small dim" style="margin-top:12px">${esc(t('capture_note'))}</p>`:''}</section>
   ${tiles}
   <div class="grid two">${quotaCard()}<section class="card"><div class="card-h"><h2>${esc(t('takeaways'))}</h2></div>${insightList(allianceInsights())}</section></div>
@@ -673,7 +683,7 @@ const rarity=(count,members)=>count/Math.max(1,members)<=.03?'legendary':count/M
 function badgeTile(id,{holders=null,value='',count=holders?.length||0,members=1,locked=false,hint=''}={}){const r=locked?'common':rarity(count,members),name=t('badge_'+id),shown=holders&&holders.length<=20?holders.slice(0,6):[],rest=holders?.slice(shown.length)||[];
   const recipient=h=>`<span>${memberButton(h)}${h.value?`<span class="v">${esc(h.value)}</span>`:''}</span>`;
   const more=t(shown.length?'more_holders':'n_players',{n:n(rest.length)});
-  return `<div class="badge ${locked?'locked':r}" data-award="${id}"><div class="b-ic" aria-hidden="true">${id==='server_first'?podiumMark(1,''):BADGE_ICON[id]}</div><div style="min-width:0"><div class="b-name">${esc(name)}${locked?'':`<span class="b-rar">${esc(t('rarity_'+r))}</span>`}${value?`<span class="b-val">${esc(value)}</span>`:''}</div><div class="b-desc">${esc(locked&&hint?hint:t('badge_'+id+'_d'))}</div>${holders?`<div class="b-holders">${shown.map(recipient).join('')}${rest.length?`<details class="b-more"><summary aria-label="${esc(`${name}: ${more}`)}">${esc(more)}</summary><div class="b-holders" role="region" aria-label="${esc(name)}" tabindex="0">${rest.map(recipient).join('')}</div></details>`:''}</div>`:''}</div></div>`}
+  return `<div class="badge ${locked?'locked':r}" data-award="${id}"><div class="b-ic" aria-hidden="true">${id==='server_first'?podiumMark(1,''):BADGE_ICON[id]}</div><div class="b-body" style="min-width:0"><div class="b-name"><span class="b-title">${esc(name)}</span>${locked?'':`<span class="b-rar">${esc(t('rarity_'+r))}</span>`}${value?`<span class="b-val">${esc(value)}</span>`:''}</div><div class="b-desc">${esc(locked&&hint?hint:t('badge_'+id+'_d'))}</div>${holders?`<div class="b-holders">${shown.map(recipient).join('')}${rest.length?`<details class="b-more"><summary aria-label="${esc(`${name}: ${more}`)}">${esc(more)}</summary><div class="b-holders" role="region" aria-label="${esc(name)}" tabindex="0">${rest.map(recipient).join('')}</div></details>`:''}</div>`:''}</div></div>`}
 function achievementsCard(){const b=badgesFor(data),ids=BADGES.map(x=>x[0]).filter(id=>b.byBadge[id]?.length).sort((a,c)=>b.byBadge[a].length-b.byBadge[c].length);if(!ids.length)return '';
   // Feature scoring, consistency and improvement when earned; never duplicate a badge.
   const picks=[['mvp','server_first','stage_mvp'],['unstoppable','hat_trick','metronome','six_for_six'],['glow_up','climber','comeback','strong_debut']].map(group=>group.find(id=>ids.includes(id))).filter(Boolean);
@@ -713,7 +723,7 @@ function headToHead(){const h=current(data).slice().sort((a,b)=>a.alliance_rank-
 
 // ---------- leaderboards ----------
 function visibleBoard(){return (data.boards[state.tab]||[]).filter(r=>{const side=r.alliance_tag===data.summary.home.tag?'home':r.alliance_tag===data.summary.opponent.tag?'opponent':'others';return (state.side==='all'||state.side===side)&&(!state.query||(r.player+' '+r.alliance).toLocaleLowerCase().includes(state.query.toLocaleLowerCase()))})}
-function boardTable(){const rows=visibleBoard(),home=data.summary.home.tag,opp=data.summary.opponent.tag;return `<p class="count" style="margin:0 0 8px">${n(rows.length)} / ${n((data.boards[state.tab]||[]).length)}</p>${wrapTable([esc(t('rank')),{html:esc(t('player')),cls:'sticky-col'},esc(t('alliance')),{html:esc(t('points')),cls:'r'}],rows.map(r=>`<tr class="${r.alliance_tag===home?'home-row':''}"><td><span class="rk ${r.rank<=3?'m'+r.rank:''}">${r.rank>=1&&r.rank<=3?podiumMark(r.rank,n(r.rank)):n(r.rank)}</span></td><td class="sticky-col">${memberButton({key:boardKey(r),player:r.player})}</td><td><span class="${r.alliance_tag===home?'home':r.alliance_tag===opp?'opp':'dim'}">${esc(r.alliance)}</span></td><td class="r num">${n(r.points)}</td></tr>`).join(''),{style:'max-height:75vh'})}`}
+function boardTable(){const rows=visibleBoard(),home=data.summary.home.tag,opp=data.summary.opponent.tag;return `<p class="count" style="margin:0 0 8px">${n(rows.length)} / ${n((data.boards[state.tab]||[]).length)}</p>${wrapTable([esc(t('rank')),{html:esc(t('player')),cls:'sticky-col'},esc(t('alliance')),{html:esc(t('points')),cls:'r'}],rows.map(r=>`<tr class="${r.alliance_tag===home?'home-row':''}"><td><span class="rk ${r.rank<=3?'m'+r.rank:''}">${r.rank>=1&&r.rank<=3?`${n(r.rank)} ${podiumMark(r.rank,'')}`:n(r.rank)}</span></td><td class="sticky-col">${memberButton({key:boardKey(r),player:r.player})}</td><td><span class="${r.alliance_tag===home?'home':r.alliance_tag===opp?'opp':'dim'}">${esc(r.alliance)}</span></td><td class="r num">${n(r.points)}</td></tr>`).join(''),{style:'max-height:75vh'})}`}
 const derivedWeek=w=>w.boards.week?.some(r=>r.raw==='synthesized_from_days');
 function leaderboards(){const snap=data.summary.snapshots?.[state.tab],hasRows=!!data.boards[state.tab]?.length,derived=state.tab==='week'&&derivedWeek(data);const snapText=snap?.at?`${snap.approximate?'≈ ':''}${t('snapshot_server_time',{time:timeServer(snap.at)})}`:'';const snapTip=snap?.at?`${t('local_time')}: ${timeLocal(snap.at)}`:'';
   return `${heading('leaderboards',esc(t('leaderboards_intro')))}<section class="card" id="boardPanel" role="tabpanel" aria-labelledby="board-${state.tab}"><div class="segmented" role="tablist" aria-label="${esc(t('leaderboards'))}" style="margin-bottom:14px">${BOARDS.map(d=>`<button id="board-${d}" role="tab" aria-selected="${state.tab===d}" tabindex="${state.tab===d?0:-1}" aria-controls="boardPanel" data-board="${d}">${esc(day(d))}</button>`).join('')}</div>
