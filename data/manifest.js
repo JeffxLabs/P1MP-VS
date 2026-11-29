@@ -228,10 +228,10 @@ window.VS_MANIFEST = [
       "name": "KoreanBoss",
       "server": ""
     },
-    "status": "in_progress",
+    "status": "final",
     "score": {
       "home": 9,
-      "opp": 0
+      "opp": 4
     },
     "decided": "home",
     "weekly_points": {
@@ -244,7 +244,7 @@ window.VS_MANIFEST = [
       "2026-11-24T07:04:52-02:00",
       "2026-11-28T23:53:03-02:00"
     ],
-    "captured_at_approximate": true,
-    "data_version": "cdb4b5f863"
+    "captured_at_approximate": false,
+    "data_version": "a33a661c90"
   }
 ];

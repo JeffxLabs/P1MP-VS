@@ -1,5 +1,4 @@
 {
-  "estimate_saturday": true,
   "reviewed_week_at": "2026-11-28T23:53:03-02:00",
   "reviewed_aliases": {
     "P1MP": {
@@ -7,10 +6,29 @@
     },
     "BoSS": {
       "EFENDİ": "EFENDi",
-      "R1c4rdo": "R1c4rd0"
+      "R1c4rdo": "R1c4rd0",
+      "인중맞고싶냐": "맹장맞고싶냐k",
+      "췌짱맞고싶냐K": "맹장맞고싶냐k",
+      "췌쟝맞고싶냐K": "맹장맞고싶냐k",
+      "fogo？-LilBear": "ʕ•ᴥ•ʔ-LilBear",
+      "foge？-LilBear": "ʕ•ᴥ•ʔ-LilBear",
+      "{•9•?-LilBear": "ʕ•ᴥ•ʔ-LilBear",
+      "feeo7-LilBear": "ʕ•ᴥ•ʔ-LilBear",
+      "Se-7-LilBear": "ʕ•ᴥ•ʔ-LilBear",
+      "I나무": "나무Namu",
+      "S OB": "ⓈⓔⓡⒷ",
+      "S e OB": "ⓈⓔⓡⒷ",
+      "S e(": "ⓈⓔⓡⒷ",
+      ")B": "ⓈⓔⓡⒷ",
+      "e": "ⓈⓔⓡⒷ",
+      "f••?곰": "ʕ•ᴥ•ʔ곰",
+      "{•.•?곰": "ʕ•ᴥ•ʔ곰",
+      "한부장": "한소녀"
     }
   },
   "notes": [
-    "Weekly: all 189 ranks manually checked against the 23:52–23:53 UTC-2 scan (with targeted rechecks). Saturday estimates subtract Monday–Friday from that pre-reset weekly snapshot. Roster changes can affect individual estimates; no official Saturday ranks or reset results were captured."
-  ]
+    "Weekly board: 189 ranks checked against the 23:52–23:53 UTC−2 screenshots. Saturday is weekly points minus Monday–Friday for each player. Ties use weekly rank. These are snapshot standings, not an independent reset capture.",
+    "Names were reconciled within each alliance. The BoSS rename 한부장 → 한소녀 is inferred by elimination from the remaining weekly totals, not independently confirmed."
+  ],
+  "calculate_saturday": true
 }

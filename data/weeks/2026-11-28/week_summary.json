@@ -10,14 +10,14 @@
     "name": "KoreanBoss",
     "server": ""
   },
-  "status": "in_progress",
+  "status": "final",
   "live_tabs": [],
   "captured_at_server": "2026-11-28T23:53:03-02:00",
   "capture_window_server": [
     "2026-11-24T07:04:52-02:00",
     "2026-11-28T23:53:03-02:00"
   ],
-  "captured_at_approximate": true,
+  "captured_at_approximate": false,
   "snapshots": {
     "mon": {
       "at": "2026-11-24T07:04:52-02:00",
@@ -44,22 +44,22 @@
       "source": "screenshots",
       "approximate": false
     },
+    "sat": {
+      "at": "2026-11-28T23:53:03-02:00",
+      "source": "weekly residual",
+      "approximate": false
+    },
     "week": {
       "at": "2026-11-28T23:53:03-02:00",
       "source": "screenshots",
       "approximate": false
-    },
-    "sat": {
-      "at": "2026-11-28T23:53:03-02:00",
-      "source": "weekly residual",
-      "approximate": true
     }
   },
   "score": {
     "home": 9,
-    "opp": 0
+    "opp": 4
   },
-  "wins_remaining": 4,
+  "wins_remaining": 0,
   "decided": "home",
   "leading_live": {},
   "total_wins": 13,
@@ -123,7 +123,7 @@
         "rank": 1
       },
       "mvp_opp": {
-        "player": "인중맞고싶냐",
+        "player": "맹장맞고싶냐k",
         "points": 18376929,
         "rank": 2
       }
@@ -207,18 +207,26 @@
       "day": "sat",
       "stage": 6,
       "wins": 4,
-      "status": "estimated",
+      "status": "final",
       "home_points": 390446886,
       "opp_points": 410640354,
-      "home_players": 0,
-      "opp_players": 0,
-      "winner": null,
+      "home_players": 93,
+      "opp_players": 96,
+      "winner": "opp",
       "margin": 20193468,
       "home_share": 48.74,
-      "home_top10_share": 0.0,
-      "home_median": 0,
-      "mvp_home": null,
-      "mvp_opp": null
+      "home_top10_share": 27.4,
+      "home_median": 3292887,
+      "mvp_home": {
+        "player": "Whiteline876",
+        "points": 15382853,
+        "rank": 2
+      },
+      "mvp_opp": {
+        "player": "맹장맞고싶냐k",
+        "points": 18606268,
+        "rank": 1
+      }
     }
   ],
   "integrity": {
@@ -277,7 +285,7 @@
         "live": false
       },
       "sat": {
-        "rows": 0,
+        "rows": 189,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -295,10 +303,13 @@
         "live": false
       }
     },
-    "checksum": null,
+    "checksum": {
+      "exact": 189
+    },
     "checksum_issues": []
   },
   "notes": [
-    "Weekly: all 189 ranks manually checked against the 23:52–23:53 UTC-2 scan (with targeted rechecks). Saturday estimates subtract Monday–Friday from that pre-reset weekly snapshot. Roster changes can affect individual estimates; no official Saturday ranks or reset results were captured."
+    "Weekly board: 189 ranks checked against the 23:52–23:53 UTC−2 screenshots. Saturday is weekly points minus Monday–Friday for each player. Ties use weekly rank. These are snapshot standings, not an independent reset capture.",
+    "Names were reconciled within each alliance. The BoSS rename 한부장 → 한소녀 is inferred by elimination from the remaining weekly totals, not independently confirmed."
   ]
 }
