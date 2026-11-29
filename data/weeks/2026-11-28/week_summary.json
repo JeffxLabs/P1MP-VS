@@ -12,12 +12,12 @@
   },
   "status": "in_progress",
   "live_tabs": [],
-  "captured_at_server": "2026-11-28T07:09:24-02:00",
+  "captured_at_server": "2026-11-28T23:53:03-02:00",
   "capture_window_server": [
     "2026-11-24T07:04:52-02:00",
-    "2026-11-28T07:09:24-02:00"
+    "2026-11-28T23:53:03-02:00"
   ],
-  "captured_at_approximate": false,
+  "captured_at_approximate": true,
   "snapshots": {
     "mon": {
       "at": "2026-11-24T07:04:52-02:00",
@@ -43,6 +43,16 @@
       "at": "2026-11-28T07:09:24-02:00",
       "source": "screenshots",
       "approximate": false
+    },
+    "week": {
+      "at": "2026-11-28T23:53:03-02:00",
+      "source": "screenshots",
+      "approximate": false
+    },
+    "sat": {
+      "at": "2026-11-28T23:53:03-02:00",
+      "source": "weekly residual",
+      "approximate": true
     }
   },
   "score": {
@@ -55,16 +65,16 @@
   "total_wins": 13,
   "wins_to_clinch": 7,
   "weekly_points": {
-    "home": 4282257398,
-    "opp": 3812689133
+    "home": 4672704284,
+    "opp": 4223329487
   },
   "official_points": null,
   "quota": 11400000,
   "home_quota": {
-    "met": 87,
-    "near": 1,
-    "below": 4,
-    "members": 92,
+    "met": 88,
+    "near": 0,
+    "below": 5,
+    "members": 93,
     "left": 0
   },
   "stages": [
@@ -197,15 +207,15 @@
       "day": "sat",
       "stage": 6,
       "wins": 4,
-      "status": "pending",
-      "home_points": 0,
-      "opp_points": 0,
+      "status": "estimated",
+      "home_points": 390446886,
+      "opp_points": 410640354,
       "home_players": 0,
       "opp_players": 0,
       "winner": null,
-      "margin": 0,
-      "home_share": null,
-      "home_top10_share": null,
+      "margin": 20193468,
+      "home_share": 48.74,
+      "home_top10_share": 0.0,
       "home_median": 0,
       "mvp_home": null,
       "mvp_opp": null
@@ -276,7 +286,7 @@
         "live": false
       },
       "week": {
-        "rows": 201,
+        "rows": 189,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -285,10 +295,10 @@
         "live": false
       }
     },
-    "checksum": {
-      "exact": 201
-    },
+    "checksum": null,
     "checksum_issues": []
   },
-  "notes": []
+  "notes": [
+    "Weekly: all 189 ranks manually checked against the 23:52–23:53 UTC-2 scan (with targeted rechecks). Saturday estimates subtract Monday–Friday from that pre-reset weekly snapshot. Roster changes can affect individual estimates; no official Saturday ranks or reset results were captured."
+  ]
 }

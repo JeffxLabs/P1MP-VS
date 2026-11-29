@@ -111,6 +111,7 @@ def build(week_id, profile, opp_server=None):
                     r["alliance_tag"], r["alliance_name"] = hint_tag, hint_name
                     r["alliance"] = f"[{hint_tag}] {hint_name}"
             r["player"] = alias_name(r["player"], r.get("alliance", ""))
+            r["player"] = meta_over.get("reviewed_aliases", {}).get(r["alliance_tag"], {}).get(r["player"], r["player"])
     has_weekly_board = bool(boards["week"])
     if not has_weekly_board and any(boards[d] for d in DAYS):
         agg = {}
@@ -166,6 +167,16 @@ def build(week_id, profile, opp_server=None):
     # before the midnight server reset (UTC-2), after which the in-game rankings disappear.
     live = set(capture.get("live_tabs", meta_over.get("live_tabs", [])))
 
+    # Explicit snapshot-only recovery; never manufacture server ranks or overrule a real board.
+    residual = None
+    if meta_over.get('estimate_saturday') and has_weekly_board and not boards['sat'] and all(boards[d] for d in DAYS[:5]):
+        residual = {}
+        for tag in (home, opp):
+            pts = lambda tab: sum(r['points'] for r in boards[tab] if r['alliance_tag'] == tag)
+            residual[tag] = pts('week') - sum(pts(d) for d in DAYS[:5])
+            if residual[tag] < 0:
+                raise ValueError('Negative Saturday alliance estimate: ' + tag)
+
     # ---- stages
     stages = []
     score = {"home": 0, "opp": 0}
@@ -184,6 +195,8 @@ def build(week_id, profile, opp_server=None):
             elif official.get("p1mp_points") is not None and official.get("obs_points") is not None:
                 # Legacy weeks recorded the official alliance stage scores; prefer them to leaderboard sums
                 hp, op = official["p1mp_points"], official["obs_points"]
+        if d == 'sat' and residual is not None and not official:
+            hp, op, status = residual[home], residual[opp], 'estimated'
         winner = None
         if official and official.get("winner") in ("home", "opp", home, opp):
             winner = "home" if official["winner"] in ("home", home) else "opp"
@@ -258,6 +271,8 @@ def build(week_id, profile, opp_server=None):
             other = [d for d in DAYS if p["days"].get(d, {}).get("tag") not in (None, tag)]
             if p.get("not_on_weekly"):
                 st = "left"         # on day boards only: no longer listed on the weekly board (left the alliance)
+            elif residual is not None:
+                st = 'not_captured_short'  # No independent Saturday board for a six-day checksum.
             elif diff == 0:
                 st = "exact"
             elif diff > 0 and p["days"] and min(p["days"], key=DAYS.index) != "mon":
@@ -312,11 +327,15 @@ def build(week_id, profile, opp_server=None):
         frames = [e["taken_at_server"] for e in shots_index.get(t, []) if e.get("taken_at_server")]
         at = max(frames) if frames else (qa.get("tabs", {}).get(t, {}) or {}).get("captured_at")
         source = "screenshots" if frames else ("capture log" if at else None)
+        if not at and t == 'week' and meta_over.get('reviewed_week_at'):
+            at, source = meta_over['reviewed_week_at'], 'screenshots'
         if not at and meta_over.get("captured_at_server"):
             at, source = meta_over["captured_at_server"], "legacy file times"
         if at:
             snapshots[t] = {"at": at, "source": source,
                             "approximate": bool(meta_over.get("captured_at_approximate")) and source == "legacy file times"}
+    if residual is not None and 'week' in snapshots:
+        snapshots['sat'] = dict(at=snapshots['week']['at'], source='weekly residual', approximate=True)
     times = sorted(v["at"] for v in snapshots.values())
     wk_home = sum(p["weekly_points"] for p in home_members)
     wk_opp = sum(p["weekly_points"] for p in opp_members)
@@ -347,6 +366,17 @@ def build(week_id, profile, opp_server=None):
     }
     bundle = {"summary": summary, "boards": boards, "members": home_members, "opponents": opp_members,
               "others": others}
+    if residual is not None:
+        # Only display individual estimates for the reviewed home roster. Reject unmatched
+        # daily identities instead of assigning their points to a different player.
+        roster = [p for p in home_members if not p.get('not_on_weekly')]
+        estimates = [{'key': p['key'], 'player': p['player'], 'points': p['weekly_points'] - p['sum_days']} for p in roster]
+        if any(p['points'] < 0 for p in estimates) or sum(p['points'] for p in estimates) != residual[home] or len(roster) != len(home_members):
+            raise ValueError('Unreconciled home roster; do not publish player estimates')
+        for p, e in zip(roster, estimates):
+            p['estimated_saturday_points'] = e['points']
+        integrity.update(checksum=None, checksum_issues=[])
+        bundle['saturday_estimate'] = {'totals': residual, 'members': sorted(estimates, key=lambda p: (-p['points'], p['key']))}
     with open(os.path.join(wdir, "week_summary.json"), "w", encoding="utf-8") as f:
         json.dump(summary, f, indent=2, ensure_ascii=False)
     with open(os.path.join(wdir, "week_data.js"), "w", encoding="utf-8") as f:

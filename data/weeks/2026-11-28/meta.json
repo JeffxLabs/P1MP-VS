@@ -1,0 +1,16 @@
+{
+  "estimate_saturday": true,
+  "reviewed_week_at": "2026-11-28T23:53:03-02:00",
+  "reviewed_aliases": {
+    "P1MP": {
+      "Skitzo": "Skitz0"
+    },
+    "BoSS": {
+      "EFENDİ": "EFENDi",
+      "R1c4rdo": "R1c4rd0"
+    }
+  },
+  "notes": [
+    "Weekly: all 189 ranks manually checked against the 23:52–23:53 UTC-2 scan (with targeted rechecks). Saturday estimates subtract Monday–Friday from that pre-reset weekly snapshot. Roster changes can affect individual estimates; no official Saturday ranks or reset results were captured."
+  ]
+}

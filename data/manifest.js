@@ -235,16 +235,16 @@ window.VS_MANIFEST = [
     },
     "decided": "home",
     "weekly_points": {
-      "home": 4282257398,
-      "opp": 3812689133
+      "home": 4672704284,
+      "opp": 4223329487
     },
-    "members": 92,
-    "captured_at_server": "2026-11-28T07:09:24-02:00",
+    "members": 93,
+    "captured_at_server": "2026-11-28T23:53:03-02:00",
     "capture_window_server": [
       "2026-11-24T07:04:52-02:00",
-      "2026-11-28T07:09:24-02:00"
+      "2026-11-28T23:53:03-02:00"
     ],
-    "captured_at_approximate": false,
-    "data_version": "467cbc4e9a"
+    "captured_at_approximate": true,
+    "data_version": "cdb4b5f863"
   }
 ];
