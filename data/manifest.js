@@ -269,13 +269,13 @@ window.VS_MANIFEST = [
       "home": 3851802554,
       "opp": 4126074610
     },
-    "members": 95,
-    "captured_at_server": "2026-12-04T21:10:25-02:00",
+    "members": 96,
+    "captured_at_server": "2026-12-04T21:38:05-02:00",
     "capture_window_server": [
       "2026-12-04T21:10:25-02:00",
-      "2026-12-04T21:10:25-02:00"
+      "2026-12-04T21:38:05-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "fbd661affe"
+    "data_version": "b09a3fd4d5"
   }
 ];

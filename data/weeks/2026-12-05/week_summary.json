@@ -12,10 +12,10 @@
   },
   "status": "in_progress",
   "live_tabs": [],
-  "captured_at_server": "2026-12-04T21:10:25-02:00",
+  "captured_at_server": "2026-12-04T21:38:05-02:00",
   "capture_window_server": [
     "2026-12-04T21:10:25-02:00",
-    "2026-12-04T21:10:25-02:00"
+    "2026-12-04T21:38:05-02:00"
   ],
   "captured_at_approximate": false,
   "snapshots": {
@@ -35,7 +35,7 @@
       "approximate": false
     },
     "thu": {
-      "at": "2026-12-04T21:10:25-02:00",
+      "at": "2026-12-04T21:38:05-02:00",
       "source": "capture log",
       "approximate": false
     }
@@ -58,11 +58,19 @@
   "home_quota": {
     "met": 89,
     "near": 0,
-    "below": 6,
-    "members": 95,
+    "below": 7,
+    "members": 96,
     "left": 0,
-    "zero_points": 0,
-    "new_members": 0
+    "zero_points": 1,
+    "new_members": 2
+  },
+  "roster": {
+    "members": 96,
+    "source": "query_public_info+memberDic",
+    "captured_at_server": "2026-12-04T21:38:05-02:00",
+    "snapshot_days": [
+      "fri"
+    ]
   },
   "stages": [
     {
@@ -267,7 +275,7 @@
       }
     },
     "checksum": {
-      "exact": 175
+      "exact": 176
     },
     "checksum_issues": []
   },
