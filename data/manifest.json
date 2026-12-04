@@ -28,7 +28,7 @@
       "2026-09-19T23:24:00-02:00"
     ],
     "captured_at_approximate": true,
-    "data_version": "60a0a4141f"
+    "data_version": "f47286e777"
   },
   {
     "id": "2026-10-03",
@@ -59,7 +59,7 @@
       "2026-10-03T22:23:16-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "efb1d03114"
+    "data_version": "90a5c95f10"
   },
   {
     "id": "2026-10-10",
@@ -90,7 +90,7 @@
       "2026-10-10T23:57:28-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "a7f3385744"
+    "data_version": "aa8eaee771"
   },
   {
     "id": "2026-10-17",
@@ -121,7 +121,7 @@
       "2026-10-17T22:58:08-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "97a4b20afe"
+    "data_version": "2e33018a58"
   },
   {
     "id": "2026-10-24",
@@ -152,7 +152,7 @@
       "2026-10-24T23:53:09-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "309dca5cbf"
+    "data_version": "3b959742bf"
   },
   {
     "id": "2026-11-14",
@@ -183,7 +183,7 @@
       "2026-11-14T23:57:59-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "8473eb7e28"
+    "data_version": "67f2aa47f7"
   },
   {
     "id": "2026-11-21",
@@ -214,7 +214,7 @@
       "2026-11-21T07:04:39-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "c12fefc0c8"
+    "data_version": "8569b3903b"
   },
   {
     "id": "2026-11-28",
@@ -245,7 +245,7 @@
       "2026-11-28T23:53:03-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "a33a661c90"
+    "data_version": "84f0d17c1b"
   },
   {
     "id": "2026-12-05",
@@ -276,6 +276,6 @@
       "2026-12-04T21:10:25-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "8fcf01b318"
+    "data_version": "fbd661affe"
   }
 ]

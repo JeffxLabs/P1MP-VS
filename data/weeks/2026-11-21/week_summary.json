@@ -65,7 +65,9 @@
     "near": 0,
     "below": 9,
     "members": 92,
-    "left": 0
+    "left": 0,
+    "zero_points": 0,
+    "new_members": 0
   },
   "stages": [
     {
