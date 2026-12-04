@@ -246,5 +246,36 @@
     ],
     "captured_at_approximate": false,
     "data_version": "a33a661c90"
+  },
+  {
+    "id": "2026-12-05",
+    "home": {
+      "tag": "P1MP",
+      "name": "JU1CE",
+      "server": "S117"
+    },
+    "opponent": {
+      "tag": "ALM",
+      "name": "AlrightArmy",
+      "server": "S113"
+    },
+    "status": "in_progress",
+    "score": {
+      "home": 0,
+      "opp": 7
+    },
+    "decided": "opp",
+    "weekly_points": {
+      "home": 3851802554,
+      "opp": 4126074610
+    },
+    "members": 95,
+    "captured_at_server": "2026-12-04T21:10:25-02:00",
+    "capture_window_server": [
+      "2026-12-04T21:10:25-02:00",
+      "2026-12-04T21:10:25-02:00"
+    ],
+    "captured_at_approximate": false,
+    "data_version": "8fcf01b318"
   }
 ]
