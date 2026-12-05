@@ -270,12 +270,12 @@
       "opp": 4126074610
     },
     "members": 96,
-    "captured_at_server": "2026-12-04T21:46:48-02:00",
+    "captured_at_server": "2026-12-04T22:06:44-02:00",
     "capture_window_server": [
       "2026-12-04T21:10:25-02:00",
-      "2026-12-04T21:46:48-02:00"
+      "2026-12-04T22:06:44-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "19f91eebbc"
+    "data_version": "880df7ef55"
   }
 ]

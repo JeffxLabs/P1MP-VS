@@ -1,0 +1,283 @@
+{
+  "id": "2026-12-05",
+  "home": {
+    "tag": "P1MP",
+    "name": "JU1CE",
+    "server": "S117"
+  },
+  "opponent": {
+    "tag": "ALM",
+    "name": "AlrightArmy",
+    "server": "S113"
+  },
+  "status": "in_progress",
+  "live_tabs": [],
+  "captured_at_server": "2026-12-04T22:06:44-02:00",
+  "capture_window_server": [
+    "2026-12-04T21:10:25-02:00",
+    "2026-12-04T22:06:44-02:00"
+  ],
+  "captured_at_approximate": false,
+  "snapshots": {
+    "mon": {
+      "at": "2026-12-04T21:10:25-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "tue": {
+      "at": "2026-12-04T21:10:25-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "wed": {
+      "at": "2026-12-04T21:10:25-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "thu": {
+      "at": "2026-12-04T22:06:44-02:00",
+      "source": "capture log",
+      "approximate": false
+    }
+  },
+  "score": {
+    "home": 0,
+    "opp": 7
+  },
+  "wins_remaining": 6,
+  "decided": "opp",
+  "leading_live": {},
+  "total_wins": 13,
+  "wins_to_clinch": 7,
+  "weekly_points": {
+    "home": 3851802554,
+    "opp": 4126074610
+  },
+  "official_points": null,
+  "quota": 11400000,
+  "home_quota": {
+    "met": 89,
+    "near": 0,
+    "below": 7,
+    "members": 96,
+    "left": 0,
+    "zero_points": 1,
+    "new_members": 2
+  },
+  "roster": {
+    "members": 96,
+    "source": "query_public_info+memberDic",
+    "captured_at_server": "2026-12-04T22:06:44-02:00",
+    "snapshot_days": [
+      "fri"
+    ]
+  },
+  "stages": [
+    {
+      "day": "mon",
+      "stage": 1,
+      "wins": 1,
+      "status": "final",
+      "home_points": 1172474295,
+      "opp_points": 1176494688,
+      "home_players": 91,
+      "opp_players": 77,
+      "winner": "opp",
+      "margin": 4020393,
+      "home_share": 49.91,
+      "home_top10_share": 37.0,
+      "home_median": 8589648,
+      "mvp_home": {
+        "player": "RollingStoners",
+        "points": 75897744,
+        "rank": 2
+      },
+      "mvp_opp": {
+        "player": "FynnPain",
+        "points": 89405196,
+        "rank": 1
+      }
+    },
+    {
+      "day": "tue",
+      "stage": 2,
+      "wins": 2,
+      "status": "final",
+      "home_points": 584510167,
+      "opp_points": 625494554,
+      "home_players": 91,
+      "opp_players": 78,
+      "winner": "opp",
+      "margin": 40984387,
+      "home_share": 48.31,
+      "home_top10_share": 21.8,
+      "home_median": 6319211,
+      "mvp_home": {
+        "player": "WHITELINE876",
+        "points": 17854654,
+        "rank": 1
+      },
+      "mvp_opp": {
+        "player": "JariKiller",
+        "points": 15324205,
+        "rank": 3
+      }
+    },
+    {
+      "day": "wed",
+      "stage": 3,
+      "wins": 2,
+      "status": "final",
+      "home_points": 743111042,
+      "opp_points": 791940137,
+      "home_players": 94,
+      "opp_players": 77,
+      "winner": "opp",
+      "margin": 48829095,
+      "home_share": 48.41,
+      "home_top10_share": 26.4,
+      "home_median": 7549369,
+      "mvp_home": {
+        "player": "WHITELINE876",
+        "points": 35453168,
+        "rank": 1
+      },
+      "mvp_opp": {
+        "player": "FynnPain",
+        "points": 30728599,
+        "rank": 2
+      }
+    },
+    {
+      "day": "thu",
+      "stage": 4,
+      "wins": 2,
+      "status": "final",
+      "home_points": 1351707050,
+      "opp_points": 1532145231,
+      "home_players": 92,
+      "opp_players": 76,
+      "winner": "opp",
+      "margin": 180438181,
+      "home_share": 46.87,
+      "home_top10_share": 26.3,
+      "home_median": 12761064,
+      "mvp_home": {
+        "player": "AyeGee",
+        "points": 41079446,
+        "rank": 5
+      },
+      "mvp_opp": {
+        "player": "Julieeee",
+        "points": 64017922,
+        "rank": 1
+      }
+    },
+    {
+      "day": "fri",
+      "stage": 5,
+      "wins": 2,
+      "status": "pending",
+      "home_points": 0,
+      "opp_points": 0,
+      "home_players": 0,
+      "opp_players": 0,
+      "winner": null,
+      "margin": 0,
+      "home_share": null,
+      "home_top10_share": null,
+      "home_median": 0,
+      "mvp_home": null,
+      "mvp_opp": null
+    },
+    {
+      "day": "sat",
+      "stage": 6,
+      "wins": 4,
+      "status": "pending",
+      "home_points": 0,
+      "opp_points": 0,
+      "home_players": 0,
+      "opp_players": 0,
+      "winner": null,
+      "margin": 0,
+      "home_share": null,
+      "home_top10_share": null,
+      "home_median": 0,
+      "mvp_home": null,
+      "mvp_opp": null
+    }
+  ],
+  "integrity": {
+    "tabs": {
+      "mon": {
+        "rows": 168,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "tue": {
+        "rows": 169,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "wed": {
+        "rows": 171,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "thu": {
+        "rows": 168,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "fri": {
+        "rows": 0,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "sat": {
+        "rows": 0,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "week": {
+        "rows": 175,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      }
+    },
+    "checksum": {
+      "exact": 176
+    },
+    "checksum_issues": []
+  },
+  "notes": []
+}

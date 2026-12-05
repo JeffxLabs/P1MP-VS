@@ -26,7 +26,7 @@
       "capture_mode": "bridge",
       "rows": 168,
       "unresolved": {},
-      "captured_at": "2026-12-04T21:46:48-02:00"
+      "captured_at": "2026-12-04T22:06:44-02:00"
     }
   },
   "week": "2026-12-05",
@@ -37,7 +37,7 @@
   "roster": {
     "count": 96,
     "source": "query_public_info+memberDic",
-    "captured_at": "2026-12-04T21:46:48-02:00",
+    "captured_at": "2026-12-04T22:06:44-02:00",
     "snapshot_day": "fri",
     "with_join_time": 96
   }
