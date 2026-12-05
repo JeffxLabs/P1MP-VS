@@ -1,0 +1,51 @@
+{
+  "tabs": {
+    "mon": {
+      "tab": "mon",
+      "capture_mode": "bridge",
+      "rows": 168,
+      "unresolved": {},
+      "captured_at": "2026-12-04T21:10:25-02:00"
+    },
+    "tue": {
+      "tab": "tue",
+      "capture_mode": "bridge",
+      "rows": 169,
+      "unresolved": {},
+      "captured_at": "2026-12-04T21:10:25-02:00"
+    },
+    "wed": {
+      "tab": "wed",
+      "capture_mode": "bridge",
+      "rows": 171,
+      "unresolved": {},
+      "captured_at": "2026-12-04T21:10:25-02:00"
+    },
+    "thu": {
+      "tab": "thu",
+      "capture_mode": "bridge",
+      "rows": 168,
+      "unresolved": {},
+      "captured_at": "2026-12-04T22:06:44-02:00"
+    },
+    "fri": {
+      "tab": "fri",
+      "capture_mode": "bridge",
+      "rows": 177,
+      "unresolved": {},
+      "captured_at": "2026-12-05T07:01:55-02:00"
+    }
+  },
+  "week": "2026-12-05",
+  "profile": "p1mp",
+  "device": "127.0.0.1:5585",
+  "capture_mode": "bridge",
+  "ok": true,
+  "roster": {
+    "count": 96,
+    "source": "query_public_info+memberDic",
+    "captured_at": "2026-12-05T07:01:55-02:00",
+    "snapshot_day": "sat",
+    "with_join_time": 96
+  }
+}

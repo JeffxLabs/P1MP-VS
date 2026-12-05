@@ -12,10 +12,10 @@
   },
   "status": "in_progress",
   "live_tabs": [],
-  "captured_at_server": "2026-12-04T22:06:44-02:00",
+  "captured_at_server": "2026-12-05T07:01:55-02:00",
   "capture_window_server": [
     "2026-12-04T21:10:25-02:00",
-    "2026-12-04T22:06:44-02:00"
+    "2026-12-05T07:01:55-02:00"
   ],
   "captured_at_approximate": false,
   "snapshots": {
@@ -38,20 +38,25 @@
       "at": "2026-12-04T22:06:44-02:00",
       "source": "capture log",
       "approximate": false
+    },
+    "fri": {
+      "at": "2026-12-05T07:01:55-02:00",
+      "source": "capture log",
+      "approximate": false
     }
   },
   "score": {
     "home": 0,
-    "opp": 7
+    "opp": 9
   },
-  "wins_remaining": 6,
+  "wins_remaining": 4,
   "decided": "opp",
   "leading_live": {},
   "total_wins": 13,
   "wins_to_clinch": 7,
   "weekly_points": {
-    "home": 3851802554,
-    "opp": 4126074610
+    "home": 4483121157,
+    "opp": 4764778056
   },
   "official_points": null,
   "quota": 11400000,
@@ -61,15 +66,16 @@
     "below": 7,
     "members": 96,
     "left": 0,
-    "zero_points": 1,
+    "zero_points": 0,
     "new_members": 2
   },
   "roster": {
     "members": 96,
     "source": "query_public_info+memberDic",
-    "captured_at_server": "2026-12-04T22:06:44-02:00",
+    "captured_at_server": "2026-12-05T07:01:55-02:00",
     "snapshot_days": [
-      "fri"
+      "fri",
+      "sat"
     ]
   },
   "stages": [
@@ -177,18 +183,26 @@
       "day": "fri",
       "stage": 5,
       "wins": 2,
-      "status": "pending",
-      "home_points": 0,
-      "opp_points": 0,
-      "home_players": 0,
-      "opp_players": 0,
-      "winner": null,
-      "margin": 0,
-      "home_share": null,
-      "home_top10_share": null,
-      "home_median": 0,
-      "mvp_home": null,
-      "mvp_opp": null
+      "status": "final",
+      "home_points": 631318603,
+      "opp_points": 638703446,
+      "home_players": 96,
+      "opp_players": 81,
+      "winner": "opp",
+      "margin": 7384843,
+      "home_share": 49.71,
+      "home_top10_share": 25.1,
+      "home_median": 6418495,
+      "mvp_home": {
+        "player": "WHITELINE876",
+        "points": 39281657,
+        "rank": 1
+      },
+      "mvp_opp": {
+        "player": "77Fury77",
+        "points": 19078864,
+        "rank": 2
+      }
     },
     {
       "day": "sat",
@@ -247,7 +261,7 @@
         "live": false
       },
       "fri": {
-        "rows": 0,
+        "rows": 177,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -265,7 +279,7 @@
         "live": false
       },
       "week": {
-        "rows": 175,
+        "rows": 181,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -275,9 +289,27 @@
       }
     },
     "checksum": {
-      "exact": 176
+      "exact": 179,
+      "mismatch": 2
     },
-    "checksum_issues": []
+    "checksum_issues": [
+      {
+        "player": "LlamaAndHud",
+        "tag": "ALM",
+        "weekly": 28190712,
+        "sum_days": 20084558,
+        "diff": 8106154,
+        "status": "mismatch"
+      },
+      {
+        "player": "naknik",
+        "tag": "ALM",
+        "weekly": 6457136,
+        "sum_days": 14563290,
+        "diff": -8106154,
+        "status": "mismatch"
+      }
+    ]
   },
   "notes": []
 }
