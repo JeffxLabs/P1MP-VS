@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "alliance_tag": "P1MP",
+  "alliance_name": "JU1CE",
+  "alliance_id": "31658",
+  "server_id": "117",
+  "latest": "data/roster/latest.json",
+  "latest_csv": "data/roster/latest.csv",
+  "updated_at_server": "2026-12-04T21:46:48-02:00",
+  "member_count": 96,
+  "total_battle_power": 6917232171,
+  "history": [
+    "2026-12-04"
+  ]
+}

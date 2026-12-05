@@ -1,0 +1,41 @@
+{
+  "runs": [
+    {
+      "started_server": "2026-12-04T21:10:23-02:00",
+      "ended_server": "2026-12-04T21:10:25-02:00",
+      "started_utc": "2026-12-04T23:10:23+00:00",
+      "tabs": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ],
+      "device": "127.0.0.1:5585",
+      "profile": "p1mp",
+      "capture_mode": "bridge"
+    },
+    {
+      "started_server": "2026-12-04T21:38:04-02:00",
+      "ended_server": "2026-12-04T21:38:05-02:00",
+      "started_utc": "2026-12-04T23:38:04+00:00",
+      "tabs": [
+        "thu"
+      ],
+      "device": "127.0.0.1:5585",
+      "profile": "p1mp",
+      "capture_mode": "bridge"
+    },
+    {
+      "started_server": "2026-12-04T21:46:47-02:00",
+      "ended_server": "2026-12-04T21:46:48-02:00",
+      "started_utc": "2026-12-04T23:46:47+00:00",
+      "tabs": [
+        "thu"
+      ],
+      "device": "127.0.0.1:5585",
+      "profile": "p1mp",
+      "capture_mode": "bridge"
+    }
+  ],
+  "last_capture_server": "2026-12-04T21:46:48-02:00"
+}
