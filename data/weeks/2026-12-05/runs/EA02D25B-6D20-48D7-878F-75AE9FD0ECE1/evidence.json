@@ -1,0 +1,41 @@
+{
+  "accepted": true,
+  "account": "p1mp",
+  "archive_commit": "abfe53e3a9dba9869acf6657086e2780f2b5136a",
+  "archive_path": "runs/2026-12-05/EA02D25B-6D20-48D7-878F-75AE9FD0ECE1/p1mp",
+  "capture": {
+    "account": "p1mp",
+    "capture_mode": "bridge",
+    "ocr_backend": "bridge-direct",
+    "sealed_at": "2026-12-06T01:00:51.878646+00:00",
+    "site_source_commit": "11b2bbbccc8d495e567fb92654e386a28b9251de",
+    "warnings": {
+      "checksum_issues": [
+        {
+          "diff": -25157085,
+          "player": "Seher",
+          "status": "mismatch",
+          "sum_days": 40139286,
+          "tag": "ALM",
+          "weekly": 14982201
+        }
+      ]
+    },
+    "week": "2026-12-05",
+    "worker_sha256": "4020b05ad959e7ff10ceb01673cf1feb60e63933d153bacd363e43df44b8b2cf",
+    "worker_version": 1
+  },
+  "capture_events": 0,
+  "capture_mode": "bridge",
+  "chunks": [],
+  "evidence_file": "bridge-evidence.json",
+  "job_id": "EA02D25B-6D20-48D7-878F-75AE9FD0ECE1",
+  "purpose": "capture",
+  "repository": "git@github.com:JeffxLabs/P1MP-VS.git",
+  "requested_accounts": [
+    "bigg",
+    "p1mp"
+  ],
+  "schema_version": 1,
+  "week": "2026-12-05"
+}

@@ -57,7 +57,19 @@
       "device": "127.0.0.1:5585",
       "profile": "p1mp",
       "capture_mode": "bridge"
+    },
+    {
+      "started_server": "2026-12-05T23:00:49-02:00",
+      "ended_server": "2026-12-05T23:00:51-02:00",
+      "started_utc": "2026-12-06T01:00:49+00:00",
+      "tabs": [
+        "sat",
+        "week"
+      ],
+      "device": "127.0.0.1:5585",
+      "profile": "p1mp",
+      "capture_mode": "bridge"
     }
   ],
-  "last_capture_server": "2026-12-05T07:01:55-02:00"
+  "last_capture_server": "2026-12-05T23:00:51-02:00"
 }

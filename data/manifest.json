@@ -259,23 +259,23 @@
       "name": "AlrightArmy",
       "server": "S113"
     },
-    "status": "in_progress",
+    "status": "final",
     "score": {
       "home": 0,
-      "opp": 9
+      "opp": 13
     },
     "decided": "opp",
     "weekly_points": {
-      "home": 4483121157,
-      "opp": 4764778056
+      "home": 4931312841,
+      "opp": 5162193619
     },
-    "members": 96,
-    "captured_at_server": "2026-12-05T07:01:55-02:00",
+    "members": 98,
+    "captured_at_server": "2026-12-05T23:00:51-02:00",
     "capture_window_server": [
       "2026-12-04T21:10:25-02:00",
-      "2026-12-05T07:01:55-02:00"
+      "2026-12-05T23:00:51-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "11ab4645d7"
+    "data_version": "bf2828da0e"
   }
 ]

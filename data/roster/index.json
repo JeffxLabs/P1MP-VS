@@ -6,9 +6,9 @@
   "server_id": "117",
   "latest": "data/roster/latest.json",
   "latest_csv": "data/roster/latest.csv",
-  "updated_at_server": "2026-12-05T07:01:55-02:00",
-  "member_count": 96,
-  "total_battle_power": 6725696013,
+  "updated_at_server": "2026-12-05T23:00:51-02:00",
+  "member_count": 98,
+  "total_battle_power": 6749881980,
   "history": [
     "2026-12-04",
     "2026-12-05"

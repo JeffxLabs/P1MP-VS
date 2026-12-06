@@ -10,12 +10,12 @@
     "name": "AlrightArmy",
     "server": "S113"
   },
-  "status": "in_progress",
+  "status": "final",
   "live_tabs": [],
-  "captured_at_server": "2026-12-05T07:01:55-02:00",
+  "captured_at_server": "2026-12-05T23:00:51-02:00",
   "capture_window_server": [
     "2026-12-04T21:10:25-02:00",
-    "2026-12-05T07:01:55-02:00"
+    "2026-12-05T23:00:51-02:00"
   ],
   "captured_at_approximate": false,
   "snapshots": {
@@ -43,36 +43,46 @@
       "at": "2026-12-05T07:01:55-02:00",
       "source": "capture log",
       "approximate": false
+    },
+    "sat": {
+      "at": "2026-12-05T23:00:51-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "week": {
+      "at": "2026-12-05T23:00:51-02:00",
+      "source": "capture log",
+      "approximate": false
     }
   },
   "score": {
     "home": 0,
-    "opp": 9
+    "opp": 13
   },
-  "wins_remaining": 4,
+  "wins_remaining": 0,
   "decided": "opp",
   "leading_live": {},
   "total_wins": 13,
   "wins_to_clinch": 7,
   "weekly_points": {
-    "home": 4483121157,
-    "opp": 4764778056
+    "home": 4931312841,
+    "opp": 5162193619
   },
   "official_points": null,
   "quota": 11400000,
   "home_quota": {
     "met": 89,
     "near": 0,
-    "below": 7,
-    "members": 96,
-    "left": 0,
-    "zero_points": 0,
-    "new_members": 2
+    "below": 9,
+    "members": 98,
+    "left": 1,
+    "zero_points": 3,
+    "new_members": 5
   },
   "roster": {
-    "members": 96,
+    "members": 98,
     "source": "query_public_info+memberDic",
-    "captured_at_server": "2026-12-05T07:01:55-02:00",
+    "captured_at_server": "2026-12-05T23:00:51-02:00",
     "snapshot_days": [
       "fri",
       "sat"
@@ -84,14 +94,14 @@
       "stage": 1,
       "wins": 1,
       "status": "final",
-      "home_points": 1172474295,
-      "opp_points": 1176494688,
+      "home_points": 1178010195,
+      "opp_points": 1187645202,
       "home_players": 91,
       "opp_players": 77,
       "winner": "opp",
-      "margin": 4020393,
-      "home_share": 49.91,
-      "home_top10_share": 37.0,
+      "margin": 9635007,
+      "home_share": 49.8,
+      "home_top10_share": 36.8,
       "home_median": 8589648,
       "mvp_home": {
         "player": "RollingStoners",
@@ -109,13 +119,13 @@
       "stage": 2,
       "wins": 2,
       "status": "final",
-      "home_points": 584510167,
+      "home_points": 585407455,
       "opp_points": 625494554,
       "home_players": 91,
       "opp_players": 78,
       "winner": "opp",
-      "margin": 40984387,
-      "home_share": 48.31,
+      "margin": 40087099,
+      "home_share": 48.34,
       "home_top10_share": 21.8,
       "home_median": 6319211,
       "mvp_home": {
@@ -134,14 +144,14 @@
       "stage": 3,
       "wins": 2,
       "status": "final",
-      "home_points": 743111042,
+      "home_points": 744089252,
       "opp_points": 791940137,
       "home_players": 94,
       "opp_players": 77,
       "winner": "opp",
-      "margin": 48829095,
-      "home_share": 48.41,
-      "home_top10_share": 26.4,
+      "margin": 47850885,
+      "home_share": 48.44,
+      "home_top10_share": 26.3,
       "home_median": 7549369,
       "mvp_home": {
         "player": "WHITELINE876",
@@ -159,13 +169,13 @@
       "stage": 4,
       "wins": 2,
       "status": "final",
-      "home_points": 1351707050,
-      "opp_points": 1532145231,
+      "home_points": 1351946680,
+      "opp_points": 1548155173,
       "home_players": 92,
       "opp_players": 76,
       "winner": "opp",
-      "margin": 180438181,
-      "home_share": 46.87,
+      "margin": 196208493,
+      "home_share": 46.62,
       "home_top10_share": 26.3,
       "home_median": 12761064,
       "mvp_home": {
@@ -184,13 +194,13 @@
       "stage": 5,
       "wins": 2,
       "status": "final",
-      "home_points": 631318603,
-      "opp_points": 638703446,
+      "home_points": 631638191,
+      "opp_points": 648803458,
       "home_players": 96,
       "opp_players": 81,
       "winner": "opp",
-      "margin": 7384843,
-      "home_share": 49.71,
+      "margin": 17165267,
+      "home_share": 49.33,
       "home_top10_share": 25.1,
       "home_median": 6418495,
       "mvp_home": {
@@ -208,18 +218,26 @@
       "day": "sat",
       "stage": 6,
       "wins": 4,
-      "status": "pending",
-      "home_points": 0,
-      "opp_points": 0,
-      "home_players": 0,
-      "opp_players": 0,
-      "winner": null,
-      "margin": 0,
-      "home_share": null,
-      "home_top10_share": null,
-      "home_median": 0,
-      "mvp_home": null,
-      "mvp_opp": null
+      "status": "final",
+      "home_points": 440396883,
+      "opp_points": 474250846,
+      "home_players": 92,
+      "opp_players": 83,
+      "winner": "opp",
+      "margin": 33853963,
+      "home_share": 48.15,
+      "home_top10_share": 31.5,
+      "home_median": 3599111,
+      "mvp_home": {
+        "player": "AyeGee",
+        "points": 28773253,
+        "rank": 2
+      },
+      "mvp_opp": {
+        "player": "Big-Nasty-Papa",
+        "points": 29592905,
+        "rank": 1
+      }
     }
   ],
   "integrity": {
@@ -270,7 +288,7 @@
         "live": false
       },
       "sat": {
-        "rows": 0,
+        "rows": 175,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -279,7 +297,7 @@
         "live": false
       },
       "week": {
-        "rows": 181,
+        "rows": 178,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -289,24 +307,18 @@
       }
     },
     "checksum": {
-      "exact": 179,
-      "mismatch": 2
+      "exact": 175,
+      "joined": 5,
+      "left": 3,
+      "mismatch": 1
     },
     "checksum_issues": [
       {
-        "player": "LlamaAndHud",
+        "player": "Seher",
         "tag": "ALM",
-        "weekly": 28190712,
-        "sum_days": 20084558,
-        "diff": 8106154,
-        "status": "mismatch"
-      },
-      {
-        "player": "naknik",
-        "tag": "ALM",
-        "weekly": 6457136,
-        "sum_days": 14563290,
-        "diff": -8106154,
+        "weekly": 14982201,
+        "sum_days": 40139286,
+        "diff": -25157085,
         "status": "mismatch"
       }
     ]

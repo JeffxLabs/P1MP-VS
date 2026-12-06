@@ -3,14 +3,149 @@
     "name": "JU1CE",
     "serverId": "117",
     "tag": "P1MP",
-    "todayScore": 220466045,
-    "unionId": "31658"
+    "todayScore": 440396883,
+    "unionId": "31658",
+    "unionScore": 0
   },
   "bridge_opponent": {
     "name": "AlrightArmy",
     "serverId": "113",
     "tag": "ALM",
-    "todayScore": 231878534,
-    "unionId": "29937"
-  }
+    "todayScore": 474250846,
+    "unionId": "29937",
+    "unionScore": 9
+  },
+  "bridge_daily_stages": [
+    {
+      "activityId": 580010101,
+      "day": 1,
+      "loserScore": 1178010195,
+      "mvpPlayer": "FynnPain",
+      "mvpPlayerId": "121205866609",
+      "mvpScore": 89405196,
+      "mvpUnionId": "29937",
+      "opponentScore": 1187645202,
+      "ownScore": 1178010195,
+      "winner": "opponent",
+      "winnerScore": 1187645202,
+      "winnerTag": "ALM",
+      "winnerUnionId": "29937"
+    },
+    {
+      "activityId": 580010201,
+      "day": 2,
+      "loserScore": 585407455,
+      "mvpPlayer": "WHITELINE876",
+      "mvpPlayerId": "127228223605",
+      "mvpScore": 17854654,
+      "mvpUnionId": "31658",
+      "opponentScore": 625494554,
+      "ownScore": 585407455,
+      "winner": "opponent",
+      "winnerScore": 625494554,
+      "winnerTag": "ALM",
+      "winnerUnionId": "29937"
+    },
+    {
+      "activityId": 580010301,
+      "day": 3,
+      "loserScore": 744089252,
+      "mvpPlayer": "WHITELINE876",
+      "mvpPlayerId": "127228223605",
+      "mvpScore": 35453168,
+      "mvpUnionId": "31658",
+      "opponentScore": 791940137,
+      "ownScore": 744089252,
+      "winner": "opponent",
+      "winnerScore": 791940137,
+      "winnerTag": "ALM",
+      "winnerUnionId": "29937"
+    },
+    {
+      "activityId": 580010401,
+      "day": 4,
+      "loserScore": 1351946680,
+      "mvpPlayer": "Julieeee",
+      "mvpPlayerId": "120568356977",
+      "mvpScore": 64017922,
+      "mvpUnionId": "29937",
+      "opponentScore": 1548155173,
+      "ownScore": 1351946680,
+      "winner": "opponent",
+      "winnerScore": 1548155173,
+      "winnerTag": "ALM",
+      "winnerUnionId": "29937"
+    },
+    {
+      "activityId": 580010501,
+      "day": 5,
+      "loserScore": 631638191,
+      "mvpPlayer": "WHITELINE876",
+      "mvpPlayerId": "127228223605",
+      "mvpScore": 39281657,
+      "mvpUnionId": "31658",
+      "opponentScore": 648803458,
+      "ownScore": 631638191,
+      "winner": "opponent",
+      "winnerScore": 648803458,
+      "winnerTag": "ALM",
+      "winnerUnionId": "29937"
+    }
+  ],
+  "daily_stages": [
+    {
+      "day": "mon",
+      "stage_num": 1,
+      "wins_awarded": 1,
+      "home_points": 1178010195,
+      "opp_points": 1187645202,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "tue",
+      "stage_num": 2,
+      "wins_awarded": 2,
+      "home_points": 585407455,
+      "opp_points": 625494554,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "wed",
+      "stage_num": 3,
+      "wins_awarded": 2,
+      "home_points": 744089252,
+      "opp_points": 791940137,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "thu",
+      "stage_num": 4,
+      "wins_awarded": 2,
+      "home_points": 1351946680,
+      "opp_points": 1548155173,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "fri",
+      "stage_num": 5,
+      "wins_awarded": 2,
+      "home_points": 631638191,
+      "opp_points": 648803458,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "sat",
+      "stage_num": 6,
+      "wins_awarded": 4,
+      "home_points": 440396883,
+      "opp_points": 474250846,
+      "winner": "opp",
+      "source": "bridge_today_score"
+    }
+  ]
 }
