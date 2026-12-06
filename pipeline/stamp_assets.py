@@ -19,17 +19,14 @@ def _hash(path):
     return hashlib.sha1(Path(path).read_bytes()).hexdigest()[:10]
 
 
-def stamp():
-    """Update index.html in place, returning the versions that were stamped."""
-    index = BASE / "index.html"
-    html = index.read_text(encoding="utf-8")
+def _stamp_file(html_path, asset_map):
+    html = html_path.read_text(encoding="utf-8")
+    original = html
     versions = {}
-    for asset in ASSETS:
-        version = _hash(BASE / asset)
-        # Accept both quote styles, bare URLs and previously stamped URLs.
-        # Keep unrelated query parameters and any fragment intact.
+    for ref, file_path in asset_map.items():
+        version = _hash(file_path)
         pattern = re.compile(
-            r"(?P<quote>[\"'])(?P<path>" + re.escape(asset)
+            r"(?P<quote>[\"'])(?P<path>" + re.escape(ref)
             + r")(?P<query>\?[^\"'#]*)?(?P<fragment>\#[^\"']*)?(?P=quote)"
         )
 
@@ -38,14 +35,23 @@ def stamp():
             params = [(key, value) for key, value in parse_qsl(query, keep_blank_values=True) if key != "v"]
             params.append(("v", version))
             quote = match.group("quote")
-            return quote + asset + "?" + urlencode(params) + (match.group("fragment") or "") + quote
+            return quote + ref + "?" + urlencode(params) + (match.group("fragment") or "") + quote
 
         html, count = pattern.subn(replace, html)
         if not count:
-            raise ValueError(f"index.html does not reference {asset}")
-        versions[asset] = version
-    if html != index.read_text(encoding="utf-8"):
-        index.write_text(html, encoding="utf-8")
+            raise ValueError(f"{html_path.relative_to(BASE)} does not reference {ref}")
+        versions[ref] = version
+    if html != original:
+        html_path.write_text(html, encoding="utf-8")
+    return versions
+
+
+def stamp():
+    """Update index.html (and logs/index.html if present) in place, returning stamped versions."""
+    versions = _stamp_file(BASE / "index.html", {asset: BASE / asset for asset in ASSETS})
+    logs_page = BASE / "logs" / "index.html"
+    if logs_page.exists():
+        _stamp_file(logs_page, {"../data/site.js": BASE / "data/site.js", "../data/i18n.js": BASE / "data/i18n.js"})
     return versions
 
 
