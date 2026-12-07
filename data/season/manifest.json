@@ -1,0 +1,21 @@
+[
+  {
+    "id": "2026-12-07",
+    "week_id": "2026-12-12",
+    "captured_at_server": "2026-12-07T03:39:31-02:00",
+    "captured_at_ms": 1796621971041,
+    "season_id": 10008,
+    "season_index": 1,
+    "stage": 1,
+    "data_version": "11e26241c7",
+    "total_overall": 2156600,
+    "purge": 647000,
+    "capture": 0,
+    "kills": 0,
+    "infection": 1509600,
+    "active_overall": 89,
+    "roster_count": 98,
+    "available_spoils": 0,
+    "distributed_spoils_total": 0
+  }
+]
