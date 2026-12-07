@@ -387,7 +387,8 @@ window.I18N = {
     "insights": "Insights",
     "daily_performance": "Daily performance",
     "alliance_median": "Alliance median",
-    "streak_weeks": "{n}-week streak"
+    "streak_weeks": "{n}-week streak",
+    "season_tracker": "Season"
   },
   "fr": {
     "overview": "Aperçu",
@@ -776,7 +777,8 @@ window.I18N = {
     "insights": "Analyse",
     "daily_performance": "Performance quotidienne",
     "alliance_median": "Médiane de l'alliance",
-    "streak_weeks": "Série de {n} semaines"
+    "streak_weeks": "Série de {n} semaines",
+    "season_tracker": "Saison"
   },
   "ru": {
     "overview": "Обзор",
@@ -1165,7 +1167,8 @@ window.I18N = {
     "insights": "Выводы",
     "daily_performance": "Результаты по дням",
     "alliance_median": "Медиана альянса",
-    "streak_weeks": "Серия: {n} нед."
+    "streak_weeks": "Серия: {n} нед.",
+    "season_tracker": "Сезон"
   },
   "tr": {
     "overview": "Genel bakış",
@@ -1554,7 +1557,8 @@ window.I18N = {
     "insights": "İçgörüler",
     "daily_performance": "Günlük performans",
     "alliance_median": "İttifak medyanı",
-    "streak_weeks": "{n} haftalık seri"
+    "streak_weeks": "{n} haftalık seri",
+    "season_tracker": "Sezon"
   },
   "pl": {
     "overview": "Przegląd",
@@ -1943,7 +1947,8 @@ window.I18N = {
     "insights": "Wnioski",
     "daily_performance": "Wyniki dzienne",
     "alliance_median": "Mediana sojuszu",
-    "streak_weeks": "Seria {n} tyg."
+    "streak_weeks": "Seria {n} tyg.",
+    "season_tracker": "Sezon"
   },
   "es": {
     "overview": "Resumen",
@@ -2332,7 +2337,8 @@ window.I18N = {
     "insights": "Claves",
     "daily_performance": "Rendimiento diario",
     "alliance_median": "Mediana de la alianza",
-    "streak_weeks": "Racha de {n} semanas"
+    "streak_weeks": "Racha de {n} semanas",
+    "season_tracker": "Temporada"
   },
   "pt": {
     "overview": "Visão geral",
@@ -2721,7 +2727,8 @@ window.I18N = {
     "insights": "Destaques",
     "daily_performance": "Desempenho diário",
     "alliance_median": "Mediana da aliança",
-    "streak_weeks": "Sequência de {n} semanas"
+    "streak_weeks": "Sequência de {n} semanas",
+    "season_tracker": "Temporada"
   },
   "de": {
     "overview": "Übersicht",
@@ -3110,7 +3117,8 @@ window.I18N = {
     "insights": "Erkenntnisse",
     "daily_performance": "Tagesleistung",
     "alliance_median": "Allianz-Median",
-    "streak_weeks": "{n} Wochen in Serie"
+    "streak_weeks": "{n} Wochen in Serie",
+    "season_tracker": "Saison"
   },
   "ko": {
     "overview": "개요",
@@ -3499,7 +3507,8 @@ window.I18N = {
     "insights": "인사이트",
     "daily_performance": "일별 성과",
     "alliance_median": "연맹 중앙값",
-    "streak_weeks": "{n}주 연속"
+    "streak_weeks": "{n}주 연속",
+    "season_tracker": "시즌"
   },
   "zh": {
     "overview": "概览",
@@ -3888,7 +3897,8 @@ window.I18N = {
     "insights": "洞察",
     "daily_performance": "每日表现",
     "alliance_median": "联盟中位数",
-    "streak_weeks": "连续 {n} 周"
+    "streak_weeks": "连续 {n} 周",
+    "season_tracker": "赛季"
   }
 };
 window.LANG_LOCALES = {"en": "en-US", "fr": "fr-FR", "ru": "ru-RU", "tr": "tr-TR", "pl": "pl-PL", "es": "es-ES", "pt": "pt-PT", "de": "de-DE", "ko": "ko-KR", "zh": "zh-CN"};

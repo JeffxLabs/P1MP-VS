@@ -634,6 +634,7 @@ insights|Insights|Analyse|Выводы|İçgörüler|Wnioski|Claves|Destaques|Er
 daily_performance|Daily performance|Performance quotidienne|Результаты по дням|Günlük performans|Wyniki dzienne|Rendimiento diario|Desempenho diário|Tagesleistung|일별 성과|每日表现
 alliance_median|Alliance median|Médiane de l'alliance|Медиана альянса|İttifak medyanı|Mediana sojuszu|Mediana de la alianza|Mediana da aliança|Allianz-Median|연맹 중앙값|联盟中位数
 streak_weeks|{n}-week streak|Série de {n} semaines|Серия: {n} нед.|{n} haftalık seri|Seria {n} tyg.|Racha de {n} semanas|Sequência de {n} semanas|{n} Wochen in Serie|{n}주 연속|连续 {n} 周
+season_tracker|Season|Saison|Сезон|Sezon|Sezon|Temporada|Temporada|Saison|시즌|赛季
 """
 
 
