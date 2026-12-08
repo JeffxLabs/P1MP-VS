@@ -1,0 +1,28 @@
+{
+  "tabs": {
+    "mon": {
+      "tab": "mon",
+      "capture_mode": "bridge",
+      "rows": 192,
+      "unresolved": {},
+      "captured_at": "2026-12-08T07:00:21-02:00"
+    }
+  },
+  "week": "2026-12-12",
+  "profile": "p1mp",
+  "device": "127.0.0.1:5585",
+  "capture_mode": "bridge",
+  "ok": true,
+  "roster": {
+    "count": 97,
+    "source": "query_public_info+memberDic",
+    "captured_at": "2026-12-08T07:00:21-02:00",
+    "snapshot_day": "tue",
+    "with_join_time": 97
+  },
+  "season_contribution": {
+    "status": "error",
+    "error": "EOF from ApparatchikBridge socket",
+    "captured_at": "2026-12-08T07:00:21-02:00"
+  }
+}

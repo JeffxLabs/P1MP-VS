@@ -1,0 +1,46 @@
+{
+  "bridge_own": {
+    "name": "JU1CE",
+    "serverId": "117",
+    "tag": "P1MP",
+    "todayScore": 384291883,
+    "unionId": "31658",
+    "unionScore": 0
+  },
+  "bridge_opponent": {
+    "name": "zEROmERCYcREW",
+    "serverId": "115",
+    "tag": "zmc",
+    "todayScore": 456381721,
+    "unionId": "31022",
+    "unionScore": 1
+  },
+  "bridge_daily_stages": [
+    {
+      "activityId": 580010101,
+      "day": 1,
+      "loserScore": 937204536,
+      "mvpPlayer": "McLovins",
+      "mvpPlayerId": "124709462131",
+      "mvpScore": 50018048,
+      "mvpUnionId": "31022",
+      "opponentScore": 1129388258,
+      "ownScore": 937204536,
+      "winner": "opponent",
+      "winnerScore": 1129388258,
+      "winnerTag": "zmc",
+      "winnerUnionId": "31022"
+    }
+  ],
+  "daily_stages": [
+    {
+      "day": "mon",
+      "stage_num": 1,
+      "wins_awarded": 1,
+      "home_points": 937204536,
+      "opp_points": 1129388258,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    }
+  ]
+}

@@ -277,5 +277,36 @@
     ],
     "captured_at_approximate": false,
     "data_version": "bf2828da0e"
+  },
+  {
+    "id": "2026-12-12",
+    "home": {
+      "tag": "P1MP",
+      "name": "JU1CE",
+      "server": "S117"
+    },
+    "opponent": {
+      "tag": "zmc",
+      "name": "zEROmERCYcREW",
+      "server": "S115"
+    },
+    "status": "in_progress",
+    "score": {
+      "home": 0,
+      "opp": 1
+    },
+    "decided": null,
+    "weekly_points": {
+      "home": 922402839,
+      "opp": 1129388258
+    },
+    "members": 97,
+    "captured_at_server": "2026-12-08T07:00:21-02:00",
+    "capture_window_server": [
+      "2026-12-08T07:00:21-02:00",
+      "2026-12-08T07:00:21-02:00"
+    ],
+    "captured_at_approximate": false,
+    "data_version": "ceb70f1659"
   }
 ]
