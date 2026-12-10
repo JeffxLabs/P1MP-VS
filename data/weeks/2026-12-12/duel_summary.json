@@ -3,7 +3,7 @@
     "name": "JU1CE",
     "serverId": "117",
     "tag": "P1MP",
-    "todayScore": 384291883,
+    "todayScore": 984166472,
     "unionId": "31658",
     "unionScore": 0
   },
@@ -11,9 +11,9 @@
     "name": "zEROmERCYcREW",
     "serverId": "115",
     "tag": "zmc",
-    "todayScore": 456381721,
+    "todayScore": 1394584427,
     "unionId": "31022",
-    "unionScore": 1
+    "unionScore": 5
   },
   "bridge_daily_stages": [
     {
@@ -30,6 +30,36 @@
       "winnerScore": 1129388258,
       "winnerTag": "zmc",
       "winnerUnionId": "31022"
+    },
+    {
+      "activityId": 580010201,
+      "day": 2,
+      "loserScore": 629882471,
+      "mvpPlayer": "RyeWhiskey",
+      "mvpPlayerId": "123788492915",
+      "mvpScore": 17028409,
+      "mvpUnionId": "31022",
+      "opponentScore": 748136020,
+      "ownScore": 629882471,
+      "winner": "opponent",
+      "winnerScore": 748136020,
+      "winnerTag": "zmc",
+      "winnerUnionId": "31022"
+    },
+    {
+      "activityId": 580010301,
+      "day": 3,
+      "loserScore": 655960202,
+      "mvpPlayer": "BananaBread",
+      "mvpPlayerId": "124109430899",
+      "mvpScore": 30621158,
+      "mvpUnionId": "31022",
+      "opponentScore": 829594170,
+      "ownScore": 655960202,
+      "winner": "opponent",
+      "winnerScore": 829594170,
+      "winnerTag": "zmc",
+      "winnerUnionId": "31022"
     }
   ],
   "daily_stages": [
@@ -39,6 +69,24 @@
       "wins_awarded": 1,
       "home_points": 937204536,
       "opp_points": 1129388258,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "tue",
+      "stage_num": 2,
+      "wins_awarded": 2,
+      "home_points": 629882471,
+      "opp_points": 748136020,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "wed",
+      "stage_num": 3,
+      "wins_awarded": 2,
+      "home_points": 655960202,
+      "opp_points": 829594170,
       "winner": "opp",
       "source": "bridge_daily_battle_info"
     }

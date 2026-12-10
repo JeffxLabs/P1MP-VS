@@ -1,0 +1,290 @@
+{
+  "id": "2026-12-12",
+  "home": {
+    "tag": "P1MP",
+    "name": "JU1CE",
+    "server": "S117"
+  },
+  "opponent": {
+    "tag": "zmc",
+    "name": "zEROmERCYcREW",
+    "server": "S115"
+  },
+  "status": "in_progress",
+  "live_tabs": [],
+  "captured_at_server": "2026-12-10T07:00:22-02:00",
+  "capture_window_server": [
+    "2026-12-08T07:00:21-02:00",
+    "2026-12-10T07:00:22-02:00"
+  ],
+  "captured_at_approximate": false,
+  "snapshots": {
+    "mon": {
+      "at": "2026-12-08T07:00:21-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "tue": {
+      "at": "2026-12-10T07:00:22-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "wed": {
+      "at": "2026-12-10T07:00:22-02:00",
+      "source": "capture log",
+      "approximate": false
+    }
+  },
+  "score": {
+    "home": 0,
+    "opp": 5
+  },
+  "wins_remaining": 8,
+  "decided": null,
+  "leading_live": {},
+  "total_wins": 13,
+  "wins_to_clinch": 7,
+  "weekly_points": {
+    "home": 2190134275,
+    "opp": 2704865648
+  },
+  "official_points": null,
+  "quota": 11400000,
+  "home_quota": {
+    "met": 74,
+    "near": 3,
+    "below": 19,
+    "members": 96,
+    "left": 4,
+    "zero_points": 0,
+    "new_members": 3
+  },
+  "roster": {
+    "members": 96,
+    "source": "query_public_info+memberDic",
+    "captured_at_server": "2026-12-10T07:00:22-02:00",
+    "snapshot_days": [
+      "tue",
+      "thu"
+    ]
+  },
+  "stages": [
+    {
+      "day": "mon",
+      "stage": 1,
+      "wins": 1,
+      "status": "final",
+      "home_points": 937204536,
+      "opp_points": 1129388258,
+      "home_players": 94,
+      "opp_players": 98,
+      "winner": "opp",
+      "margin": 192183722,
+      "home_share": 45.35,
+      "home_top10_share": 31.7,
+      "home_median": 7740484,
+      "mvp_home": {
+        "player": "Shunter",
+        "points": 46947670,
+        "rank": 2
+      },
+      "mvp_opp": {
+        "player": "McLovins",
+        "points": 50018048,
+        "rank": 1
+      }
+    },
+    {
+      "day": "tue",
+      "stage": 2,
+      "wins": 2,
+      "status": "final",
+      "home_points": 629882471,
+      "opp_points": 748136020,
+      "home_players": 92,
+      "opp_players": 97,
+      "winner": "opp",
+      "margin": 118253549,
+      "home_share": 45.71,
+      "home_top10_share": 19.5,
+      "home_median": 7203083,
+      "mvp_home": {
+        "player": "Rango46",
+        "points": 15145661,
+        "rank": 5
+      },
+      "mvp_opp": {
+        "player": "RyeWhiskey",
+        "points": 17028409,
+        "rank": 1
+      }
+    },
+    {
+      "day": "wed",
+      "stage": 3,
+      "wins": 2,
+      "status": "final",
+      "home_points": 655960202,
+      "opp_points": 829594170,
+      "home_players": 93,
+      "opp_players": 98,
+      "winner": "opp",
+      "margin": 173633968,
+      "home_share": 44.16,
+      "home_top10_share": 24.1,
+      "home_median": 7272723,
+      "mvp_home": {
+        "player": "Agam0017",
+        "points": 25122338,
+        "rank": 4
+      },
+      "mvp_opp": {
+        "player": "BananaBread",
+        "points": 30621158,
+        "rank": 1
+      }
+    },
+    {
+      "day": "thu",
+      "stage": 4,
+      "wins": 2,
+      "status": "pending",
+      "home_points": 0,
+      "opp_points": 0,
+      "home_players": 0,
+      "opp_players": 0,
+      "winner": null,
+      "margin": 0,
+      "home_share": null,
+      "home_top10_share": null,
+      "home_median": 0,
+      "mvp_home": null,
+      "mvp_opp": null
+    },
+    {
+      "day": "fri",
+      "stage": 5,
+      "wins": 2,
+      "status": "pending",
+      "home_points": 0,
+      "opp_points": 0,
+      "home_players": 0,
+      "opp_players": 0,
+      "winner": null,
+      "margin": 0,
+      "home_share": null,
+      "home_top10_share": null,
+      "home_median": 0,
+      "mvp_home": null,
+      "mvp_opp": null
+    },
+    {
+      "day": "sat",
+      "stage": 6,
+      "wins": 4,
+      "status": "pending",
+      "home_points": 0,
+      "opp_points": 0,
+      "home_players": 0,
+      "opp_players": 0,
+      "winner": null,
+      "margin": 0,
+      "home_share": null,
+      "home_top10_share": null,
+      "home_median": 0,
+      "mvp_home": null,
+      "mvp_opp": null
+    }
+  ],
+  "integrity": {
+    "tabs": {
+      "mon": {
+        "rows": 192,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "tue": {
+        "rows": 189,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "wed": {
+        "rows": 191,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "thu": {
+        "rows": 0,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "fri": {
+        "rows": 0,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "sat": {
+        "rows": 0,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "week": {
+        "rows": 201,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      }
+    },
+    "checksum": {
+      "exact": 195,
+      "mismatch": 2,
+      "left": 4
+    },
+    "checksum_issues": [
+      {
+        "player": "GMAFrog",
+        "tag": "P1MP",
+        "weekly": 11387700,
+        "sum_days": 23724102,
+        "diff": -12336402,
+        "status": "mismatch"
+      },
+      {
+        "player": "DoubleH00ters",
+        "tag": "P1MP",
+        "weekly": 3934914,
+        "sum_days": 13708301,
+        "diff": -9773387,
+        "status": "mismatch"
+      }
+    ]
+  },
+  "notes": []
+}

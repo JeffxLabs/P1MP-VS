@@ -293,20 +293,20 @@ window.VS_MANIFEST = [
     "status": "in_progress",
     "score": {
       "home": 0,
-      "opp": 1
+      "opp": 5
     },
     "decided": null,
     "weekly_points": {
-      "home": 922402839,
-      "opp": 1129388258
+      "home": 2190134275,
+      "opp": 2704865648
     },
-    "members": 97,
-    "captured_at_server": "2026-12-08T07:00:21-02:00",
+    "members": 96,
+    "captured_at_server": "2026-12-10T07:00:22-02:00",
     "capture_window_server": [
       "2026-12-08T07:00:21-02:00",
-      "2026-12-08T07:00:21-02:00"
+      "2026-12-10T07:00:22-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "ceb70f1659"
+    "data_version": "cdc0fcc7c5"
   }
 ];

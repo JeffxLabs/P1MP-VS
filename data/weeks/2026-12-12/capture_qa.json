@@ -6,6 +6,20 @@
       "rows": 192,
       "unresolved": {},
       "captured_at": "2026-12-08T07:00:21-02:00"
+    },
+    "tue": {
+      "tab": "tue",
+      "capture_mode": "bridge",
+      "rows": 189,
+      "unresolved": {},
+      "captured_at": "2026-12-10T07:00:22-02:00"
+    },
+    "wed": {
+      "tab": "wed",
+      "capture_mode": "bridge",
+      "rows": 191,
+      "unresolved": {},
+      "captured_at": "2026-12-10T07:00:22-02:00"
     }
   },
   "week": "2026-12-12",
@@ -14,15 +28,15 @@
   "capture_mode": "bridge",
   "ok": true,
   "roster": {
-    "count": 97,
+    "count": 96,
     "source": "query_public_info+memberDic",
-    "captured_at": "2026-12-08T07:00:21-02:00",
-    "snapshot_day": "tue",
-    "with_join_time": 97
+    "captured_at": "2026-12-10T07:00:22-02:00",
+    "snapshot_day": "thu",
+    "with_join_time": 96
   },
   "season_contribution": {
     "status": "error",
     "error": "EOF from ApparatchikBridge socket",
-    "captured_at": "2026-12-08T07:00:21-02:00"
+    "captured_at": "2026-12-10T07:00:22-02:00"
   }
 }

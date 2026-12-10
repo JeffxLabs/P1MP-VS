@@ -10,7 +10,19 @@
       "device": "127.0.0.1:5585",
       "profile": "p1mp",
       "capture_mode": "bridge"
+    },
+    {
+      "started_server": "2026-12-10T07:00:20-02:00",
+      "ended_server": "2026-12-10T07:00:22-02:00",
+      "started_utc": "2026-12-10T09:00:20+00:00",
+      "tabs": [
+        "tue",
+        "wed"
+      ],
+      "device": "127.0.0.1:5585",
+      "profile": "p1mp",
+      "capture_mode": "bridge"
     }
   ],
-  "last_capture_server": "2026-12-08T07:00:21-02:00"
+  "last_capture_server": "2026-12-10T07:00:22-02:00"
 }
