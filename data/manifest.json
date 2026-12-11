@@ -293,20 +293,20 @@
     "status": "in_progress",
     "score": {
       "home": 0,
-      "opp": 5
+      "opp": 7
     },
-    "decided": null,
+    "decided": "opp",
     "weekly_points": {
-      "home": 2190134275,
-      "opp": 2704865648
+      "home": 3888878284,
+      "opp": 4808995822
     },
     "members": 96,
-    "captured_at_server": "2026-12-10T07:00:22-02:00",
+    "captured_at_server": "2026-12-11T07:00:49-02:00",
     "capture_window_server": [
       "2026-12-08T07:00:21-02:00",
-      "2026-12-10T07:00:22-02:00"
+      "2026-12-11T07:00:49-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "cdc0fcc7c5"
+    "data_version": "c869f85e60"
   }
 ]

@@ -12,10 +12,10 @@
   },
   "status": "in_progress",
   "live_tabs": [],
-  "captured_at_server": "2026-12-10T07:00:22-02:00",
+  "captured_at_server": "2026-12-11T07:00:49-02:00",
   "capture_window_server": [
     "2026-12-08T07:00:21-02:00",
-    "2026-12-10T07:00:22-02:00"
+    "2026-12-11T07:00:49-02:00"
   ],
   "captured_at_approximate": false,
   "snapshots": {
@@ -33,27 +33,32 @@
       "at": "2026-12-10T07:00:22-02:00",
       "source": "capture log",
       "approximate": false
+    },
+    "thu": {
+      "at": "2026-12-11T07:00:49-02:00",
+      "source": "capture log",
+      "approximate": false
     }
   },
   "score": {
     "home": 0,
-    "opp": 5
+    "opp": 7
   },
-  "wins_remaining": 8,
-  "decided": null,
+  "wins_remaining": 6,
+  "decided": "opp",
   "leading_live": {},
   "total_wins": 13,
   "wins_to_clinch": 7,
   "weekly_points": {
-    "home": 2190134275,
-    "opp": 2704865648
+    "home": 3888878284,
+    "opp": 4808995822
   },
   "official_points": null,
   "quota": 11400000,
   "home_quota": {
-    "met": 74,
-    "near": 3,
-    "below": 19,
+    "met": 88,
+    "near": 0,
+    "below": 8,
     "members": 96,
     "left": 4,
     "zero_points": 0,
@@ -62,10 +67,11 @@
   "roster": {
     "members": 96,
     "source": "query_public_info+memberDic",
-    "captured_at_server": "2026-12-10T07:00:22-02:00",
+    "captured_at_server": "2026-12-11T07:00:49-02:00",
     "snapshot_days": [
       "tue",
-      "thu"
+      "thu",
+      "fri"
     ]
   },
   "stages": [
@@ -148,18 +154,26 @@
       "day": "thu",
       "stage": 4,
       "wins": 2,
-      "status": "pending",
-      "home_points": 0,
-      "opp_points": 0,
-      "home_players": 0,
-      "opp_players": 0,
-      "winner": null,
-      "margin": 0,
-      "home_share": null,
-      "home_top10_share": null,
-      "home_median": 0,
-      "mvp_home": null,
-      "mvp_opp": null
+      "status": "final",
+      "home_points": 1698744009,
+      "opp_points": 2104130174,
+      "home_players": 94,
+      "opp_players": 97,
+      "winner": "opp",
+      "margin": 405386165,
+      "home_share": 44.67,
+      "home_top10_share": 21.9,
+      "home_median": 17012440,
+      "mvp_home": {
+        "player": "RollingStoners",
+        "points": 51518102,
+        "rank": 2
+      },
+      "mvp_opp": {
+        "player": "Johng",
+        "points": 57263278,
+        "rank": 1
+      }
     },
     {
       "day": "fri",
@@ -226,7 +240,7 @@
         "live": false
       },
       "thu": {
-        "rows": 0,
+        "rows": 191,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -253,7 +267,7 @@
         "live": false
       },
       "week": {
-        "rows": 201,
+        "rows": 202,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -263,25 +277,41 @@
       }
     },
     "checksum": {
-      "exact": 195,
-      "mismatch": 2,
+      "exact": 194,
+      "mismatch": 4,
       "left": 4
     },
     "checksum_issues": [
       {
-        "player": "GMAFrog",
+        "player": "GrandmaFrog",
         "tag": "P1MP",
-        "weekly": 11387700,
-        "sum_days": 23724102,
-        "diff": -12336402,
+        "weekly": 12336402,
+        "sum_days": 40136476,
+        "diff": -27800074,
         "status": "mismatch"
       },
       {
         "player": "DoubleH00ters",
         "tag": "P1MP",
         "weekly": 3934914,
-        "sum_days": 13708301,
-        "diff": -9773387,
+        "sum_days": 23970597,
+        "diff": -20035683,
+        "status": "mismatch"
+      },
+      {
+        "player": "Wild-Turkey",
+        "tag": "zmc",
+        "weekly": 27140141,
+        "sum_days": 0,
+        "diff": 27140141,
+        "status": "mismatch"
+      },
+      {
+        "player": "WildTurkey-와터",
+        "tag": "zmc",
+        "weekly": 21811750,
+        "sum_days": 48951891,
+        "diff": -27140141,
         "status": "mismatch"
       }
     ]

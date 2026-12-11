@@ -3,7 +3,7 @@
     "name": "JU1CE",
     "serverId": "117",
     "tag": "P1MP",
-    "todayScore": 984166472,
+    "todayScore": 240683382,
     "unionId": "31658",
     "unionScore": 0
   },
@@ -11,9 +11,9 @@
     "name": "zEROmERCYcREW",
     "serverId": "115",
     "tag": "zmc",
-    "todayScore": 1394584427,
+    "todayScore": 333270181,
     "unionId": "31022",
-    "unionScore": 5
+    "unionScore": 7
   },
   "bridge_daily_stages": [
     {
@@ -60,6 +60,21 @@
       "winnerScore": 829594170,
       "winnerTag": "zmc",
       "winnerUnionId": "31022"
+    },
+    {
+      "activityId": 580010401,
+      "day": 4,
+      "loserScore": 1698744009,
+      "mvpPlayer": "Johng",
+      "mvpPlayerId": "125715374195",
+      "mvpScore": 57263278,
+      "mvpUnionId": "31022",
+      "opponentScore": 2104130174,
+      "ownScore": 1698744009,
+      "winner": "opponent",
+      "winnerScore": 2104130174,
+      "winnerTag": "zmc",
+      "winnerUnionId": "31022"
     }
   ],
   "daily_stages": [
@@ -87,6 +102,15 @@
       "wins_awarded": 2,
       "home_points": 655960202,
       "opp_points": 829594170,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "thu",
+      "stage_num": 4,
+      "wins_awarded": 2,
+      "home_points": 1698744009,
+      "opp_points": 2104130174,
       "winner": "opp",
       "source": "bridge_daily_battle_info"
     }
