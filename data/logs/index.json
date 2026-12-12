@@ -4,13 +4,13 @@
   "alliance_id": "31658",
   "alliance_tag": "P1MP",
   "alliance_name": "JU1CE",
-  "updated_at_utc": "2026-12-12T01:22:36Z",
+  "updated_at_utc": "2026-12-12T01:22:56Z",
   "months": [
     {
       "month": "2026-12",
-      "data_version": "571db42559",
+      "data_version": "9d29fcca64",
       "oplogs": 2709,
-      "combats": 196,
+      "combats": 197,
       "war": 2621,
       "members": 39,
       "tech": 13,
@@ -20,7 +20,7 @@
     },
     {
       "month": "2026-11",
-      "data_version": "21b210fc9b",
+      "data_version": "9909064f7a",
       "oplogs": 102,
       "combats": 29,
       "war": 0,
@@ -32,7 +32,7 @@
     },
     {
       "month": "2026-10",
-      "data_version": "3bde6c6e33",
+      "data_version": "3760f1982a",
       "oplogs": 172,
       "combats": 0,
       "war": 0,
@@ -44,7 +44,7 @@
     },
     {
       "month": "2026-09",
-      "data_version": "6a55fdc58f",
+      "data_version": "1ef07bb949",
       "oplogs": 221,
       "combats": 0,
       "war": 0,
@@ -56,7 +56,7 @@
     },
     {
       "month": "2026-08",
-      "data_version": "ab7acf939d",
+      "data_version": "09c030d553",
       "oplogs": 109,
       "combats": 0,
       "war": 0,
@@ -68,7 +68,7 @@
     },
     {
       "month": "2026-07",
-      "data_version": "1fd0b7992a",
+      "data_version": "aa28b9723d",
       "oplogs": 3,
       "combats": 0,
       "war": 0,
