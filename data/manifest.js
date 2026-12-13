@@ -290,23 +290,23 @@ window.VS_MANIFEST = [
       "name": "zEROmERCYcREW",
       "server": "S115"
     },
-    "status": "in_progress",
+    "status": "final",
     "score": {
       "home": 0,
-      "opp": 7
+      "opp": 13
     },
     "decided": "opp",
     "weekly_points": {
-      "home": 3888878284,
-      "opp": 4808995822
+      "home": 5002605142,
+      "opp": 6202365499
     },
-    "members": 96,
-    "captured_at_server": "2026-12-11T07:00:49-02:00",
+    "members": 97,
+    "captured_at_server": "2026-12-12T23:41:25-02:00",
     "capture_window_server": [
       "2026-12-08T07:00:21-02:00",
-      "2026-12-11T07:00:49-02:00"
+      "2026-12-12T23:41:25-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "c869f85e60"
+    "data_version": "125e099749"
   }
 ];

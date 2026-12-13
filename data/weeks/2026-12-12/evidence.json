@@ -1,33 +1,35 @@
 {
   "accepted": true,
   "account": "p1mp",
-  "archive_commit": "f2eef19972d472280ca983bdf9187d182f34051c",
-  "archive_path": "runs/2026-12-12/77854B40-62DD-4ED7-BAE5-6CFFEFF9050D/p1mp",
+  "archive_commit": "25f595b9e13765baee45ea720f5dcea286561fae",
+  "archive_path": "runs/2026-12-12/D3D4029F-BBE3-48DB-A862-5866AA26520D/p1mp",
   "capture": {
     "account": "p1mp",
     "capture_mode": "bridge",
-    "captured_tabs": [
-      "thu"
-    ],
     "ocr_backend": "bridge-direct",
-    "partial_week": true,
-    "sealed_at": "2026-12-11T09:00:49.443303+00:00",
-    "site_source_commit": "8bd65bcb650d48e35e20d20a1d8b728bb6d1f6cc",
-    "verified_tabs": [
-      "mon",
-      "tue",
-      "wed",
-      "thu"
-    ],
+    "sealed_at": "2026-12-13T01:41:25.209356+00:00",
+    "site_source_commit": "eee489b42dcd8a4cc85bd67e9bffb6904c03a869",
+    "warnings": {
+      "checksum_issues": [
+        {
+          "diff": -1947934,
+          "player": "BORZ-95",
+          "status": "mismatch",
+          "sum_days": 50342644,
+          "tag": "P1MP",
+          "weekly": 48394710
+        }
+      ]
+    },
     "week": "2026-12-12",
-    "worker_sha256": "8dfdf32b1727ad8855ccc41751f70100661da58f095d2d89e4047be3a3a2a534",
+    "worker_sha256": "50a7acf623ec63ba2d15f867d8635c46a1233b570ef402ee2913011c89197ec7",
     "worker_version": 1
   },
   "capture_events": 0,
   "capture_mode": "bridge",
   "chunks": [],
   "evidence_file": "bridge-evidence.json",
-  "job_id": "77854B40-62DD-4ED7-BAE5-6CFFEFF9050D",
+  "job_id": "D3D4029F-BBE3-48DB-A862-5866AA26520D",
   "purpose": "capture",
   "repository": "git@github.com:JeffxLabs/P1MP-VS.git",
   "requested_accounts": [
