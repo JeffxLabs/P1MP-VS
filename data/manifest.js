@@ -308,5 +308,36 @@ window.VS_MANIFEST = [
     ],
     "captured_at_approximate": false,
     "data_version": "125e099749"
+  },
+  {
+    "id": "2026-12-19",
+    "home": {
+      "tag": "P1MP",
+      "name": "JU1CE",
+      "server": "S117"
+    },
+    "opponent": {
+      "tag": "DmZ",
+      "name": "DemilitarizedZone",
+      "server": "S115"
+    },
+    "status": "in_progress",
+    "score": {
+      "home": 8,
+      "opp": 1
+    },
+    "decided": "home",
+    "weekly_points": {
+      "home": 4740830247,
+      "opp": 3963181927
+    },
+    "members": 98,
+    "captured_at_server": "2026-12-19T07:00:36-02:00",
+    "capture_window_server": [
+      "2026-12-19T07:00:36-02:00",
+      "2026-12-19T07:00:36-02:00"
+    ],
+    "captured_at_approximate": false,
+    "data_version": "1273b9383d"
   }
 ];
