@@ -1,0 +1,316 @@
+{
+  "id": "2026-12-19",
+  "home": {
+    "tag": "P1MP",
+    "name": "JU1CE",
+    "server": "S117"
+  },
+  "opponent": {
+    "tag": "DmZ",
+    "name": "DemilitarizedZone",
+    "server": "S115"
+  },
+  "status": "final",
+  "live_tabs": [],
+  "captured_at_server": "2026-12-19T23:00:50-02:00",
+  "capture_window_server": [
+    "2026-12-19T07:00:36-02:00",
+    "2026-12-19T23:00:50-02:00"
+  ],
+  "captured_at_approximate": false,
+  "snapshots": {
+    "mon": {
+      "at": "2026-12-19T07:00:36-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "tue": {
+      "at": "2026-12-19T07:00:36-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "wed": {
+      "at": "2026-12-19T07:00:36-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "thu": {
+      "at": "2026-12-19T07:00:36-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "fri": {
+      "at": "2026-12-19T07:00:36-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "sat": {
+      "at": "2026-12-19T23:00:50-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "week": {
+      "at": "2026-12-19T23:00:50-02:00",
+      "source": "capture log",
+      "approximate": false
+    }
+  },
+  "score": {
+    "home": 12,
+    "opp": 1
+  },
+  "wins_remaining": 0,
+  "decided": "home",
+  "leading_live": {},
+  "total_wins": 13,
+  "wins_to_clinch": 7,
+  "weekly_points": {
+    "home": 5211993188,
+    "opp": 4306788991
+  },
+  "official_points": null,
+  "quota": 11400000,
+  "home_quota": {
+    "met": 92,
+    "near": 0,
+    "below": 6,
+    "members": 98,
+    "left": 0,
+    "zero_points": 1,
+    "new_members": 1
+  },
+  "roster": {
+    "members": 98,
+    "source": "query_public_info+memberDic",
+    "captured_at_server": "2026-12-19T23:00:50-02:00",
+    "snapshot_days": [
+      "sat"
+    ]
+  },
+  "stages": [
+    {
+      "day": "mon",
+      "stage": 1,
+      "wins": 1,
+      "status": "final",
+      "home_points": 931216711,
+      "opp_points": 980779406,
+      "home_players": 93,
+      "opp_players": 76,
+      "winner": "opp",
+      "margin": 49562695,
+      "home_share": 48.7,
+      "home_top10_share": 31.9,
+      "home_median": 7814814,
+      "mvp_home": {
+        "player": "JimmyJam",
+        "points": 48214492,
+        "rank": 1
+      },
+      "mvp_opp": {
+        "player": "BourbTastic🥃🥃",
+        "points": 35705654,
+        "rank": 4
+      }
+    },
+    {
+      "day": "tue",
+      "stage": 2,
+      "wins": 2,
+      "status": "final",
+      "home_points": 636393866,
+      "opp_points": 632934054,
+      "home_players": 94,
+      "opp_players": 75,
+      "winner": "home",
+      "margin": 3459812,
+      "home_share": 50.14,
+      "home_top10_share": 18.9,
+      "home_median": 7210223,
+      "mvp_home": {
+        "player": "Shunter",
+        "points": 14324736,
+        "rank": 3
+      },
+      "mvp_opp": {
+        "player": "Caney",
+        "points": 16316080,
+        "rank": 1
+      }
+    },
+    {
+      "day": "wed",
+      "stage": 3,
+      "wins": 2,
+      "status": "final",
+      "home_points": 658995440,
+      "opp_points": 566910123,
+      "home_players": 93,
+      "opp_players": 77,
+      "winner": "home",
+      "margin": 92085317,
+      "home_share": 53.76,
+      "home_top10_share": 22.8,
+      "home_median": 7191563,
+      "mvp_home": {
+        "player": "InvaderPimp",
+        "points": 21450499,
+        "rank": 1
+      },
+      "mvp_opp": {
+        "player": "Pena0606",
+        "points": 20762674,
+        "rank": 2
+      }
+    },
+    {
+      "day": "thu",
+      "stage": 4,
+      "wins": 2,
+      "status": "final",
+      "home_points": 1893153657,
+      "opp_points": 1571992319,
+      "home_players": 90,
+      "opp_players": 77,
+      "winner": "home",
+      "margin": 321161338,
+      "home_share": 54.63,
+      "home_top10_share": 23.4,
+      "home_median": 19409592,
+      "mvp_home": {
+        "player": "PhantomLord",
+        "points": 55240226,
+        "rank": 2
+      },
+      "mvp_opp": {
+        "player": "DAISYDUCK’ISH’",
+        "points": 63126618,
+        "rank": 1
+      }
+    },
+    {
+      "day": "fri",
+      "stage": 5,
+      "wins": 2,
+      "status": "final",
+      "home_points": 621070573,
+      "opp_points": 583730380,
+      "home_players": 95,
+      "opp_players": 77,
+      "winner": "home",
+      "margin": 37340193,
+      "home_share": 51.55,
+      "home_top10_share": 20.4,
+      "home_median": 5870748,
+      "mvp_home": {
+        "player": "alggagi",
+        "points": 22160543,
+        "rank": 1
+      },
+      "mvp_opp": {
+        "player": "Sinsoflust",
+        "points": 21584305,
+        "rank": 2
+      }
+    },
+    {
+      "day": "sat",
+      "stage": 6,
+      "wins": 4,
+      "status": "final",
+      "home_points": 468864965,
+      "opp_points": 364485417,
+      "home_players": 93,
+      "opp_players": 80,
+      "winner": "home",
+      "margin": 104379548,
+      "home_share": 56.26,
+      "home_top10_share": 30.2,
+      "home_median": 3543864,
+      "mvp_home": {
+        "player": "WHITELINE876",
+        "points": 28167676,
+        "rank": 1
+      },
+      "mvp_opp": {
+        "player": "-THOR-",
+        "points": 27434623,
+        "rank": 2
+      }
+    }
+  ],
+  "integrity": {
+    "tabs": {
+      "mon": {
+        "rows": 169,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "tue": {
+        "rows": 169,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "wed": {
+        "rows": 170,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "thu": {
+        "rows": 167,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "fri": {
+        "rows": 172,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "sat": {
+        "rows": 173,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "week": {
+        "rows": 178,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      }
+    },
+    "checksum": {
+      "exact": 177,
+      "joined": 2,
+      "left": 1
+    },
+    "checksum_issues": []
+  },
+  "notes": []
+}

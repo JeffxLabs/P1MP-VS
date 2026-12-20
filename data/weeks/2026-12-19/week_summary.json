@@ -12,10 +12,10 @@
   },
   "status": "final",
   "live_tabs": [],
-  "captured_at_server": "2026-12-19T22:59:48-02:00",
+  "captured_at_server": "2026-12-19T23:00:50-02:00",
   "capture_window_server": [
     "2026-12-19T07:00:36-02:00",
-    "2026-12-19T22:59:48-02:00"
+    "2026-12-19T23:00:50-02:00"
   ],
   "captured_at_approximate": false,
   "snapshots": {
@@ -45,12 +45,12 @@
       "approximate": false
     },
     "sat": {
-      "at": "2026-12-19T22:59:48-02:00",
+      "at": "2026-12-19T23:00:50-02:00",
       "source": "capture log",
       "approximate": false
     },
     "week": {
-      "at": "2026-12-19T22:59:48-02:00",
+      "at": "2026-12-19T23:00:50-02:00",
       "source": "capture log",
       "approximate": false
     }
@@ -82,7 +82,7 @@
   "roster": {
     "members": 98,
     "source": "query_public_info+memberDic",
-    "captured_at_server": "2026-12-19T22:59:48-02:00",
+    "captured_at_server": "2026-12-19T23:00:50-02:00",
     "snapshot_days": [
       "sat"
     ]
