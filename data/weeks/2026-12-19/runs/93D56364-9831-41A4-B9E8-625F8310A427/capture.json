@@ -1,0 +1,32 @@
+{
+  "runs": [
+    {
+      "started_server": "2026-12-19T07:00:26-02:00",
+      "ended_server": "2026-12-19T07:00:36-02:00",
+      "started_utc": "2026-12-19T09:00:26+00:00",
+      "tabs": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "device": "127.0.0.1:5585",
+      "profile": "p1mp",
+      "capture_mode": "bridge"
+    },
+    {
+      "started_server": "2026-12-19T22:59:39-02:00",
+      "ended_server": "2026-12-19T22:59:48-02:00",
+      "started_utc": "2026-12-20T00:59:39+00:00",
+      "tabs": [
+        "sat",
+        "week"
+      ],
+      "device": "127.0.0.1:5585",
+      "profile": "p1mp",
+      "capture_mode": "bridge"
+    }
+  ],
+  "last_capture_server": "2026-12-19T22:59:48-02:00"
+}

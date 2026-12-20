@@ -321,23 +321,23 @@
       "name": "DemilitarizedZone",
       "server": "S115"
     },
-    "status": "in_progress",
+    "status": "final",
     "score": {
-      "home": 8,
+      "home": 12,
       "opp": 1
     },
     "decided": "home",
     "weekly_points": {
-      "home": 4740830247,
-      "opp": 3963181927
+      "home": 5211993188,
+      "opp": 4306788991
     },
     "members": 98,
-    "captured_at_server": "2026-12-19T07:00:36-02:00",
+    "captured_at_server": "2026-12-19T22:59:48-02:00",
     "capture_window_server": [
       "2026-12-19T07:00:36-02:00",
-      "2026-12-19T07:00:36-02:00"
+      "2026-12-19T22:59:48-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "1273b9383d"
+    "data_version": "890d57881c"
   }
 ]

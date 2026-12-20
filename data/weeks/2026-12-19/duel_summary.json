@@ -3,7 +3,7 @@
     "name": "JU1CE",
     "serverId": "117",
     "tag": "P1MP",
-    "todayScore": 213760701,
+    "todayScore": 468864965,
     "unionId": "31658",
     "unionScore": 8
   },
@@ -11,7 +11,7 @@
     "name": "DemilitarizedZone",
     "serverId": "115",
     "tag": "DmZ",
-    "todayScore": 143127030,
+    "todayScore": 364485417,
     "unionId": "30797",
     "unionScore": 1
   },
@@ -137,6 +137,15 @@
       "opp_points": 583730380,
       "winner": "home",
       "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "sat",
+      "stage_num": 6,
+      "wins_awarded": 4,
+      "home_points": 468864965,
+      "opp_points": 364485417,
+      "winner": "home",
+      "source": "bridge_today_score"
     }
   ]
 }
