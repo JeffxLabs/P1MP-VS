@@ -339,5 +339,36 @@
     ],
     "captured_at_approximate": false,
     "data_version": "939cc652a1"
+  },
+  {
+    "id": "2026-12-26",
+    "home": {
+      "tag": "P1MP",
+      "name": "JU1CE",
+      "server": "S117"
+    },
+    "opponent": {
+      "tag": "FenX",
+      "name": "Теньфеникса",
+      "server": "S115"
+    },
+    "status": "in_progress",
+    "score": {
+      "home": 0,
+      "opp": 1
+    },
+    "decided": null,
+    "weekly_points": {
+      "home": 911586626,
+      "opp": 1033862374
+    },
+    "members": 98,
+    "captured_at_server": "2026-12-22T07:00:34-02:00",
+    "capture_window_server": [
+      "2026-12-22T07:00:34-02:00",
+      "2026-12-22T07:00:34-02:00"
+    ],
+    "captured_at_approximate": false,
+    "data_version": "8b7b123a0b"
   }
 ]

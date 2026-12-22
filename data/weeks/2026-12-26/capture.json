@@ -1,0 +1,16 @@
+{
+  "runs": [
+    {
+      "started_server": "2026-12-22T07:00:24-02:00",
+      "ended_server": "2026-12-22T07:00:34-02:00",
+      "started_utc": "2026-12-22T09:00:24+00:00",
+      "tabs": [
+        "mon"
+      ],
+      "device": "127.0.0.1:5585",
+      "profile": "p1mp",
+      "capture_mode": "bridge"
+    }
+  ],
+  "last_capture_server": "2026-12-22T07:00:34-02:00"
+}

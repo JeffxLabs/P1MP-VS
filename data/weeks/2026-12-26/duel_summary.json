@@ -1,0 +1,46 @@
+{
+  "bridge_own": {
+    "name": "JU1CE",
+    "serverId": "117",
+    "tag": "P1MP",
+    "todayScore": 337982132,
+    "unionId": "31658",
+    "unionScore": 0
+  },
+  "bridge_opponent": {
+    "name": "Теньфеникса",
+    "serverId": "115",
+    "tag": "FenX",
+    "todayScore": 411703829,
+    "unionId": "30791",
+    "unionScore": 1
+  },
+  "bridge_daily_stages": [
+    {
+      "activityId": 580010101,
+      "day": 1,
+      "loserScore": 911586626,
+      "mvpPlayer": "TheRequiem",
+      "mvpPlayerId": "126899568757",
+      "mvpScore": 43524200,
+      "mvpUnionId": "31658",
+      "opponentScore": 1033862374,
+      "ownScore": 911586626,
+      "winner": "opponent",
+      "winnerScore": 1033862374,
+      "winnerTag": "FenX",
+      "winnerUnionId": "30791"
+    }
+  ],
+  "daily_stages": [
+    {
+      "day": "mon",
+      "stage_num": 1,
+      "wins_awarded": 1,
+      "home_points": 911586626,
+      "opp_points": 1033862374,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    }
+  ]
+}
