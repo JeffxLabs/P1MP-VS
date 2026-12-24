@@ -1,0 +1,289 @@
+{
+  "id": "2026-12-26",
+  "home": {
+    "tag": "P1MP",
+    "name": "JU1CE",
+    "server": "S117"
+  },
+  "opponent": {
+    "tag": "FenX",
+    "name": "Теньфеникса",
+    "server": "S115"
+  },
+  "status": "in_progress",
+  "live_tabs": [],
+  "captured_at_server": "2026-12-24T07:00:27-02:00",
+  "capture_window_server": [
+    "2026-12-22T07:00:34-02:00",
+    "2026-12-24T07:00:27-02:00"
+  ],
+  "captured_at_approximate": false,
+  "snapshots": {
+    "mon": {
+      "at": "2026-12-22T07:00:34-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "tue": {
+      "at": "2026-12-24T07:00:27-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "wed": {
+      "at": "2026-12-24T07:00:27-02:00",
+      "source": "capture log",
+      "approximate": false
+    }
+  },
+  "score": {
+    "home": 0,
+    "opp": 5
+  },
+  "wins_remaining": 8,
+  "decided": null,
+  "leading_live": {},
+  "total_wins": 13,
+  "wins_to_clinch": 7,
+  "weekly_points": {
+    "home": 2291102867,
+    "opp": 2596701129
+  },
+  "official_points": null,
+  "quota": 11400000,
+  "home_quota": {
+    "met": 79,
+    "near": 3,
+    "below": 17,
+    "members": 99,
+    "left": 0,
+    "zero_points": 1,
+    "new_members": 1
+  },
+  "roster": {
+    "members": 99,
+    "source": "query_public_info+memberDic",
+    "captured_at_server": "2026-12-24T07:00:27-02:00",
+    "snapshot_days": [
+      "tue",
+      "thu"
+    ]
+  },
+  "stages": [
+    {
+      "day": "mon",
+      "stage": 1,
+      "wins": 1,
+      "status": "final",
+      "home_points": 911586626,
+      "opp_points": 1033862374,
+      "home_players": 96,
+      "opp_players": 92,
+      "winner": "opp",
+      "margin": 122275748,
+      "home_share": 46.86,
+      "home_top10_share": 29.9,
+      "home_median": 7600946,
+      "mvp_home": {
+        "player": "TheRequiem",
+        "points": 43524200,
+        "rank": 1
+      },
+      "mvp_opp": {
+        "player": "1Ратибор",
+        "points": 39341204,
+        "rank": 3
+      }
+    },
+    {
+      "day": "tue",
+      "stage": 2,
+      "wins": 2,
+      "status": "final",
+      "home_points": 628435512,
+      "opp_points": 737511882,
+      "home_players": 96,
+      "opp_players": 96,
+      "winner": "opp",
+      "margin": 109076370,
+      "home_share": 46.01,
+      "home_top10_share": 20.4,
+      "home_median": 7197258,
+      "mvp_home": {
+        "player": "InvaderPimp",
+        "points": 18767594,
+        "rank": 1
+      },
+      "mvp_opp": {
+        "player": "ArianЬIch",
+        "points": 17839969,
+        "rank": 2
+      }
+    },
+    {
+      "day": "wed",
+      "stage": 3,
+      "wins": 2,
+      "status": "final",
+      "home_points": 751080729,
+      "opp_points": 827808986,
+      "home_players": 97,
+      "opp_players": 96,
+      "winner": "opp",
+      "margin": 76728257,
+      "home_share": 47.57,
+      "home_top10_share": 23.0,
+      "home_median": 7572801,
+      "mvp_home": {
+        "player": "AyeGee",
+        "points": 21259162,
+        "rank": 3
+      },
+      "mvp_opp": {
+        "player": "Vitalii125Rus",
+        "points": 22221527,
+        "rank": 1
+      }
+    },
+    {
+      "day": "thu",
+      "stage": 4,
+      "wins": 2,
+      "status": "pending",
+      "home_points": 0,
+      "opp_points": 0,
+      "home_players": 0,
+      "opp_players": 0,
+      "winner": null,
+      "margin": 0,
+      "home_share": null,
+      "home_top10_share": null,
+      "home_median": 0,
+      "mvp_home": null,
+      "mvp_opp": null
+    },
+    {
+      "day": "fri",
+      "stage": 5,
+      "wins": 2,
+      "status": "pending",
+      "home_points": 0,
+      "opp_points": 0,
+      "home_players": 0,
+      "opp_players": 0,
+      "winner": null,
+      "margin": 0,
+      "home_share": null,
+      "home_top10_share": null,
+      "home_median": 0,
+      "mvp_home": null,
+      "mvp_opp": null
+    },
+    {
+      "day": "sat",
+      "stage": 6,
+      "wins": 4,
+      "status": "pending",
+      "home_points": 0,
+      "opp_points": 0,
+      "home_players": 0,
+      "opp_players": 0,
+      "winner": null,
+      "margin": 0,
+      "home_share": null,
+      "home_top10_share": null,
+      "home_median": 0,
+      "mvp_home": null,
+      "mvp_opp": null
+    }
+  ],
+  "integrity": {
+    "tabs": {
+      "mon": {
+        "rows": 188,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "tue": {
+        "rows": 192,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "wed": {
+        "rows": 193,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "thu": {
+        "rows": 0,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "fri": {
+        "rows": 0,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "sat": {
+        "rows": 0,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "week": {
+        "rows": 199,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      }
+    },
+    "checksum": {
+      "exact": 198,
+      "mismatch": 2
+    },
+    "checksum_issues": [
+      {
+        "player": "annabellе",
+        "tag": "FenX",
+        "weekly": 22161599,
+        "sum_days": 0,
+        "diff": 22161599,
+        "status": "mismatch"
+      },
+      {
+        "player": "аннабель",
+        "tag": "FenX",
+        "weekly": 7280274,
+        "sum_days": 29441873,
+        "diff": -22161599,
+        "status": "mismatch"
+      }
+    ]
+  },
+  "notes": []
+}

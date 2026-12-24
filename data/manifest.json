@@ -355,20 +355,20 @@
     "status": "in_progress",
     "score": {
       "home": 0,
-      "opp": 1
+      "opp": 5
     },
     "decided": null,
     "weekly_points": {
-      "home": 911586626,
-      "opp": 1033862374
+      "home": 2291102867,
+      "opp": 2596701129
     },
-    "members": 98,
-    "captured_at_server": "2026-12-22T07:00:34-02:00",
+    "members": 99,
+    "captured_at_server": "2026-12-24T07:00:27-02:00",
     "capture_window_server": [
       "2026-12-22T07:00:34-02:00",
-      "2026-12-22T07:00:34-02:00"
+      "2026-12-24T07:00:27-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "8b7b123a0b"
+    "data_version": "24837bb04b"
   }
 ]
