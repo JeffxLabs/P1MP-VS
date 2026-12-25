@@ -1,0 +1,4686 @@
+{
+  "schema_version": 1,
+  "week": "2026-12-26",
+  "alliance_id": "31658",
+  "alliance_tag": "P1MP",
+  "alliance_name": "JU1CE",
+  "roster_source": "query_public_info+memberDic",
+  "updated_at_server": "2026-12-25T07:01:22-02:00",
+  "member_count": 99,
+  "total_battle_power": 8371134377,
+  "members": [
+    {
+      "player_id": "126899568757",
+      "player": "TheRequiem",
+      "rank": 105,
+      "rank_label": "R5",
+      "position": 0,
+      "join_time_ms": 1785280282642,
+      "join_at_server": "2026-07-28T21:11:22-02:00",
+      "logout_time_ms": 1798183938465,
+      "logout_at_server": "2026-12-25T05:32:18-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 171780772,
+      "power": 171780772,
+      "active_value": 940,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126741684341",
+      "player": "ViE",
+      "rank": 104,
+      "rank_label": "R4",
+      "position": 0,
+      "join_time_ms": 1785799038426,
+      "join_at_server": "2026-08-03T21:17:18-02:00",
+      "logout_time_ms": 1798168662000,
+      "logout_at_server": "2026-12-25T01:17:42-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 189870759,
+      "power": 189870759,
+      "active_value": 1110,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127449677941",
+      "player": "RollingStoners",
+      "rank": 104,
+      "rank_label": "R4",
+      "position": 0,
+      "join_time_ms": 1787824138949,
+      "join_at_server": "2026-08-27T07:48:58-02:00",
+      "logout_time_ms": 1798188965596,
+      "logout_at_server": "2026-12-25T06:56:05-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 166175035,
+      "power": 166175035,
+      "active_value": 1470,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126628741237",
+      "player": "AyeGee",
+      "rank": 104,
+      "rank_label": "R4",
+      "position": 204,
+      "join_time_ms": 1785110281704,
+      "join_at_server": "2026-07-26T21:58:01-02:00",
+      "logout_time_ms": 1798156768178,
+      "logout_at_server": "2026-12-24T21:59:28-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 135722483,
+      "power": 135722483,
+      "active_value": 1210,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127036448885",
+      "player": "Jеff",
+      "rank": 104,
+      "rank_label": "R4",
+      "position": 0,
+      "join_time_ms": 1785858643755,
+      "join_at_server": "2026-08-04T13:50:43-02:00",
+      "logout_time_ms": null,
+      "logout_at_server": null,
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 130400375,
+      "power": 130400375,
+      "active_value": 1120,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127625453685",
+      "player": "chauncey",
+      "rank": 104,
+      "rank_label": "R4",
+      "position": 0,
+      "join_time_ms": 1785339389222,
+      "join_at_server": "2026-07-29T13:36:29-02:00",
+      "logout_time_ms": 1798185838381,
+      "logout_at_server": "2026-12-25T06:03:58-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 126329954,
+      "power": 126329954,
+      "active_value": 1200,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "125871415413",
+      "player": "Disorder762",
+      "rank": 104,
+      "rank_label": "R4",
+      "position": 201,
+      "join_time_ms": 1785073063824,
+      "join_at_server": "2026-07-26T11:37:43-02:00",
+      "logout_time_ms": 1798177602775,
+      "logout_at_server": "2026-12-25T03:46:42-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 116145371,
+      "power": 116145371,
+      "active_value": 1230,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126739660917",
+      "player": "InkedBabyeePIMP",
+      "rank": 104,
+      "rank_label": "R4",
+      "position": 203,
+      "join_time_ms": 1785167741569,
+      "join_at_server": "2026-07-27T13:55:41-02:00",
+      "logout_time_ms": 1798112612987,
+      "logout_at_server": "2026-12-24T09:43:32-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 102211069,
+      "power": 102211069,
+      "active_value": 730,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126168080501",
+      "player": "B3N",
+      "rank": 104,
+      "rank_label": "R4",
+      "position": 0,
+      "join_time_ms": 1785271886666,
+      "join_at_server": "2026-07-28T18:51:26-02:00",
+      "logout_time_ms": 1798151627369,
+      "logout_at_server": "2026-12-24T20:33:47-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 90693999,
+      "power": 90693999,
+      "active_value": 950,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126681055349",
+      "player": "Eldagrim",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785373465411,
+      "join_at_server": "2026-07-29T23:04:25-02:00",
+      "logout_time_ms": 1798181361807,
+      "logout_at_server": "2026-12-25T04:49:21-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 176635179,
+      "power": 176635179,
+      "active_value": 1050,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126993596533",
+      "player": "JimmyJam",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785423281489,
+      "join_at_server": "2026-07-30T12:54:41-02:00",
+      "logout_time_ms": 1798185703166,
+      "logout_at_server": "2026-12-25T06:01:43-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 156042485,
+      "power": 156042485,
+      "active_value": 1380,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127228223605",
+      "player": "WHITELINE876",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1787176710472,
+      "join_at_server": "2026-08-19T19:58:30-02:00",
+      "logout_time_ms": 1798185287642,
+      "logout_at_server": "2026-12-25T05:54:47-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 139016867,
+      "power": 139016867,
+      "active_value": 1500,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126870650997",
+      "player": "InvaderPimp",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785365285420,
+      "join_at_server": "2026-07-29T20:48:05-02:00",
+      "logout_time_ms": null,
+      "logout_at_server": null,
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 130030489,
+      "power": 130030489,
+      "active_value": 1340,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "125890355317",
+      "player": "Shunter",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1788077564292,
+      "join_at_server": "2026-08-30T06:12:44-02:00",
+      "logout_time_ms": null,
+      "logout_at_server": null,
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 122477821,
+      "power": 122477821,
+      "active_value": 1450,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127196545141",
+      "player": "Bad°Boy",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1787822165412,
+      "join_at_server": "2026-08-27T07:16:05-02:00",
+      "logout_time_ms": 1798189008871,
+      "logout_at_server": "2026-12-25T06:56:48-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 118197886,
+      "power": 118197886,
+      "active_value": 1360,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126906794101",
+      "player": "BORZ-95",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1796741092210,
+      "join_at_server": "2026-12-08T12:44:52-02:00",
+      "logout_time_ms": 1798158386262,
+      "logout_at_server": "2026-12-24T22:26:26-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 116186586,
+      "power": 116186586,
+      "active_value": 1370,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127207825525",
+      "player": "alggagi",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785387982950,
+      "join_at_server": "2026-07-30T03:06:22-02:00",
+      "logout_time_ms": 1798184453028,
+      "logout_at_server": "2026-12-25T05:40:53-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 112332009,
+      "power": 112332009,
+      "active_value": 1570,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "128293167221",
+      "player": "Cole64",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785859329805,
+      "join_at_server": "2026-08-04T14:02:09-02:00",
+      "logout_time_ms": 1798169944457,
+      "logout_at_server": "2026-12-25T01:39:04-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 112097589,
+      "power": 112097589,
+      "active_value": 1490,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "128269246581",
+      "player": "Konstantinos86",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1791093945404,
+      "join_at_server": "2026-10-04T04:05:45-02:00",
+      "logout_time_ms": 1798187498308,
+      "logout_at_server": "2026-12-25T06:31:38-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 108587426,
+      "power": 108587426,
+      "active_value": 1070,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127235334261",
+      "player": "ARKAN8",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1791718601566,
+      "join_at_server": "2026-10-11T09:36:41-02:00",
+      "logout_time_ms": 1798181376361,
+      "logout_at_server": "2026-12-25T04:49:36-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 103647231,
+      "power": 103647231,
+      "active_value": 1380,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127036571765",
+      "player": "Brody138",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785590125066,
+      "join_at_server": "2026-08-01T11:15:25-02:00",
+      "logout_time_ms": 1798187752465,
+      "logout_at_server": "2026-12-25T06:35:52-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 103118023,
+      "power": 103118023,
+      "active_value": 1180,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "128217677941",
+      "player": "Agam0017",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1786241602722,
+      "join_at_server": "2026-08-09T00:13:22-02:00",
+      "logout_time_ms": 1798142957830,
+      "logout_at_server": "2026-12-24T18:09:17-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 101032818,
+      "power": 101032818,
+      "active_value": 990,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126543405173",
+      "player": "Elizasnopchenko",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1787835754678,
+      "join_at_server": "2026-08-27T11:02:34-02:00",
+      "logout_time_ms": null,
+      "logout_at_server": null,
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 99969065,
+      "power": 99969065,
+      "active_value": 980,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "128182493301",
+      "player": "Gpa0wl",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1786288348561,
+      "join_at_server": "2026-08-09T13:12:28-02:00",
+      "logout_time_ms": 1798176422879,
+      "logout_at_server": "2026-12-25T03:27:02-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 97066319,
+      "power": 97066319,
+      "active_value": 1140,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126416085109",
+      "player": "Rango46",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1793492867927,
+      "join_at_server": "2026-10-31T22:27:47-02:00",
+      "logout_time_ms": null,
+      "logout_at_server": null,
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 96763000,
+      "power": 96763000,
+      "active_value": 1310,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "125930561653",
+      "player": "NATOO",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1787392869804,
+      "join_at_server": "2026-08-22T08:01:09-02:00",
+      "logout_time_ms": 1798189087817,
+      "logout_at_server": "2026-12-25T06:58:07-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 96432847,
+      "power": 96432847,
+      "active_value": 1100,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "128125395061",
+      "player": "MartyMar",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1788726306118,
+      "join_at_server": "2026-09-06T18:25:06-02:00",
+      "logout_time_ms": 1798181312981,
+      "logout_at_server": "2026-12-25T04:48:32-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 96334469,
+      "power": 96334469,
+      "active_value": 1380,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127465259125",
+      "player": "Chickendog",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785380050019,
+      "join_at_server": "2026-07-30T00:54:10-02:00",
+      "logout_time_ms": 1798174611799,
+      "logout_at_server": "2026-12-25T02:56:51-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 94708760,
+      "power": 94708760,
+      "active_value": 960,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126177001589",
+      "player": "Tyronekiller",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1792290393891,
+      "join_at_server": "2026-10-18T00:26:33-02:00",
+      "logout_time_ms": null,
+      "logout_at_server": null,
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 94169684,
+      "power": 94169684,
+      "active_value": 1650,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "131067379829",
+      "player": "GMAFrog",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785681014096,
+      "join_at_server": "2026-08-02T12:30:14-02:00",
+      "logout_time_ms": 1798176148578,
+      "logout_at_server": "2026-12-25T03:22:28-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 93909800,
+      "power": 93909800,
+      "active_value": 1330,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127356452981",
+      "player": "DarkTime66",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1789768396243,
+      "join_at_server": "2026-09-18T19:53:16-02:00",
+      "logout_time_ms": 1798180033851,
+      "logout_at_server": "2026-12-25T04:27:13-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 93693469,
+      "power": 93693469,
+      "active_value": 810,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127903613045",
+      "player": "BHBH",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1788556863465,
+      "join_at_server": "2026-09-04T19:21:03-02:00",
+      "logout_time_ms": 1798186366929,
+      "logout_at_server": "2026-12-25T06:12:46-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 92251270,
+      "power": 92251270,
+      "active_value": 1370,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127614296181",
+      "player": "Kiki008",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1796509156894,
+      "join_at_server": "2026-12-05T20:19:16-02:00",
+      "logout_time_ms": 1798166383184,
+      "logout_at_server": "2026-12-25T00:39:43-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 91433875,
+      "power": 91433875,
+      "active_value": 1130,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127889768565",
+      "player": "Rzurzu",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1795943631192,
+      "join_at_server": "2026-11-29T07:13:51-02:00",
+      "logout_time_ms": 1798158846558,
+      "logout_at_server": "2026-12-24T22:34:06-02:00",
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 88805019,
+      "power": 88805019,
+      "active_value": 1230,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127734300789",
+      "player": "SingularityPIMP",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1788089149717,
+      "join_at_server": "2026-08-30T09:25:49-02:00",
+      "logout_time_ms": 1798162881776,
+      "logout_at_server": "2026-12-24T23:41:21-02:00",
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 87742664,
+      "power": 87742664,
+      "active_value": 510,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127444058229",
+      "player": "Dogboy",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1789457154863,
+      "join_at_server": "2026-09-15T05:25:54-02:00",
+      "logout_time_ms": 1798152054503,
+      "logout_at_server": "2026-12-24T20:40:54-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 87520987,
+      "power": 87520987,
+      "active_value": 820,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127944843381",
+      "player": "Sinister-Soul",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785540830171,
+      "join_at_server": "2026-07-31T21:33:50-02:00",
+      "logout_time_ms": 1798177583824,
+      "logout_at_server": "2026-12-25T03:46:23-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 86500284,
+      "power": 86500284,
+      "active_value": 1020,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126007566453",
+      "player": "DrZombie",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1794140845449,
+      "join_at_server": "2026-11-08T10:27:25-02:00",
+      "logout_time_ms": 1798182218300,
+      "logout_at_server": "2026-12-25T05:03:38-02:00",
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 84736754,
+      "power": 84736754,
+      "active_value": 1340,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "125925802101",
+      "player": "SadSquatch",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785053464663,
+      "join_at_server": "2026-07-26T06:11:04-02:00",
+      "logout_time_ms": 1798179488379,
+      "logout_at_server": "2026-12-25T04:18:08-02:00",
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 84574773,
+      "power": 84574773,
+      "active_value": 1080,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127503196277",
+      "player": "Analbrutal",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785336045241,
+      "join_at_server": "2026-07-29T12:40:45-02:00",
+      "logout_time_ms": 1798187988388,
+      "logout_at_server": "2026-12-25T06:39:48-02:00",
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 83493154,
+      "power": 83493154,
+      "active_value": 1030,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "128150741109",
+      "player": "Nemesis999",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1795946302273,
+      "join_at_server": "2026-11-29T07:58:22-02:00",
+      "logout_time_ms": 1798188977810,
+      "logout_at_server": "2026-12-25T06:56:17-02:00",
+      "castle_level": 27,
+      "level": 27,
+      "battle_power": 83134338,
+      "power": 83134338,
+      "active_value": 1630,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126838849653",
+      "player": "Bode",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785345683002,
+      "join_at_server": "2026-07-29T15:21:23-02:00",
+      "logout_time_ms": 1798180258302,
+      "logout_at_server": "2026-12-25T04:30:58-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 82519667,
+      "power": 82519667,
+      "active_value": 1400,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "128000172149",
+      "player": "Jony1ºhaish",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1788704157974,
+      "join_at_server": "2026-09-06T12:15:57-02:00",
+      "logout_time_ms": 1798174078380,
+      "logout_at_server": "2026-12-25T02:47:58-02:00",
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 81592185,
+      "power": 81592185,
+      "active_value": 1370,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126010327157",
+      "player": "Skitz0",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785053401296,
+      "join_at_server": "2026-07-26T06:10:01-02:00",
+      "logout_time_ms": null,
+      "logout_at_server": null,
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 80204905,
+      "power": 80204905,
+      "active_value": 1120,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127954968693",
+      "player": "Goodjian",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1788653940117,
+      "join_at_server": "2026-09-05T22:19:00-02:00",
+      "logout_time_ms": 1798183040433,
+      "logout_at_server": "2026-12-25T05:17:20-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 79947457,
+      "power": 79947457,
+      "active_value": 1340,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126889336949",
+      "player": "Tekinsoldier",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1789286070737,
+      "join_at_server": "2026-09-13T05:54:30-02:00",
+      "logout_time_ms": null,
+      "logout_at_server": null,
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 78902124,
+      "power": 78902124,
+      "active_value": 1410,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127089991797",
+      "player": "ZiGGLar-Khan-28",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1796509970509,
+      "join_at_server": "2026-12-05T20:32:50-02:00",
+      "logout_time_ms": 1798186883618,
+      "logout_at_server": "2026-12-25T06:21:23-02:00",
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 78246333,
+      "power": 78246333,
+      "active_value": 1080,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "138982195317",
+      "player": "KILLABWOY2002",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1786211615286,
+      "join_at_server": "2026-08-08T15:53:35-02:00",
+      "logout_time_ms": 1798145027224,
+      "logout_at_server": "2026-12-24T18:43:47-02:00",
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 78241232,
+      "power": 78241232,
+      "active_value": 840,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126074159221",
+      "player": "Mohammad2824",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1790783824143,
+      "join_at_server": "2026-09-30T13:57:04-02:00",
+      "logout_time_ms": 1798182339087,
+      "logout_at_server": "2026-12-25T05:05:39-02:00",
+      "castle_level": 27,
+      "level": 27,
+      "battle_power": 77352022,
+      "power": 77352022,
+      "active_value": 1250,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126732320885",
+      "player": "Elmayo",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785364565839,
+      "join_at_server": "2026-07-29T20:36:05-02:00",
+      "logout_time_ms": 1798150130632,
+      "logout_at_server": "2026-12-24T20:08:50-02:00",
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 75543954,
+      "power": 75543954,
+      "active_value": 340,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127322620021",
+      "player": "Karakhan",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1796563129795,
+      "join_at_server": "2026-12-06T11:18:49-02:00",
+      "logout_time_ms": 1798159825191,
+      "logout_at_server": "2026-12-24T22:50:25-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 75042353,
+      "power": 75042353,
+      "active_value": 1150,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127586975861",
+      "player": "Blockboy5",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785328658728,
+      "join_at_server": "2026-07-29T10:37:38-02:00",
+      "logout_time_ms": 1798173723307,
+      "logout_at_server": "2026-12-25T02:42:03-02:00",
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 74319273,
+      "power": 74319273,
+      "active_value": 1120,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "125973545077",
+      "player": "Slickback",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785194815591,
+      "join_at_server": "2026-07-27T21:26:55-02:00",
+      "logout_time_ms": 1798182367817,
+      "logout_at_server": "2026-12-25T05:06:07-02:00",
+      "castle_level": 27,
+      "level": 27,
+      "battle_power": 73022192,
+      "power": 73022192,
+      "active_value": 1280,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126010376309",
+      "player": "laggingPotato",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785053704716,
+      "join_at_server": "2026-07-26T06:15:04-02:00",
+      "logout_time_ms": null,
+      "logout_at_server": null,
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 72899437,
+      "power": 72899437,
+      "active_value": 1280,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127472410741",
+      "player": "-NERO-",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785351880054,
+      "join_at_server": "2026-07-29T17:04:40-02:00",
+      "logout_time_ms": 1798157968301,
+      "logout_at_server": "2026-12-24T22:19:28-02:00",
+      "castle_level": 26,
+      "level": 26,
+      "battle_power": 70654176,
+      "power": 70654176,
+      "active_value": 860,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126052827253",
+      "player": "1Евгений",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1795366917977,
+      "join_at_server": "2026-11-22T15:01:57-02:00",
+      "logout_time_ms": 1798172686301,
+      "logout_at_server": "2026-12-25T02:24:46-02:00",
+      "castle_level": 26,
+      "level": 26,
+      "battle_power": 69832840,
+      "power": 69832840,
+      "active_value": 1010,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "125888503925",
+      "player": "CuteCat",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785328064683,
+      "join_at_server": "2026-07-29T10:27:44-02:00",
+      "logout_time_ms": 1798181472832,
+      "logout_at_server": "2026-12-25T04:51:12-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 69819907,
+      "power": 69819907,
+      "active_value": 1150,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126693449845",
+      "player": "Bahamut1",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1793130776410,
+      "join_at_server": "2026-10-27T17:52:56-02:00",
+      "logout_time_ms": 1798154445558,
+      "logout_at_server": "2026-12-24T21:20:45-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 69555735,
+      "power": 69555735,
+      "active_value": 610,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126937890933",
+      "player": "robOn8er",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1796501962425,
+      "join_at_server": "2026-12-05T18:19:22-02:00",
+      "logout_time_ms": 1797997187099,
+      "logout_at_server": "2026-12-23T01:39:47-02:00",
+      "castle_level": 27,
+      "level": 27,
+      "battle_power": 69410705,
+      "power": 69410705,
+      "active_value": 80,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127763669109",
+      "player": "RobboUK",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1796589146613,
+      "join_at_server": "2026-12-06T18:32:26-02:00",
+      "logout_time_ms": null,
+      "logout_at_server": null,
+      "castle_level": 26,
+      "level": 26,
+      "battle_power": 68953712,
+      "power": 68953712,
+      "active_value": 890,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "125887275125",
+      "player": "VoltaP1MP",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785401190374,
+      "join_at_server": "2026-07-30T06:46:30-02:00",
+      "logout_time_ms": 1798141368599,
+      "logout_at_server": "2026-12-24T17:42:48-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 68688888,
+      "power": 68688888,
+      "active_value": 510,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126064476277",
+      "player": "PhantomLord",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1787662133156,
+      "join_at_server": "2026-08-25T10:48:53-02:00",
+      "logout_time_ms": 1798188897765,
+      "logout_at_server": "2026-12-25T06:54:57-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 68652658,
+      "power": 68652658,
+      "active_value": 880,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126263402613",
+      "player": "Paul18",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1792471344113,
+      "join_at_server": "2026-10-20T02:42:24-02:00",
+      "logout_time_ms": 1798171785293,
+      "logout_at_server": "2026-12-25T02:09:45-02:00",
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 68294187,
+      "power": 68294187,
+      "active_value": 550,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127460302965",
+      "player": "HAMMERS",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785434495857,
+      "join_at_server": "2026-07-30T16:01:35-02:00",
+      "logout_time_ms": 1798187567817,
+      "logout_at_server": "2026-12-25T06:32:47-02:00",
+      "castle_level": 25,
+      "level": 25,
+      "battle_power": 67537100,
+      "power": 67537100,
+      "active_value": 1090,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126371840117",
+      "player": "Svensen003",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1794140162807,
+      "join_at_server": "2026-11-08T10:16:02-02:00",
+      "logout_time_ms": 1798173194959,
+      "logout_at_server": "2026-12-25T02:33:14-02:00",
+      "castle_level": 27,
+      "level": 27,
+      "battle_power": 65644802,
+      "power": 65644802,
+      "active_value": 1400,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "128102621301",
+      "player": "GoodBabyGirl",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1794088168263,
+      "join_at_server": "2026-11-07T19:49:28-02:00",
+      "logout_time_ms": 1798164012826,
+      "logout_at_server": "2026-12-25T00:00:12-02:00",
+      "castle_level": 26,
+      "level": 26,
+      "battle_power": 65039623,
+      "power": 65039623,
+      "active_value": 620,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126764408949",
+      "player": "HandStrong",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785338783669,
+      "join_at_server": "2026-07-29T13:26:23-02:00",
+      "logout_time_ms": 1798158888297,
+      "logout_at_server": "2026-12-24T22:34:48-02:00",
+      "castle_level": 25,
+      "level": 25,
+      "battle_power": 64991485,
+      "power": 64991485,
+      "active_value": 950,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "125921951861",
+      "player": "archer339",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785244387172,
+      "join_at_server": "2026-07-28T11:13:07-02:00",
+      "logout_time_ms": 1798171198020,
+      "logout_at_server": "2026-12-25T01:59:58-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 64800717,
+      "power": 64800717,
+      "active_value": 970,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "128124518517",
+      "player": "ComandanteMike",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1785421558356,
+      "join_at_server": "2026-07-30T12:25:58-02:00",
+      "logout_time_ms": 1798185999169,
+      "logout_at_server": "2026-12-25T06:06:39-02:00",
+      "castle_level": 24,
+      "level": 24,
+      "battle_power": 64324971,
+      "power": 64324971,
+      "active_value": 920,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126692278389",
+      "player": "Gindzatw",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1787476754733,
+      "join_at_server": "2026-08-23T07:19:14-02:00",
+      "logout_time_ms": 1798187342771,
+      "logout_at_server": "2026-12-25T06:29:02-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 63318493,
+      "power": 63318493,
+      "active_value": 1110,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126890664053",
+      "player": "turkito",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1795944395105,
+      "join_at_server": "2026-11-29T07:26:35-02:00",
+      "logout_time_ms": 1798181767987,
+      "logout_at_server": "2026-12-25T04:56:07-02:00",
+      "castle_level": 26,
+      "level": 26,
+      "battle_power": 63086849,
+      "power": 63086849,
+      "active_value": 1190,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126929625205",
+      "player": "FerylWeaver",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1789286069901,
+      "join_at_server": "2026-09-13T05:54:29-02:00",
+      "logout_time_ms": 1798117277367,
+      "logout_at_server": "2026-12-24T11:01:17-02:00",
+      "castle_level": 26,
+      "level": 26,
+      "battle_power": 62922960,
+      "power": 62922960,
+      "active_value": 840,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126753259637",
+      "player": "2hIgH2cArE",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1786658408999,
+      "join_at_server": "2026-08-13T20:00:08-02:00",
+      "logout_time_ms": 1798180723089,
+      "logout_at_server": "2026-12-25T04:38:43-02:00",
+      "castle_level": 27,
+      "level": 27,
+      "battle_power": 62501317,
+      "power": 62501317,
+      "active_value": 820,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127892086901",
+      "player": "Cikita",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1796592273373,
+      "join_at_server": "2026-12-06T19:24:33-02:00",
+      "logout_time_ms": 1798178298394,
+      "logout_at_server": "2026-12-25T03:58:18-02:00",
+      "castle_level": 27,
+      "level": 27,
+      "battle_power": 59627853,
+      "power": 59627853,
+      "active_value": 0,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "128265347189",
+      "player": "Squad00",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1788728436630,
+      "join_at_server": "2026-09-06T19:00:36-02:00",
+      "logout_time_ms": 1798185060555,
+      "logout_at_server": "2026-12-25T05:51:00-02:00",
+      "castle_level": 27,
+      "level": 27,
+      "battle_power": 58660655,
+      "power": 58660655,
+      "active_value": 1140,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127724683381",
+      "player": "MTC66",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1796589306322,
+      "join_at_server": "2026-12-06T18:35:06-02:00",
+      "logout_time_ms": 1798151218228,
+      "logout_at_server": "2026-12-24T20:26:58-02:00",
+      "castle_level": 25,
+      "level": 25,
+      "battle_power": 58428235,
+      "power": 58428235,
+      "active_value": 930,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126681694325",
+      "player": "vintagemean",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1794764241268,
+      "join_at_server": "2026-11-15T15:37:21-02:00",
+      "logout_time_ms": 1798188253888,
+      "logout_at_server": "2026-12-25T06:44:13-02:00",
+      "castle_level": 25,
+      "level": 25,
+      "battle_power": 54723805,
+      "power": 54723805,
+      "active_value": 1260,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127432654965",
+      "player": "Sammycat",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1791053312581,
+      "join_at_server": "2026-10-03T16:48:32-02:00",
+      "logout_time_ms": 1798159211873,
+      "logout_at_server": "2026-12-24T22:40:11-02:00",
+      "castle_level": 27,
+      "level": 27,
+      "battle_power": 54133396,
+      "power": 54133396,
+      "active_value": 470,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126512701557",
+      "player": "WeaponX",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1796592183707,
+      "join_at_server": "2026-12-06T19:23:03-02:00",
+      "logout_time_ms": 1798181517874,
+      "logout_at_server": "2026-12-25T04:51:57-02:00",
+      "castle_level": 27,
+      "level": 27,
+      "battle_power": 43766746,
+      "power": 43766746,
+      "active_value": 970,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127824420981",
+      "player": "GA-Thrawn",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1796158817655,
+      "join_at_server": "2026-12-01T19:00:17-02:00",
+      "logout_time_ms": 1798181498189,
+      "logout_at_server": "2026-12-25T04:51:38-02:00",
+      "castle_level": 25,
+      "level": 25,
+      "battle_power": 41450115,
+      "power": 41450115,
+      "active_value": 1100,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "208993730677",
+      "player": "Battal-Gazi",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1795889798664,
+      "join_at_server": "2026-11-28T16:16:38-02:00",
+      "logout_time_ms": 1798187443487,
+      "logout_at_server": "2026-12-25T06:30:43-02:00",
+      "castle_level": 24,
+      "level": 24,
+      "battle_power": 34747628,
+      "power": 34747628,
+      "active_value": 1150,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "246360645749",
+      "player": "Kosht83",
+      "rank": 103,
+      "rank_label": "R3",
+      "position": 0,
+      "join_time_ms": 1793826011366,
+      "join_at_server": "2026-11-04T19:00:11-02:00",
+      "logout_time_ms": null,
+      "logout_at_server": null,
+      "castle_level": 26,
+      "level": 26,
+      "battle_power": 30228382,
+      "power": 30228382,
+      "active_value": 1330,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126191313013",
+      "player": "MrWhiskey",
+      "rank": 102,
+      "rank_label": "R2",
+      "position": 0,
+      "join_time_ms": 1785068564481,
+      "join_at_server": "2026-07-26T10:22:44-02:00",
+      "logout_time_ms": null,
+      "logout_at_server": null,
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 109560289,
+      "power": 109560289,
+      "active_value": 1370,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "128227704949",
+      "player": "KaryLive",
+      "rank": 102,
+      "rank_label": "R2",
+      "position": 0,
+      "join_time_ms": 1785667244107,
+      "join_at_server": "2026-08-02T08:40:44-02:00",
+      "logout_time_ms": 1798188088032,
+      "logout_at_server": "2026-12-25T06:41:28-02:00",
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 108056573,
+      "power": 108056573,
+      "active_value": 1330,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127852208245",
+      "player": "Luke65",
+      "rank": 102,
+      "rank_label": "R2",
+      "position": 0,
+      "join_time_ms": 1785682575261,
+      "join_at_server": "2026-08-02T12:56:15-02:00",
+      "logout_time_ms": 1798176663118,
+      "logout_at_server": "2026-12-25T03:31:03-02:00",
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 85799956,
+      "power": 85799956,
+      "active_value": 820,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "128151265397",
+      "player": "Kiwihaka",
+      "rank": 102,
+      "rank_label": "R2",
+      "position": 0,
+      "join_time_ms": 1792296697105,
+      "join_at_server": "2026-10-18T02:11:37-02:00",
+      "logout_time_ms": 1798189275456,
+      "logout_at_server": "2026-12-25T07:01:15-02:00",
+      "castle_level": 27,
+      "level": 27,
+      "battle_power": 69117853,
+      "power": 69117853,
+      "active_value": 470,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127750520949",
+      "player": "CRUtheCAR",
+      "rank": 102,
+      "rank_label": "R2",
+      "position": 0,
+      "join_time_ms": 1796678815926,
+      "join_at_server": "2026-12-07T19:26:55-02:00",
+      "logout_time_ms": 1798168323456,
+      "logout_at_server": "2026-12-25T01:12:03-02:00",
+      "castle_level": 25,
+      "level": 25,
+      "battle_power": 64765959,
+      "power": 64765959,
+      "active_value": 980,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127679086709",
+      "player": "Juan29362",
+      "rank": 102,
+      "rank_label": "R2",
+      "position": 0,
+      "join_time_ms": 1791081543675,
+      "join_at_server": "2026-10-04T00:39:03-02:00",
+      "logout_time_ms": null,
+      "logout_at_server": null,
+      "castle_level": 27,
+      "level": 27,
+      "battle_power": 62322697,
+      "power": 62322697,
+      "active_value": 500,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126966423669",
+      "player": "Nando6331",
+      "rank": 102,
+      "rank_label": "R2",
+      "position": 0,
+      "join_time_ms": 1785251779362,
+      "join_at_server": "2026-07-28T13:16:19-02:00",
+      "logout_time_ms": 1798174582616,
+      "logout_at_server": "2026-12-25T02:56:22-02:00",
+      "castle_level": 30,
+      "level": 30,
+      "battle_power": 60106159,
+      "power": 60106159,
+      "active_value": 1140,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126562336885",
+      "player": "Bezerkers",
+      "rank": 102,
+      "rank_label": "R2",
+      "position": 0,
+      "join_time_ms": 1796770124262,
+      "join_at_server": "2026-12-08T20:48:44-02:00",
+      "logout_time_ms": 1798175560183,
+      "logout_at_server": "2026-12-25T03:12:40-02:00",
+      "castle_level": 25,
+      "level": 25,
+      "battle_power": 43948483,
+      "power": 43948483,
+      "active_value": 430,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127621070965",
+      "player": "Zegion",
+      "rank": 102,
+      "rank_label": "R2",
+      "position": 0,
+      "join_time_ms": 1786450574246,
+      "join_at_server": "2026-08-11T10:16:14-02:00",
+      "logout_time_ms": 1798070592822,
+      "logout_at_server": "2026-12-23T22:03:12-02:00",
+      "castle_level": 29,
+      "level": 29,
+      "battle_power": 43913937,
+      "power": 43913937,
+      "active_value": 210,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126073569397",
+      "player": "VikciN",
+      "rank": 101,
+      "rank_label": "R1",
+      "position": 0,
+      "join_time_ms": 1785318788486,
+      "join_at_server": "2026-07-29T07:53:08-02:00",
+      "logout_time_ms": 1798131361751,
+      "logout_at_server": "2026-12-24T14:56:01-02:00",
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 81690108,
+      "power": 81690108,
+      "active_value": 930,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "135004250229",
+      "player": "Green64",
+      "rank": 101,
+      "rank_label": "R1",
+      "position": 0,
+      "join_time_ms": 1796095855153,
+      "join_at_server": "2026-12-01T01:30:55-02:00",
+      "logout_time_ms": 1798169874662,
+      "logout_at_server": "2026-12-25T01:37:54-02:00",
+      "castle_level": 28,
+      "level": 28,
+      "battle_power": 63622449,
+      "power": 63622449,
+      "active_value": 1000,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126560125045",
+      "player": "Reidid",
+      "rank": 101,
+      "rank_label": "R1",
+      "position": 0,
+      "join_time_ms": 1797777929208,
+      "join_at_server": "2026-12-20T12:45:29-02:00",
+      "logout_time_ms": 1798175440175,
+      "logout_at_server": "2026-12-25T03:10:40-02:00",
+      "castle_level": 27,
+      "level": 27,
+      "battle_power": 58461140,
+      "power": 58461140,
+      "active_value": 910,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "127915860085",
+      "player": "T92",
+      "rank": 101,
+      "rank_label": "R1",
+      "position": 0,
+      "join_time_ms": 1797781013166,
+      "join_at_server": "2026-12-20T13:36:53-02:00",
+      "logout_time_ms": 1798178513120,
+      "logout_at_server": "2026-12-25T04:01:53-02:00",
+      "castle_level": 25,
+      "level": 25,
+      "battle_power": 56610638,
+      "power": 56610638,
+      "active_value": 1030,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "126654865525",
+      "player": "NANY",
+      "rank": 101,
+      "rank_label": "R1",
+      "position": 0,
+      "join_time_ms": 1798090434210,
+      "join_at_server": "2026-12-24T03:33:54-02:00",
+      "logout_time_ms": 1798171432993,
+      "logout_at_server": "2026-12-25T02:03:52-02:00",
+      "castle_level": 26,
+      "level": 26,
+      "battle_power": 54466355,
+      "power": 54466355,
+      "active_value": 180,
+      "server_id": "117",
+      "seen_days": [
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "thu"
+    },
+    {
+      "player_id": "128163455093",
+      "player": "JSP🦾",
+      "rank": 101,
+      "rank_label": "R1",
+      "position": 0,
+      "join_time_ms": 1797248061526,
+      "join_at_server": "2026-12-14T09:34:21-02:00",
+      "logout_time_ms": 1798180443300,
+      "logout_at_server": "2026-12-25T04:34:03-02:00",
+      "castle_level": 27,
+      "level": 27,
+      "battle_power": 51272310,
+      "power": 51272310,
+      "active_value": 1100,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "125886185589",
+      "player": "vapor",
+      "rank": 101,
+      "rank_label": "R1",
+      "position": 0,
+      "join_time_ms": 1795784062263,
+      "join_at_server": "2026-11-27T10:54:22-02:00",
+      "logout_time_ms": 1798189263723,
+      "logout_at_server": "2026-12-25T07:01:03-02:00",
+      "castle_level": 25,
+      "level": 25,
+      "battle_power": 47399406,
+      "power": 47399406,
+      "active_value": 1370,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    },
+    {
+      "player_id": "135055999093",
+      "player": "LtlShtKckr",
+      "rank": 101,
+      "rank_label": "R1",
+      "position": 0,
+      "join_time_ms": 1797100902552,
+      "join_at_server": "2026-12-12T16:41:42-02:00",
+      "logout_time_ms": 1798170370854,
+      "logout_at_server": "2026-12-25T01:46:10-02:00",
+      "castle_level": 23,
+      "level": 23,
+      "battle_power": 36416234,
+      "power": 36416234,
+      "active_value": 410,
+      "server_id": "117",
+      "seen_days": [
+        "tue",
+        "thu",
+        "fri"
+      ],
+      "first_seen_day": "tue"
+    }
+  ],
+  "daily_snapshots": {
+    "tue": {
+      "captured_at_server": "2026-12-22T07:00:34-02:00",
+      "source": "query_public_info+memberDic",
+      "member_count": 98,
+      "player_ids": [
+        "126899568757",
+        "127449677941",
+        "126741684341",
+        "126628741237",
+        "127036448885",
+        "127625453685",
+        "125871415413",
+        "126739660917",
+        "126168080501",
+        "127228223605",
+        "126681055349",
+        "126993596533",
+        "126870650997",
+        "125890355317",
+        "126906794101",
+        "127196545141",
+        "127207825525",
+        "127235334261",
+        "128293167221",
+        "128269246581",
+        "128217677941",
+        "127036571765",
+        "127465259125",
+        "125930561653",
+        "126543405173",
+        "126416085109",
+        "128182493301",
+        "126177001589",
+        "127356452981",
+        "128125395061",
+        "127614296181",
+        "127444058229",
+        "127734300789",
+        "126007566453",
+        "127089991797",
+        "127944843381",
+        "127903613045",
+        "131067379829",
+        "125925802101",
+        "127889768565",
+        "127503196277",
+        "127322620021",
+        "138982195317",
+        "126010327157",
+        "126010376309",
+        "126838849653",
+        "128000172149",
+        "127954968693",
+        "128265347189",
+        "126732320885",
+        "126889336949",
+        "128150741109",
+        "125887275125",
+        "126074159221",
+        "126937890933",
+        "125888503925",
+        "126052827253",
+        "126263402613",
+        "125921951861",
+        "127586975861",
+        "127763669109",
+        "126064476277",
+        "127472410741",
+        "126753259637",
+        "125973545077",
+        "126764408949",
+        "126371840117",
+        "126693449845",
+        "127460302965",
+        "128124518517",
+        "126929625205",
+        "128102621301",
+        "127724683381",
+        "126890664053",
+        "126692278389",
+        "127892086901",
+        "126681694325",
+        "127432654965",
+        "127824420981",
+        "126512701557",
+        "246360645749",
+        "208993730677",
+        "126191313013",
+        "128227704949",
+        "127852208245",
+        "128151265397",
+        "127750520949",
+        "126966423669",
+        "127679086709",
+        "127621070965",
+        "126562336885",
+        "126073569397",
+        "128163455093",
+        "135004250229",
+        "126560125045",
+        "127915860085",
+        "125886185589",
+        "135055999093"
+      ],
+      "players": {
+        "126899568757": {
+          "player": "TheRequiem",
+          "rank": 105,
+          "join_time_ms": 1785280282642,
+          "power": 165050587,
+          "castle_level": 30
+        },
+        "127449677941": {
+          "player": "RollingStoners",
+          "rank": 104,
+          "join_time_ms": 1787824138949,
+          "power": 193610051,
+          "castle_level": 30
+        },
+        "126741684341": {
+          "player": "ViE",
+          "rank": 104,
+          "join_time_ms": 1785799038426,
+          "power": 190188519,
+          "castle_level": 30
+        },
+        "126628741237": {
+          "player": "AyeGee",
+          "rank": 104,
+          "join_time_ms": 1785110281704,
+          "power": 132202818,
+          "castle_level": 30
+        },
+        "127036448885": {
+          "player": "Jеff",
+          "rank": 104,
+          "join_time_ms": 1785858643755,
+          "power": 127218930,
+          "castle_level": 30
+        },
+        "127625453685": {
+          "player": "chauncey",
+          "rank": 104,
+          "join_time_ms": 1785339389222,
+          "power": 125509825,
+          "castle_level": 30
+        },
+        "125871415413": {
+          "player": "Disorder762",
+          "rank": 104,
+          "join_time_ms": 1785073063824,
+          "power": 113460909,
+          "castle_level": 30
+        },
+        "126739660917": {
+          "player": "InkedBabyeePIMP",
+          "rank": 104,
+          "join_time_ms": 1785167741569,
+          "power": 99205898,
+          "castle_level": 29
+        },
+        "126168080501": {
+          "player": "B3N",
+          "rank": 104,
+          "join_time_ms": 1785271886666,
+          "power": 88758894,
+          "castle_level": 29
+        },
+        "127228223605": {
+          "player": "WHITELINE876",
+          "rank": 103,
+          "join_time_ms": 1787176710472,
+          "power": 185512315,
+          "castle_level": 30
+        },
+        "126681055349": {
+          "player": "Eldagrim",
+          "rank": 103,
+          "join_time_ms": 1785373465411,
+          "power": 173774105,
+          "castle_level": 30
+        },
+        "126993596533": {
+          "player": "JimmyJam",
+          "rank": 103,
+          "join_time_ms": 1785423281489,
+          "power": 149252314,
+          "castle_level": 30
+        },
+        "126870650997": {
+          "player": "InvaderPimp",
+          "rank": 103,
+          "join_time_ms": 1785365285420,
+          "power": 123631845,
+          "castle_level": 29
+        },
+        "125890355317": {
+          "player": "Shunter",
+          "rank": 103,
+          "join_time_ms": 1788077564292,
+          "power": 115858628,
+          "castle_level": 30
+        },
+        "126906794101": {
+          "player": "BORZ-95",
+          "rank": 103,
+          "join_time_ms": 1796741092210,
+          "power": 113511682,
+          "castle_level": 29
+        },
+        "127196545141": {
+          "player": "Bad°Boy",
+          "rank": 103,
+          "join_time_ms": 1787822165412,
+          "power": 113429085,
+          "castle_level": 30
+        },
+        "127207825525": {
+          "player": "alggagi",
+          "rank": 103,
+          "join_time_ms": 1785387982950,
+          "power": 112176123,
+          "castle_level": 29
+        },
+        "127235334261": {
+          "player": "ARKAN8",
+          "rank": 103,
+          "join_time_ms": 1791718601566,
+          "power": 108437847,
+          "castle_level": 30
+        },
+        "128293167221": {
+          "player": "Cole64",
+          "rank": 103,
+          "join_time_ms": 1785859329805,
+          "power": 107950508,
+          "castle_level": 30
+        },
+        "128269246581": {
+          "player": "Konstantinos86",
+          "rank": 103,
+          "join_time_ms": 1791093945404,
+          "power": 105302836,
+          "castle_level": 30
+        },
+        "128217677941": {
+          "player": "Agam0017",
+          "rank": 103,
+          "join_time_ms": 1786241602722,
+          "power": 99899905,
+          "castle_level": 30
+        },
+        "127036571765": {
+          "player": "Brody138",
+          "rank": 103,
+          "join_time_ms": 1785590125066,
+          "power": 98895800,
+          "castle_level": 30
+        },
+        "127465259125": {
+          "player": "Chickendog",
+          "rank": 103,
+          "join_time_ms": 1785380050019,
+          "power": 98641351,
+          "castle_level": 30
+        },
+        "125930561653": {
+          "player": "NATOO",
+          "rank": 103,
+          "join_time_ms": 1787392869804,
+          "power": 97813925,
+          "castle_level": 29
+        },
+        "126543405173": {
+          "player": "Elizasnopchenko",
+          "rank": 103,
+          "join_time_ms": 1787835754678,
+          "power": 96022490,
+          "castle_level": 30
+        },
+        "126416085109": {
+          "player": "Rango46",
+          "rank": 103,
+          "join_time_ms": 1793492867927,
+          "power": 95114011,
+          "castle_level": 29
+        },
+        "128182493301": {
+          "player": "Gpa0wl",
+          "rank": 103,
+          "join_time_ms": 1786288348561,
+          "power": 94391565,
+          "castle_level": 29
+        },
+        "126177001589": {
+          "player": "Tyronekiller",
+          "rank": 103,
+          "join_time_ms": 1792290393891,
+          "power": 94009808,
+          "castle_level": 28
+        },
+        "127356452981": {
+          "player": "DarkTime66",
+          "rank": 103,
+          "join_time_ms": 1789768396243,
+          "power": 93437602,
+          "castle_level": 29
+        },
+        "128125395061": {
+          "player": "MartyMar",
+          "rank": 103,
+          "join_time_ms": 1788726306118,
+          "power": 90675717,
+          "castle_level": 29
+        },
+        "127614296181": {
+          "player": "Kiki008",
+          "rank": 103,
+          "join_time_ms": 1796509156894,
+          "power": 89522106,
+          "castle_level": 30
+        },
+        "127444058229": {
+          "player": "Dogboy",
+          "rank": 103,
+          "join_time_ms": 1789457154863,
+          "power": 86262176,
+          "castle_level": 30
+        },
+        "127734300789": {
+          "player": "SingularityPIMP",
+          "rank": 103,
+          "join_time_ms": 1788089149717,
+          "power": 85848765,
+          "castle_level": 28
+        },
+        "126007566453": {
+          "player": "DrZombie",
+          "rank": 103,
+          "join_time_ms": 1794140845449,
+          "power": 85351713,
+          "castle_level": 28
+        },
+        "127089991797": {
+          "player": "ZiGGLar-Khan-28",
+          "rank": 103,
+          "join_time_ms": 1796509970509,
+          "power": 84836332,
+          "castle_level": 28
+        },
+        "127944843381": {
+          "player": "Sinister-Soul",
+          "rank": 103,
+          "join_time_ms": 1785540830171,
+          "power": 84632919,
+          "castle_level": 29
+        },
+        "127903613045": {
+          "player": "BHBH",
+          "rank": 103,
+          "join_time_ms": 1788556863465,
+          "power": 83533858,
+          "castle_level": 30
+        },
+        "131067379829": {
+          "player": "GMAFrog",
+          "rank": 103,
+          "join_time_ms": 1785681014096,
+          "power": 83186940,
+          "castle_level": 29
+        },
+        "125925802101": {
+          "player": "SadSquatch",
+          "rank": 103,
+          "join_time_ms": 1785053464663,
+          "power": 83027624,
+          "castle_level": 28
+        },
+        "127889768565": {
+          "player": "Rzurzu",
+          "rank": 103,
+          "join_time_ms": 1795943631192,
+          "power": 82633530,
+          "castle_level": 28
+        },
+        "127503196277": {
+          "player": "Analbrutal",
+          "rank": 103,
+          "join_time_ms": 1785336045241,
+          "power": 81874799,
+          "castle_level": 28
+        },
+        "127322620021": {
+          "player": "Karakhan",
+          "rank": 103,
+          "join_time_ms": 1796563129795,
+          "power": 80985469,
+          "castle_level": 29
+        },
+        "138982195317": {
+          "player": "KILLABWOY2002",
+          "rank": 103,
+          "join_time_ms": 1786211615286,
+          "power": 80599140,
+          "castle_level": 27
+        },
+        "126010327157": {
+          "player": "Skitz0",
+          "rank": 103,
+          "join_time_ms": 1785053401296,
+          "power": 80352089,
+          "castle_level": 28
+        },
+        "126010376309": {
+          "player": "laggingPotato",
+          "rank": 103,
+          "join_time_ms": 1785053704716,
+          "power": 78728551,
+          "castle_level": 30
+        },
+        "126838849653": {
+          "player": "Bode",
+          "rank": 103,
+          "join_time_ms": 1785345683002,
+          "power": 78397319,
+          "castle_level": 30
+        },
+        "128000172149": {
+          "player": "Jony1ºhaish",
+          "rank": 103,
+          "join_time_ms": 1788704157974,
+          "power": 77699480,
+          "castle_level": 28
+        },
+        "127954968693": {
+          "player": "Goodjian",
+          "rank": 103,
+          "join_time_ms": 1788653940117,
+          "power": 77605075,
+          "castle_level": 29
+        },
+        "128265347189": {
+          "player": "Squad00",
+          "rank": 103,
+          "join_time_ms": 1788728436630,
+          "power": 76765141,
+          "castle_level": 27
+        },
+        "126732320885": {
+          "player": "Elmayo",
+          "rank": 103,
+          "join_time_ms": 1785364565839,
+          "power": 75431505,
+          "castle_level": 28
+        },
+        "126889336949": {
+          "player": "Tekinsoldier",
+          "rank": 103,
+          "join_time_ms": 1789286070737,
+          "power": 75144588,
+          "castle_level": 30
+        },
+        "128150741109": {
+          "player": "Nemesis999",
+          "rank": 103,
+          "join_time_ms": 1795946302273,
+          "power": 75099207,
+          "castle_level": 27
+        },
+        "125887275125": {
+          "player": "VoltaP1MP",
+          "rank": 103,
+          "join_time_ms": 1785401190374,
+          "power": 72898481,
+          "castle_level": 29
+        },
+        "126074159221": {
+          "player": "Mohammad2824",
+          "rank": 103,
+          "join_time_ms": 1790783824143,
+          "power": 71285544,
+          "castle_level": 27
+        },
+        "126937890933": {
+          "player": "robOn8er",
+          "rank": 103,
+          "join_time_ms": 1796501962425,
+          "power": 70238255,
+          "castle_level": 27
+        },
+        "125888503925": {
+          "player": "CuteCat",
+          "rank": 103,
+          "join_time_ms": 1785328064683,
+          "power": 69655727,
+          "castle_level": 29
+        },
+        "126052827253": {
+          "player": "1Евгений",
+          "rank": 103,
+          "join_time_ms": 1795366917977,
+          "power": 68430209,
+          "castle_level": 26
+        },
+        "126263402613": {
+          "player": "Paul18",
+          "rank": 103,
+          "join_time_ms": 1792471344113,
+          "power": 67619322,
+          "castle_level": 28
+        },
+        "125921951861": {
+          "player": "archer339",
+          "rank": 103,
+          "join_time_ms": 1785244387172,
+          "power": 67049414,
+          "castle_level": 30
+        },
+        "127586975861": {
+          "player": "Blockboy5",
+          "rank": 103,
+          "join_time_ms": 1785328658728,
+          "power": 66745517,
+          "castle_level": 27
+        },
+        "127763669109": {
+          "player": "RobboUK",
+          "rank": 103,
+          "join_time_ms": 1796589146613,
+          "power": 66680609,
+          "castle_level": 26
+        },
+        "126064476277": {
+          "player": "PhantomLord",
+          "rank": 103,
+          "join_time_ms": 1787662133156,
+          "power": 66519683,
+          "castle_level": 29
+        },
+        "127472410741": {
+          "player": "-NERO-",
+          "rank": 103,
+          "join_time_ms": 1785351880054,
+          "power": 66476958,
+          "castle_level": 26
+        },
+        "126753259637": {
+          "player": "2hIgH2cArE",
+          "rank": 103,
+          "join_time_ms": 1786658408999,
+          "power": 66409416,
+          "castle_level": 27
+        },
+        "125973545077": {
+          "player": "Slickback",
+          "rank": 103,
+          "join_time_ms": 1785194815591,
+          "power": 65759501,
+          "castle_level": 27
+        },
+        "126764408949": {
+          "player": "HandStrong",
+          "rank": 103,
+          "join_time_ms": 1785338783669,
+          "power": 65079387,
+          "castle_level": 25
+        },
+        "126371840117": {
+          "player": "Svensen003",
+          "rank": 103,
+          "join_time_ms": 1794140162807,
+          "power": 65022035,
+          "castle_level": 27
+        },
+        "126693449845": {
+          "player": "Bahamut1",
+          "rank": 103,
+          "join_time_ms": 1793130776410,
+          "power": 63049534,
+          "castle_level": 29
+        },
+        "127460302965": {
+          "player": "HAMMERS",
+          "rank": 103,
+          "join_time_ms": 1785434495857,
+          "power": 61594868,
+          "castle_level": 25
+        },
+        "128124518517": {
+          "player": "ComandanteMike",
+          "rank": 103,
+          "join_time_ms": 1785421558356,
+          "power": 61365642,
+          "castle_level": 24
+        },
+        "126929625205": {
+          "player": "FerylWeaver",
+          "rank": 103,
+          "join_time_ms": 1789286069901,
+          "power": 61263660,
+          "castle_level": 26
+        },
+        "128102621301": {
+          "player": "GoodBabyGirl",
+          "rank": 103,
+          "join_time_ms": 1794088168263,
+          "power": 59836010,
+          "castle_level": 26
+        },
+        "127724683381": {
+          "player": "MTC66",
+          "rank": 103,
+          "join_time_ms": 1796589306322,
+          "power": 58148799,
+          "castle_level": 25
+        },
+        "126890664053": {
+          "player": "turkito",
+          "rank": 103,
+          "join_time_ms": 1795944395105,
+          "power": 57342104,
+          "castle_level": 26
+        },
+        "126692278389": {
+          "player": "Gindzatw",
+          "rank": 103,
+          "join_time_ms": 1787476754733,
+          "power": 56293772,
+          "castle_level": 29
+        },
+        "127892086901": {
+          "player": "Cikita",
+          "rank": 103,
+          "join_time_ms": 1796592273373,
+          "power": 55914564,
+          "castle_level": 27
+        },
+        "126681694325": {
+          "player": "vintagemean",
+          "rank": 103,
+          "join_time_ms": 1794764241268,
+          "power": 50218773,
+          "castle_level": 25
+        },
+        "127432654965": {
+          "player": "Sammycat",
+          "rank": 103,
+          "join_time_ms": 1791053312581,
+          "power": 49703542,
+          "castle_level": 27
+        },
+        "127824420981": {
+          "player": "GA-Thrawn",
+          "rank": 103,
+          "join_time_ms": 1796158817655,
+          "power": 43438356,
+          "castle_level": 25
+        },
+        "126512701557": {
+          "player": "WeaponX",
+          "rank": 103,
+          "join_time_ms": 1796592183707,
+          "power": 42277273,
+          "castle_level": 27
+        },
+        "246360645749": {
+          "player": "Kosht83",
+          "rank": 103,
+          "join_time_ms": 1793826011366,
+          "power": 33797275,
+          "castle_level": 26
+        },
+        "208993730677": {
+          "player": "Battal-Gazi",
+          "rank": 103,
+          "join_time_ms": 1795889798664,
+          "power": 32813010,
+          "castle_level": 24
+        },
+        "126191313013": {
+          "player": "MrWhiskey",
+          "rank": 102,
+          "join_time_ms": 1785068564481,
+          "power": 106068333,
+          "castle_level": 29
+        },
+        "128227704949": {
+          "player": "KaryLive",
+          "rank": 102,
+          "join_time_ms": 1785667244107,
+          "power": 101371202,
+          "castle_level": 28
+        },
+        "127852208245": {
+          "player": "Luke65",
+          "rank": 102,
+          "join_time_ms": 1785682575261,
+          "power": 84572804,
+          "castle_level": 28
+        },
+        "128151265397": {
+          "player": "Kiwihaka",
+          "rank": 102,
+          "join_time_ms": 1792296697105,
+          "power": 72107718,
+          "castle_level": 26
+        },
+        "127750520949": {
+          "player": "CRUtheCAR",
+          "rank": 102,
+          "join_time_ms": 1796678815926,
+          "power": 63654586,
+          "castle_level": 25
+        },
+        "126966423669": {
+          "player": "Nando6331",
+          "rank": 102,
+          "join_time_ms": 1785251779362,
+          "power": 58421007,
+          "castle_level": 29
+        },
+        "127679086709": {
+          "player": "Juan29362",
+          "rank": 102,
+          "join_time_ms": 1791081543675,
+          "power": 54829769,
+          "castle_level": 27
+        },
+        "127621070965": {
+          "player": "Zegion",
+          "rank": 102,
+          "join_time_ms": 1786450574246,
+          "power": 44397746,
+          "castle_level": 29
+        },
+        "126562336885": {
+          "player": "Bezerkers",
+          "rank": 102,
+          "join_time_ms": 1796770124262,
+          "power": 44275478,
+          "castle_level": 24
+        },
+        "126073569397": {
+          "player": "VikciN",
+          "rank": 101,
+          "join_time_ms": 1785318788486,
+          "power": 73464114,
+          "castle_level": 28
+        },
+        "128163455093": {
+          "player": "JSP🦾",
+          "rank": 101,
+          "join_time_ms": 1797248061526,
+          "power": 66845250,
+          "castle_level": 27
+        },
+        "135004250229": {
+          "player": "Green64",
+          "rank": 101,
+          "join_time_ms": 1796095855153,
+          "power": 65500024,
+          "castle_level": 28
+        },
+        "126560125045": {
+          "player": "Reidid",
+          "rank": 101,
+          "join_time_ms": 1797777929208,
+          "power": 52282502,
+          "castle_level": 27
+        },
+        "127915860085": {
+          "player": "T92",
+          "rank": 101,
+          "join_time_ms": 1797781013166,
+          "power": 51333028,
+          "castle_level": 25
+        },
+        "125886185589": {
+          "player": "vapor",
+          "rank": 101,
+          "join_time_ms": 1795784062263,
+          "power": 45646435,
+          "castle_level": 25
+        },
+        "135055999093": {
+          "player": "LtlShtKckr",
+          "rank": 101,
+          "join_time_ms": 1797100902552,
+          "power": 35511300,
+          "castle_level": 23
+        }
+      }
+    },
+    "thu": {
+      "captured_at_server": "2026-12-24T07:00:27-02:00",
+      "source": "query_public_info+memberDic",
+      "member_count": 99,
+      "player_ids": [
+        "126899568757",
+        "126741684341",
+        "127449677941",
+        "126628741237",
+        "127036448885",
+        "127625453685",
+        "125871415413",
+        "126739660917",
+        "126168080501",
+        "126681055349",
+        "126993596533",
+        "127228223605",
+        "126870650997",
+        "127196545141",
+        "126906794101",
+        "127207825525",
+        "125890355317",
+        "128293167221",
+        "128269246581",
+        "127235334261",
+        "127036571765",
+        "128217677941",
+        "126543405173",
+        "126416085109",
+        "125930561653",
+        "128182493301",
+        "127465259125",
+        "128125395061",
+        "127614296181",
+        "131067379829",
+        "126177001589",
+        "127889768565",
+        "127903613045",
+        "127734300789",
+        "127444058229",
+        "127944843381",
+        "127356452981",
+        "126007566453",
+        "125925802101",
+        "128150741109",
+        "127503196277",
+        "126010327157",
+        "138982195317",
+        "126838849653",
+        "126889336949",
+        "128000172149",
+        "126732320885",
+        "127089991797",
+        "127954968693",
+        "126010376309",
+        "126074159221",
+        "127322620021",
+        "125973545077",
+        "125888503925",
+        "126937890933",
+        "125887275125",
+        "126263402613",
+        "126052827253",
+        "126064476277",
+        "127472410741",
+        "126371840117",
+        "127586975861",
+        "127763669109",
+        "125921951861",
+        "126764408949",
+        "127460302965",
+        "126753259637",
+        "126693449845",
+        "128124518517",
+        "128102621301",
+        "126929625205",
+        "126890664053",
+        "126692278389",
+        "127724683381",
+        "127892086901",
+        "128265347189",
+        "126681694325",
+        "127432654965",
+        "126512701557",
+        "127824420981",
+        "208993730677",
+        "246360645749",
+        "126191313013",
+        "128227704949",
+        "127852208245",
+        "128151265397",
+        "127750520949",
+        "127679086709",
+        "126966423669",
+        "127621070965",
+        "126562336885",
+        "126073569397",
+        "135004250229",
+        "127915860085",
+        "126560125045",
+        "126654865525",
+        "128163455093",
+        "125886185589",
+        "135055999093"
+      ],
+      "players": {
+        "126899568757": {
+          "player": "TheRequiem",
+          "rank": 105,
+          "join_time_ms": 1785280282642,
+          "power": 165447620,
+          "castle_level": 30
+        },
+        "126741684341": {
+          "player": "ViE",
+          "rank": 104,
+          "join_time_ms": 1785799038426,
+          "power": 185612552,
+          "castle_level": 30
+        },
+        "127449677941": {
+          "player": "RollingStoners",
+          "rank": 104,
+          "join_time_ms": 1787824138949,
+          "power": 159161153,
+          "castle_level": 30
+        },
+        "126628741237": {
+          "player": "AyeGee",
+          "rank": 104,
+          "join_time_ms": 1785110281704,
+          "power": 135642568,
+          "castle_level": 30
+        },
+        "127036448885": {
+          "player": "Jеff",
+          "rank": 104,
+          "join_time_ms": 1785858643755,
+          "power": 129072370,
+          "castle_level": 30
+        },
+        "127625453685": {
+          "player": "chauncey",
+          "rank": 104,
+          "join_time_ms": 1785339389222,
+          "power": 125163473,
+          "castle_level": 30
+        },
+        "125871415413": {
+          "player": "Disorder762",
+          "rank": 104,
+          "join_time_ms": 1785073063824,
+          "power": 115120097,
+          "castle_level": 30
+        },
+        "126739660917": {
+          "player": "InkedBabyeePIMP",
+          "rank": 104,
+          "join_time_ms": 1785167741569,
+          "power": 98739693,
+          "castle_level": 29
+        },
+        "126168080501": {
+          "player": "B3N",
+          "rank": 104,
+          "join_time_ms": 1785271886666,
+          "power": 87213284,
+          "castle_level": 29
+        },
+        "126681055349": {
+          "player": "Eldagrim",
+          "rank": 103,
+          "join_time_ms": 1785373465411,
+          "power": 175494524,
+          "castle_level": 30
+        },
+        "126993596533": {
+          "player": "JimmyJam",
+          "rank": 103,
+          "join_time_ms": 1785423281489,
+          "power": 141278344,
+          "castle_level": 30
+        },
+        "127228223605": {
+          "player": "WHITELINE876",
+          "rank": 103,
+          "join_time_ms": 1787176710472,
+          "power": 128190791,
+          "castle_level": 30
+        },
+        "126870650997": {
+          "player": "InvaderPimp",
+          "rank": 103,
+          "join_time_ms": 1785365285420,
+          "power": 126488124,
+          "castle_level": 29
+        },
+        "127196545141": {
+          "player": "Bad°Boy",
+          "rank": 103,
+          "join_time_ms": 1787822165412,
+          "power": 117877940,
+          "castle_level": 30
+        },
+        "126906794101": {
+          "player": "BORZ-95",
+          "rank": 103,
+          "join_time_ms": 1796741092210,
+          "power": 115469086,
+          "castle_level": 29
+        },
+        "127207825525": {
+          "player": "alggagi",
+          "rank": 103,
+          "join_time_ms": 1785387982950,
+          "power": 111238686,
+          "castle_level": 29
+        },
+        "125890355317": {
+          "player": "Shunter",
+          "rank": 103,
+          "join_time_ms": 1788077564292,
+          "power": 110033460,
+          "castle_level": 30
+        },
+        "128293167221": {
+          "player": "Cole64",
+          "rank": 103,
+          "join_time_ms": 1785859329805,
+          "power": 109779330,
+          "castle_level": 30
+        },
+        "128269246581": {
+          "player": "Konstantinos86",
+          "rank": 103,
+          "join_time_ms": 1791093945404,
+          "power": 106459158,
+          "castle_level": 30
+        },
+        "127235334261": {
+          "player": "ARKAN8",
+          "rank": 103,
+          "join_time_ms": 1791718601566,
+          "power": 103011148,
+          "castle_level": 30
+        },
+        "127036571765": {
+          "player": "Brody138",
+          "rank": 103,
+          "join_time_ms": 1785590125066,
+          "power": 101338214,
+          "castle_level": 30
+        },
+        "128217677941": {
+          "player": "Agam0017",
+          "rank": 103,
+          "join_time_ms": 1786241602722,
+          "power": 98784538,
+          "castle_level": 30
+        },
+        "126543405173": {
+          "player": "Elizasnopchenko",
+          "rank": 103,
+          "join_time_ms": 1787835754678,
+          "power": 98091610,
+          "castle_level": 30
+        },
+        "126416085109": {
+          "player": "Rango46",
+          "rank": 103,
+          "join_time_ms": 1793492867927,
+          "power": 97762832,
+          "castle_level": 30
+        },
+        "125930561653": {
+          "player": "NATOO",
+          "rank": 103,
+          "join_time_ms": 1787392869804,
+          "power": 97347103,
+          "castle_level": 29
+        },
+        "128182493301": {
+          "player": "Gpa0wl",
+          "rank": 103,
+          "join_time_ms": 1786288348561,
+          "power": 96890126,
+          "castle_level": 29
+        },
+        "127465259125": {
+          "player": "Chickendog",
+          "rank": 103,
+          "join_time_ms": 1785380050019,
+          "power": 95001143,
+          "castle_level": 30
+        },
+        "128125395061": {
+          "player": "MartyMar",
+          "rank": 103,
+          "join_time_ms": 1788726306118,
+          "power": 94525850,
+          "castle_level": 30
+        },
+        "127614296181": {
+          "player": "Kiki008",
+          "rank": 103,
+          "join_time_ms": 1796509156894,
+          "power": 91227805,
+          "castle_level": 30
+        },
+        "131067379829": {
+          "player": "GMAFrog",
+          "rank": 103,
+          "join_time_ms": 1785681014096,
+          "power": 91155858,
+          "castle_level": 29
+        },
+        "126177001589": {
+          "player": "Tyronekiller",
+          "rank": 103,
+          "join_time_ms": 1792290393891,
+          "power": 90722043,
+          "castle_level": 28
+        },
+        "127889768565": {
+          "player": "Rzurzu",
+          "rank": 103,
+          "join_time_ms": 1795943631192,
+          "power": 87780714,
+          "castle_level": 28
+        },
+        "127903613045": {
+          "player": "BHBH",
+          "rank": 103,
+          "join_time_ms": 1788556863465,
+          "power": 87739262,
+          "castle_level": 30
+        },
+        "127734300789": {
+          "player": "SingularityPIMP",
+          "rank": 103,
+          "join_time_ms": 1788089149717,
+          "power": 85895037,
+          "castle_level": 28
+        },
+        "127444058229": {
+          "player": "Dogboy",
+          "rank": 103,
+          "join_time_ms": 1789457154863,
+          "power": 85362654,
+          "castle_level": 30
+        },
+        "127944843381": {
+          "player": "Sinister-Soul",
+          "rank": 103,
+          "join_time_ms": 1785540830171,
+          "power": 84890853,
+          "castle_level": 29
+        },
+        "127356452981": {
+          "player": "DarkTime66",
+          "rank": 103,
+          "join_time_ms": 1789768396243,
+          "power": 84170920,
+          "castle_level": 29
+        },
+        "126007566453": {
+          "player": "DrZombie",
+          "rank": 103,
+          "join_time_ms": 1794140845449,
+          "power": 83261460,
+          "castle_level": 28
+        },
+        "125925802101": {
+          "player": "SadSquatch",
+          "rank": 103,
+          "join_time_ms": 1785053464663,
+          "power": 83062121,
+          "castle_level": 28
+        },
+        "128150741109": {
+          "player": "Nemesis999",
+          "rank": 103,
+          "join_time_ms": 1795946302273,
+          "power": 81874381,
+          "castle_level": 27
+        },
+        "127503196277": {
+          "player": "Analbrutal",
+          "rank": 103,
+          "join_time_ms": 1785336045241,
+          "power": 81425899,
+          "castle_level": 28
+        },
+        "126010327157": {
+          "player": "Skitz0",
+          "rank": 103,
+          "join_time_ms": 1785053401296,
+          "power": 79445944,
+          "castle_level": 28
+        },
+        "138982195317": {
+          "player": "KILLABWOY2002",
+          "rank": 103,
+          "join_time_ms": 1786211615286,
+          "power": 78772547,
+          "castle_level": 28
+        },
+        "126838849653": {
+          "player": "Bode",
+          "rank": 103,
+          "join_time_ms": 1785345683002,
+          "power": 78473589,
+          "castle_level": 30
+        },
+        "126889336949": {
+          "player": "Tekinsoldier",
+          "rank": 103,
+          "join_time_ms": 1789286070737,
+          "power": 77655126,
+          "castle_level": 30
+        },
+        "128000172149": {
+          "player": "Jony1ºhaish",
+          "rank": 103,
+          "join_time_ms": 1788704157974,
+          "power": 77566091,
+          "castle_level": 28
+        },
+        "126732320885": {
+          "player": "Elmayo",
+          "rank": 103,
+          "join_time_ms": 1785364565839,
+          "power": 75446605,
+          "castle_level": 28
+        },
+        "127089991797": {
+          "player": "ZiGGLar-Khan-28",
+          "rank": 103,
+          "join_time_ms": 1796509970509,
+          "power": 75172677,
+          "castle_level": 28
+        },
+        "127954968693": {
+          "player": "Goodjian",
+          "rank": 103,
+          "join_time_ms": 1788653940117,
+          "power": 74664810,
+          "castle_level": 29
+        },
+        "126010376309": {
+          "player": "laggingPotato",
+          "rank": 103,
+          "join_time_ms": 1785053704716,
+          "power": 73578345,
+          "castle_level": 30
+        },
+        "126074159221": {
+          "player": "Mohammad2824",
+          "rank": 103,
+          "join_time_ms": 1790783824143,
+          "power": 73567324,
+          "castle_level": 27
+        },
+        "127322620021": {
+          "player": "Karakhan",
+          "rank": 103,
+          "join_time_ms": 1796563129795,
+          "power": 73232562,
+          "castle_level": 29
+        },
+        "125973545077": {
+          "player": "Slickback",
+          "rank": 103,
+          "join_time_ms": 1785194815591,
+          "power": 71785179,
+          "castle_level": 27
+        },
+        "125888503925": {
+          "player": "CuteCat",
+          "rank": 103,
+          "join_time_ms": 1785328064683,
+          "power": 70533237,
+          "castle_level": 29
+        },
+        "126937890933": {
+          "player": "robOn8er",
+          "rank": 103,
+          "join_time_ms": 1796501962425,
+          "power": 69426905,
+          "castle_level": 27
+        },
+        "125887275125": {
+          "player": "VoltaP1MP",
+          "rank": 103,
+          "join_time_ms": 1785401190374,
+          "power": 68366571,
+          "castle_level": 29
+        },
+        "126263402613": {
+          "player": "Paul18",
+          "rank": 103,
+          "join_time_ms": 1792471344113,
+          "power": 68294187,
+          "castle_level": 28
+        },
+        "126052827253": {
+          "player": "1Евгений",
+          "rank": 103,
+          "join_time_ms": 1795366917977,
+          "power": 68278508,
+          "castle_level": 26
+        },
+        "126064476277": {
+          "player": "PhantomLord",
+          "rank": 103,
+          "join_time_ms": 1787662133156,
+          "power": 67949386,
+          "castle_level": 29
+        },
+        "127472410741": {
+          "player": "-NERO-",
+          "rank": 103,
+          "join_time_ms": 1785351880054,
+          "power": 67403564,
+          "castle_level": 26
+        },
+        "126371840117": {
+          "player": "Svensen003",
+          "rank": 103,
+          "join_time_ms": 1794140162807,
+          "power": 67145706,
+          "castle_level": 27
+        },
+        "127586975861": {
+          "player": "Blockboy5",
+          "rank": 103,
+          "join_time_ms": 1785328658728,
+          "power": 66852263,
+          "castle_level": 28
+        },
+        "127763669109": {
+          "player": "RobboUK",
+          "rank": 103,
+          "join_time_ms": 1796589146613,
+          "power": 66259748,
+          "castle_level": 26
+        },
+        "125921951861": {
+          "player": "archer339",
+          "rank": 103,
+          "join_time_ms": 1785244387172,
+          "power": 65972650,
+          "castle_level": 30
+        },
+        "126764408949": {
+          "player": "HandStrong",
+          "rank": 103,
+          "join_time_ms": 1785338783669,
+          "power": 65242342,
+          "castle_level": 25
+        },
+        "127460302965": {
+          "player": "HAMMERS",
+          "rank": 103,
+          "join_time_ms": 1785434495857,
+          "power": 64945024,
+          "castle_level": 25
+        },
+        "126753259637": {
+          "player": "2hIgH2cArE",
+          "rank": 103,
+          "join_time_ms": 1786658408999,
+          "power": 64723298,
+          "castle_level": 27
+        },
+        "126693449845": {
+          "player": "Bahamut1",
+          "rank": 103,
+          "join_time_ms": 1793130776410,
+          "power": 64561922,
+          "castle_level": 29
+        },
+        "128124518517": {
+          "player": "ComandanteMike",
+          "rank": 103,
+          "join_time_ms": 1785421558356,
+          "power": 63670222,
+          "castle_level": 24
+        },
+        "128102621301": {
+          "player": "GoodBabyGirl",
+          "rank": 103,
+          "join_time_ms": 1794088168263,
+          "power": 63428110,
+          "castle_level": 26
+        },
+        "126929625205": {
+          "player": "FerylWeaver",
+          "rank": 103,
+          "join_time_ms": 1789286069901,
+          "power": 62950650,
+          "castle_level": 26
+        },
+        "126890664053": {
+          "player": "turkito",
+          "rank": 103,
+          "join_time_ms": 1795944395105,
+          "power": 60639257,
+          "castle_level": 26
+        },
+        "126692278389": {
+          "player": "Gindzatw",
+          "rank": 103,
+          "join_time_ms": 1787476754733,
+          "power": 60606860,
+          "castle_level": 29
+        },
+        "127724683381": {
+          "player": "MTC66",
+          "rank": 103,
+          "join_time_ms": 1796589306322,
+          "power": 58477836,
+          "castle_level": 25
+        },
+        "127892086901": {
+          "player": "Cikita",
+          "rank": 103,
+          "join_time_ms": 1796592273373,
+          "power": 58473573,
+          "castle_level": 27
+        },
+        "128265347189": {
+          "player": "Squad00",
+          "rank": 103,
+          "join_time_ms": 1788728436630,
+          "power": 57886954,
+          "castle_level": 27
+        },
+        "126681694325": {
+          "player": "vintagemean",
+          "rank": 103,
+          "join_time_ms": 1794764241268,
+          "power": 54060350,
+          "castle_level": 25
+        },
+        "127432654965": {
+          "player": "Sammycat",
+          "rank": 103,
+          "join_time_ms": 1791053312581,
+          "power": 51390963,
+          "castle_level": 27
+        },
+        "126512701557": {
+          "player": "WeaponX",
+          "rank": 103,
+          "join_time_ms": 1796592183707,
+          "power": 42539393,
+          "castle_level": 27
+        },
+        "127824420981": {
+          "player": "GA-Thrawn",
+          "rank": 103,
+          "join_time_ms": 1796158817655,
+          "power": 42065407,
+          "castle_level": 25
+        },
+        "208993730677": {
+          "player": "Battal-Gazi",
+          "rank": 103,
+          "join_time_ms": 1795889798664,
+          "power": 34043234,
+          "castle_level": 24
+        },
+        "246360645749": {
+          "player": "Kosht83",
+          "rank": 103,
+          "join_time_ms": 1793826011366,
+          "power": 29410803,
+          "castle_level": 26
+        },
+        "126191313013": {
+          "player": "MrWhiskey",
+          "rank": 102,
+          "join_time_ms": 1785068564481,
+          "power": 108669954,
+          "castle_level": 29
+        },
+        "128227704949": {
+          "player": "KaryLive",
+          "rank": 102,
+          "join_time_ms": 1785667244107,
+          "power": 108534880,
+          "castle_level": 28
+        },
+        "127852208245": {
+          "player": "Luke65",
+          "rank": 102,
+          "join_time_ms": 1785682575261,
+          "power": 86075180,
+          "castle_level": 28
+        },
+        "128151265397": {
+          "player": "Kiwihaka",
+          "rank": 102,
+          "join_time_ms": 1792296697105,
+          "power": 65836441,
+          "castle_level": 27
+        },
+        "127750520949": {
+          "player": "CRUtheCAR",
+          "rank": 102,
+          "join_time_ms": 1796678815926,
+          "power": 62688876,
+          "castle_level": 25
+        },
+        "127679086709": {
+          "player": "Juan29362",
+          "rank": 102,
+          "join_time_ms": 1791081543675,
+          "power": 62118890,
+          "castle_level": 27
+        },
+        "126966423669": {
+          "player": "Nando6331",
+          "rank": 102,
+          "join_time_ms": 1785251779362,
+          "power": 58842397,
+          "castle_level": 30
+        },
+        "127621070965": {
+          "player": "Zegion",
+          "rank": 102,
+          "join_time_ms": 1786450574246,
+          "power": 44601555,
+          "castle_level": 29
+        },
+        "126562336885": {
+          "player": "Bezerkers",
+          "rank": 102,
+          "join_time_ms": 1796770124262,
+          "power": 44521165,
+          "castle_level": 25
+        },
+        "126073569397": {
+          "player": "VikciN",
+          "rank": 101,
+          "join_time_ms": 1785318788486,
+          "power": 80182117,
+          "castle_level": 28
+        },
+        "135004250229": {
+          "player": "Green64",
+          "rank": 101,
+          "join_time_ms": 1796095855153,
+          "power": 61953489,
+          "castle_level": 28
+        },
+        "127915860085": {
+          "player": "T92",
+          "rank": 101,
+          "join_time_ms": 1797781013166,
+          "power": 55514266,
+          "castle_level": 25
+        },
+        "126560125045": {
+          "player": "Reidid",
+          "rank": 101,
+          "join_time_ms": 1797777929208,
+          "power": 55223029,
+          "castle_level": 27
+        },
+        "126654865525": {
+          "player": "NANY",
+          "rank": 101,
+          "join_time_ms": 1798090434210,
+          "power": 53444981,
+          "castle_level": 26
+        },
+        "128163455093": {
+          "player": "JSP🦾",
+          "rank": 101,
+          "join_time_ms": 1797248061526,
+          "power": 53334288,
+          "castle_level": 27
+        },
+        "125886185589": {
+          "player": "vapor",
+          "rank": 101,
+          "join_time_ms": 1795784062263,
+          "power": 46818409,
+          "castle_level": 25
+        },
+        "135055999093": {
+          "player": "LtlShtKckr",
+          "rank": 101,
+          "join_time_ms": 1797100902552,
+          "power": 36226655,
+          "castle_level": 23
+        }
+      }
+    },
+    "fri": {
+      "captured_at_server": "2026-12-25T07:01:22-02:00",
+      "source": "query_public_info+memberDic",
+      "member_count": 99,
+      "player_ids": [
+        "126899568757",
+        "126741684341",
+        "127449677941",
+        "126628741237",
+        "127036448885",
+        "127625453685",
+        "125871415413",
+        "126739660917",
+        "126168080501",
+        "126681055349",
+        "126993596533",
+        "127228223605",
+        "126870650997",
+        "125890355317",
+        "127196545141",
+        "126906794101",
+        "127207825525",
+        "128293167221",
+        "128269246581",
+        "127235334261",
+        "127036571765",
+        "128217677941",
+        "126543405173",
+        "128182493301",
+        "126416085109",
+        "125930561653",
+        "128125395061",
+        "127465259125",
+        "126177001589",
+        "131067379829",
+        "127356452981",
+        "127903613045",
+        "127614296181",
+        "127889768565",
+        "127734300789",
+        "127444058229",
+        "127944843381",
+        "126007566453",
+        "125925802101",
+        "127503196277",
+        "128150741109",
+        "126838849653",
+        "128000172149",
+        "126010327157",
+        "127954968693",
+        "126889336949",
+        "127089991797",
+        "138982195317",
+        "126074159221",
+        "126732320885",
+        "127322620021",
+        "127586975861",
+        "125973545077",
+        "126010376309",
+        "127472410741",
+        "126052827253",
+        "125888503925",
+        "126693449845",
+        "126937890933",
+        "127763669109",
+        "125887275125",
+        "126064476277",
+        "126263402613",
+        "127460302965",
+        "126371840117",
+        "128102621301",
+        "126764408949",
+        "125921951861",
+        "128124518517",
+        "126692278389",
+        "126890664053",
+        "126929625205",
+        "126753259637",
+        "127892086901",
+        "128265347189",
+        "127724683381",
+        "126681694325",
+        "127432654965",
+        "126512701557",
+        "127824420981",
+        "208993730677",
+        "246360645749",
+        "126191313013",
+        "128227704949",
+        "127852208245",
+        "128151265397",
+        "127750520949",
+        "127679086709",
+        "126966423669",
+        "126562336885",
+        "127621070965",
+        "126073569397",
+        "135004250229",
+        "126560125045",
+        "127915860085",
+        "126654865525",
+        "128163455093",
+        "125886185589",
+        "135055999093"
+      ],
+      "players": {
+        "126899568757": {
+          "player": "TheRequiem",
+          "rank": 105,
+          "join_time_ms": 1785280282642,
+          "power": 171780772,
+          "castle_level": 30
+        },
+        "126741684341": {
+          "player": "ViE",
+          "rank": 104,
+          "join_time_ms": 1785799038426,
+          "power": 189870759,
+          "castle_level": 30
+        },
+        "127449677941": {
+          "player": "RollingStoners",
+          "rank": 104,
+          "join_time_ms": 1787824138949,
+          "power": 166175035,
+          "castle_level": 30
+        },
+        "126628741237": {
+          "player": "AyeGee",
+          "rank": 104,
+          "join_time_ms": 1785110281704,
+          "power": 135722483,
+          "castle_level": 30
+        },
+        "127036448885": {
+          "player": "Jеff",
+          "rank": 104,
+          "join_time_ms": 1785858643755,
+          "power": 130400375,
+          "castle_level": 30
+        },
+        "127625453685": {
+          "player": "chauncey",
+          "rank": 104,
+          "join_time_ms": 1785339389222,
+          "power": 126329954,
+          "castle_level": 30
+        },
+        "125871415413": {
+          "player": "Disorder762",
+          "rank": 104,
+          "join_time_ms": 1785073063824,
+          "power": 116145371,
+          "castle_level": 30
+        },
+        "126739660917": {
+          "player": "InkedBabyeePIMP",
+          "rank": 104,
+          "join_time_ms": 1785167741569,
+          "power": 102211069,
+          "castle_level": 29
+        },
+        "126168080501": {
+          "player": "B3N",
+          "rank": 104,
+          "join_time_ms": 1785271886666,
+          "power": 90693999,
+          "castle_level": 29
+        },
+        "126681055349": {
+          "player": "Eldagrim",
+          "rank": 103,
+          "join_time_ms": 1785373465411,
+          "power": 176635179,
+          "castle_level": 30
+        },
+        "126993596533": {
+          "player": "JimmyJam",
+          "rank": 103,
+          "join_time_ms": 1785423281489,
+          "power": 156042485,
+          "castle_level": 30
+        },
+        "127228223605": {
+          "player": "WHITELINE876",
+          "rank": 103,
+          "join_time_ms": 1787176710472,
+          "power": 139016867,
+          "castle_level": 30
+        },
+        "126870650997": {
+          "player": "InvaderPimp",
+          "rank": 103,
+          "join_time_ms": 1785365285420,
+          "power": 130030489,
+          "castle_level": 29
+        },
+        "125890355317": {
+          "player": "Shunter",
+          "rank": 103,
+          "join_time_ms": 1788077564292,
+          "power": 122477821,
+          "castle_level": 30
+        },
+        "127196545141": {
+          "player": "Bad°Boy",
+          "rank": 103,
+          "join_time_ms": 1787822165412,
+          "power": 118197886,
+          "castle_level": 30
+        },
+        "126906794101": {
+          "player": "BORZ-95",
+          "rank": 103,
+          "join_time_ms": 1796741092210,
+          "power": 116186586,
+          "castle_level": 29
+        },
+        "127207825525": {
+          "player": "alggagi",
+          "rank": 103,
+          "join_time_ms": 1785387982950,
+          "power": 112332009,
+          "castle_level": 29
+        },
+        "128293167221": {
+          "player": "Cole64",
+          "rank": 103,
+          "join_time_ms": 1785859329805,
+          "power": 112097589,
+          "castle_level": 30
+        },
+        "128269246581": {
+          "player": "Konstantinos86",
+          "rank": 103,
+          "join_time_ms": 1791093945404,
+          "power": 108587426,
+          "castle_level": 30
+        },
+        "127235334261": {
+          "player": "ARKAN8",
+          "rank": 103,
+          "join_time_ms": 1791718601566,
+          "power": 103647231,
+          "castle_level": 30
+        },
+        "127036571765": {
+          "player": "Brody138",
+          "rank": 103,
+          "join_time_ms": 1785590125066,
+          "power": 103118023,
+          "castle_level": 30
+        },
+        "128217677941": {
+          "player": "Agam0017",
+          "rank": 103,
+          "join_time_ms": 1786241602722,
+          "power": 101032818,
+          "castle_level": 30
+        },
+        "126543405173": {
+          "player": "Elizasnopchenko",
+          "rank": 103,
+          "join_time_ms": 1787835754678,
+          "power": 99969065,
+          "castle_level": 30
+        },
+        "128182493301": {
+          "player": "Gpa0wl",
+          "rank": 103,
+          "join_time_ms": 1786288348561,
+          "power": 97066319,
+          "castle_level": 29
+        },
+        "126416085109": {
+          "player": "Rango46",
+          "rank": 103,
+          "join_time_ms": 1793492867927,
+          "power": 96763000,
+          "castle_level": 30
+        },
+        "125930561653": {
+          "player": "NATOO",
+          "rank": 103,
+          "join_time_ms": 1787392869804,
+          "power": 96432847,
+          "castle_level": 29
+        },
+        "128125395061": {
+          "player": "MartyMar",
+          "rank": 103,
+          "join_time_ms": 1788726306118,
+          "power": 96334469,
+          "castle_level": 30
+        },
+        "127465259125": {
+          "player": "Chickendog",
+          "rank": 103,
+          "join_time_ms": 1785380050019,
+          "power": 94708760,
+          "castle_level": 30
+        },
+        "126177001589": {
+          "player": "Tyronekiller",
+          "rank": 103,
+          "join_time_ms": 1792290393891,
+          "power": 94169684,
+          "castle_level": 28
+        },
+        "131067379829": {
+          "player": "GMAFrog",
+          "rank": 103,
+          "join_time_ms": 1785681014096,
+          "power": 93909800,
+          "castle_level": 29
+        },
+        "127356452981": {
+          "player": "DarkTime66",
+          "rank": 103,
+          "join_time_ms": 1789768396243,
+          "power": 93693469,
+          "castle_level": 29
+        },
+        "127903613045": {
+          "player": "BHBH",
+          "rank": 103,
+          "join_time_ms": 1788556863465,
+          "power": 92251270,
+          "castle_level": 30
+        },
+        "127614296181": {
+          "player": "Kiki008",
+          "rank": 103,
+          "join_time_ms": 1796509156894,
+          "power": 91433875,
+          "castle_level": 30
+        },
+        "127889768565": {
+          "player": "Rzurzu",
+          "rank": 103,
+          "join_time_ms": 1795943631192,
+          "power": 88805019,
+          "castle_level": 28
+        },
+        "127734300789": {
+          "player": "SingularityPIMP",
+          "rank": 103,
+          "join_time_ms": 1788089149717,
+          "power": 87742664,
+          "castle_level": 28
+        },
+        "127444058229": {
+          "player": "Dogboy",
+          "rank": 103,
+          "join_time_ms": 1789457154863,
+          "power": 87520987,
+          "castle_level": 30
+        },
+        "127944843381": {
+          "player": "Sinister-Soul",
+          "rank": 103,
+          "join_time_ms": 1785540830171,
+          "power": 86500284,
+          "castle_level": 29
+        },
+        "126007566453": {
+          "player": "DrZombie",
+          "rank": 103,
+          "join_time_ms": 1794140845449,
+          "power": 84736754,
+          "castle_level": 28
+        },
+        "125925802101": {
+          "player": "SadSquatch",
+          "rank": 103,
+          "join_time_ms": 1785053464663,
+          "power": 84574773,
+          "castle_level": 28
+        },
+        "127503196277": {
+          "player": "Analbrutal",
+          "rank": 103,
+          "join_time_ms": 1785336045241,
+          "power": 83493154,
+          "castle_level": 28
+        },
+        "128150741109": {
+          "player": "Nemesis999",
+          "rank": 103,
+          "join_time_ms": 1795946302273,
+          "power": 83134338,
+          "castle_level": 27
+        },
+        "126838849653": {
+          "player": "Bode",
+          "rank": 103,
+          "join_time_ms": 1785345683002,
+          "power": 82519667,
+          "castle_level": 30
+        },
+        "128000172149": {
+          "player": "Jony1ºhaish",
+          "rank": 103,
+          "join_time_ms": 1788704157974,
+          "power": 81592185,
+          "castle_level": 28
+        },
+        "126010327157": {
+          "player": "Skitz0",
+          "rank": 103,
+          "join_time_ms": 1785053401296,
+          "power": 80204905,
+          "castle_level": 28
+        },
+        "127954968693": {
+          "player": "Goodjian",
+          "rank": 103,
+          "join_time_ms": 1788653940117,
+          "power": 79947457,
+          "castle_level": 29
+        },
+        "126889336949": {
+          "player": "Tekinsoldier",
+          "rank": 103,
+          "join_time_ms": 1789286070737,
+          "power": 78902124,
+          "castle_level": 30
+        },
+        "127089991797": {
+          "player": "ZiGGLar-Khan-28",
+          "rank": 103,
+          "join_time_ms": 1796509970509,
+          "power": 78246333,
+          "castle_level": 28
+        },
+        "138982195317": {
+          "player": "KILLABWOY2002",
+          "rank": 103,
+          "join_time_ms": 1786211615286,
+          "power": 78241232,
+          "castle_level": 28
+        },
+        "126074159221": {
+          "player": "Mohammad2824",
+          "rank": 103,
+          "join_time_ms": 1790783824143,
+          "power": 77352022,
+          "castle_level": 27
+        },
+        "126732320885": {
+          "player": "Elmayo",
+          "rank": 103,
+          "join_time_ms": 1785364565839,
+          "power": 75543954,
+          "castle_level": 28
+        },
+        "127322620021": {
+          "player": "Karakhan",
+          "rank": 103,
+          "join_time_ms": 1796563129795,
+          "power": 75042353,
+          "castle_level": 29
+        },
+        "127586975861": {
+          "player": "Blockboy5",
+          "rank": 103,
+          "join_time_ms": 1785328658728,
+          "power": 74319273,
+          "castle_level": 28
+        },
+        "125973545077": {
+          "player": "Slickback",
+          "rank": 103,
+          "join_time_ms": 1785194815591,
+          "power": 73022192,
+          "castle_level": 27
+        },
+        "126010376309": {
+          "player": "laggingPotato",
+          "rank": 103,
+          "join_time_ms": 1785053704716,
+          "power": 72899437,
+          "castle_level": 30
+        },
+        "127472410741": {
+          "player": "-NERO-",
+          "rank": 103,
+          "join_time_ms": 1785351880054,
+          "power": 70654176,
+          "castle_level": 26
+        },
+        "126052827253": {
+          "player": "1Евгений",
+          "rank": 103,
+          "join_time_ms": 1795366917977,
+          "power": 69832840,
+          "castle_level": 26
+        },
+        "125888503925": {
+          "player": "CuteCat",
+          "rank": 103,
+          "join_time_ms": 1785328064683,
+          "power": 69819907,
+          "castle_level": 29
+        },
+        "126693449845": {
+          "player": "Bahamut1",
+          "rank": 103,
+          "join_time_ms": 1793130776410,
+          "power": 69555735,
+          "castle_level": 29
+        },
+        "126937890933": {
+          "player": "robOn8er",
+          "rank": 103,
+          "join_time_ms": 1796501962425,
+          "power": 69410705,
+          "castle_level": 27
+        },
+        "127763669109": {
+          "player": "RobboUK",
+          "rank": 103,
+          "join_time_ms": 1796589146613,
+          "power": 68953712,
+          "castle_level": 26
+        },
+        "125887275125": {
+          "player": "VoltaP1MP",
+          "rank": 103,
+          "join_time_ms": 1785401190374,
+          "power": 68688888,
+          "castle_level": 29
+        },
+        "126064476277": {
+          "player": "PhantomLord",
+          "rank": 103,
+          "join_time_ms": 1787662133156,
+          "power": 68652658,
+          "castle_level": 29
+        },
+        "126263402613": {
+          "player": "Paul18",
+          "rank": 103,
+          "join_time_ms": 1792471344113,
+          "power": 68294187,
+          "castle_level": 28
+        },
+        "127460302965": {
+          "player": "HAMMERS",
+          "rank": 103,
+          "join_time_ms": 1785434495857,
+          "power": 67537100,
+          "castle_level": 25
+        },
+        "126371840117": {
+          "player": "Svensen003",
+          "rank": 103,
+          "join_time_ms": 1794140162807,
+          "power": 65644802,
+          "castle_level": 27
+        },
+        "128102621301": {
+          "player": "GoodBabyGirl",
+          "rank": 103,
+          "join_time_ms": 1794088168263,
+          "power": 65039623,
+          "castle_level": 26
+        },
+        "126764408949": {
+          "player": "HandStrong",
+          "rank": 103,
+          "join_time_ms": 1785338783669,
+          "power": 64991485,
+          "castle_level": 25
+        },
+        "125921951861": {
+          "player": "archer339",
+          "rank": 103,
+          "join_time_ms": 1785244387172,
+          "power": 64800717,
+          "castle_level": 30
+        },
+        "128124518517": {
+          "player": "ComandanteMike",
+          "rank": 103,
+          "join_time_ms": 1785421558356,
+          "power": 64324971,
+          "castle_level": 24
+        },
+        "126692278389": {
+          "player": "Gindzatw",
+          "rank": 103,
+          "join_time_ms": 1787476754733,
+          "power": 63318493,
+          "castle_level": 29
+        },
+        "126890664053": {
+          "player": "turkito",
+          "rank": 103,
+          "join_time_ms": 1795944395105,
+          "power": 63086849,
+          "castle_level": 26
+        },
+        "126929625205": {
+          "player": "FerylWeaver",
+          "rank": 103,
+          "join_time_ms": 1789286069901,
+          "power": 62922960,
+          "castle_level": 26
+        },
+        "126753259637": {
+          "player": "2hIgH2cArE",
+          "rank": 103,
+          "join_time_ms": 1786658408999,
+          "power": 62501317,
+          "castle_level": 27
+        },
+        "127892086901": {
+          "player": "Cikita",
+          "rank": 103,
+          "join_time_ms": 1796592273373,
+          "power": 59627853,
+          "castle_level": 27
+        },
+        "128265347189": {
+          "player": "Squad00",
+          "rank": 103,
+          "join_time_ms": 1788728436630,
+          "power": 58660655,
+          "castle_level": 27
+        },
+        "127724683381": {
+          "player": "MTC66",
+          "rank": 103,
+          "join_time_ms": 1796589306322,
+          "power": 58428235,
+          "castle_level": 25
+        },
+        "126681694325": {
+          "player": "vintagemean",
+          "rank": 103,
+          "join_time_ms": 1794764241268,
+          "power": 54723805,
+          "castle_level": 25
+        },
+        "127432654965": {
+          "player": "Sammycat",
+          "rank": 103,
+          "join_time_ms": 1791053312581,
+          "power": 54133396,
+          "castle_level": 27
+        },
+        "126512701557": {
+          "player": "WeaponX",
+          "rank": 103,
+          "join_time_ms": 1796592183707,
+          "power": 43766746,
+          "castle_level": 27
+        },
+        "127824420981": {
+          "player": "GA-Thrawn",
+          "rank": 103,
+          "join_time_ms": 1796158817655,
+          "power": 41450115,
+          "castle_level": 25
+        },
+        "208993730677": {
+          "player": "Battal-Gazi",
+          "rank": 103,
+          "join_time_ms": 1795889798664,
+          "power": 34747628,
+          "castle_level": 24
+        },
+        "246360645749": {
+          "player": "Kosht83",
+          "rank": 103,
+          "join_time_ms": 1793826011366,
+          "power": 30228382,
+          "castle_level": 26
+        },
+        "126191313013": {
+          "player": "MrWhiskey",
+          "rank": 102,
+          "join_time_ms": 1785068564481,
+          "power": 109560289,
+          "castle_level": 29
+        },
+        "128227704949": {
+          "player": "KaryLive",
+          "rank": 102,
+          "join_time_ms": 1785667244107,
+          "power": 108056573,
+          "castle_level": 28
+        },
+        "127852208245": {
+          "player": "Luke65",
+          "rank": 102,
+          "join_time_ms": 1785682575261,
+          "power": 85799956,
+          "castle_level": 28
+        },
+        "128151265397": {
+          "player": "Kiwihaka",
+          "rank": 102,
+          "join_time_ms": 1792296697105,
+          "power": 69117853,
+          "castle_level": 27
+        },
+        "127750520949": {
+          "player": "CRUtheCAR",
+          "rank": 102,
+          "join_time_ms": 1796678815926,
+          "power": 64765959,
+          "castle_level": 25
+        },
+        "127679086709": {
+          "player": "Juan29362",
+          "rank": 102,
+          "join_time_ms": 1791081543675,
+          "power": 62322697,
+          "castle_level": 27
+        },
+        "126966423669": {
+          "player": "Nando6331",
+          "rank": 102,
+          "join_time_ms": 1785251779362,
+          "power": 60106159,
+          "castle_level": 30
+        },
+        "126562336885": {
+          "player": "Bezerkers",
+          "rank": 102,
+          "join_time_ms": 1796770124262,
+          "power": 43948483,
+          "castle_level": 25
+        },
+        "127621070965": {
+          "player": "Zegion",
+          "rank": 102,
+          "join_time_ms": 1786450574246,
+          "power": 43913937,
+          "castle_level": 29
+        },
+        "126073569397": {
+          "player": "VikciN",
+          "rank": 101,
+          "join_time_ms": 1785318788486,
+          "power": 81690108,
+          "castle_level": 28
+        },
+        "135004250229": {
+          "player": "Green64",
+          "rank": 101,
+          "join_time_ms": 1796095855153,
+          "power": 63622449,
+          "castle_level": 28
+        },
+        "126560125045": {
+          "player": "Reidid",
+          "rank": 101,
+          "join_time_ms": 1797777929208,
+          "power": 58461140,
+          "castle_level": 27
+        },
+        "127915860085": {
+          "player": "T92",
+          "rank": 101,
+          "join_time_ms": 1797781013166,
+          "power": 56610638,
+          "castle_level": 25
+        },
+        "126654865525": {
+          "player": "NANY",
+          "rank": 101,
+          "join_time_ms": 1798090434210,
+          "power": 54466355,
+          "castle_level": 26
+        },
+        "128163455093": {
+          "player": "JSP🦾",
+          "rank": 101,
+          "join_time_ms": 1797248061526,
+          "power": 51272310,
+          "castle_level": 27
+        },
+        "125886185589": {
+          "player": "vapor",
+          "rank": 101,
+          "join_time_ms": 1795784062263,
+          "power": 47399406,
+          "castle_level": 25
+        },
+        "135055999093": {
+          "player": "LtlShtKckr",
+          "rank": 101,
+          "join_time_ms": 1797100902552,
+          "power": 36416234,
+          "castle_level": 23
+        }
+      }
+    }
+  }
+}

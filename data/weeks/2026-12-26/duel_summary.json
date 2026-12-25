@@ -3,7 +3,7 @@
     "name": "JU1CE",
     "serverId": "117",
     "tag": "P1MP",
-    "todayScore": 1050357614,
+    "todayScore": 187358279,
     "unionId": "31658",
     "unionScore": 0
   },
@@ -11,9 +11,9 @@
     "name": "Теньфеникса",
     "serverId": "115",
     "tag": "FenX",
-    "todayScore": 697204454,
+    "todayScore": 203812204,
     "unionId": "30791",
-    "unionScore": 5
+    "unionScore": 7
   },
   "bridge_daily_stages": [
     {
@@ -60,6 +60,21 @@
       "winnerScore": 827808986,
       "winnerTag": "FenX",
       "winnerUnionId": "30791"
+    },
+    {
+      "activityId": 580010401,
+      "day": 4,
+      "loserScore": 1899126848,
+      "mvpPlayer": "Гворий",
+      "mvpPlayerId": "125643612275",
+      "mvpScore": 61942172,
+      "mvpUnionId": "30791",
+      "opponentScore": 1915085210,
+      "ownScore": 1899126848,
+      "winner": "opponent",
+      "winnerScore": 1915085210,
+      "winnerTag": "FenX",
+      "winnerUnionId": "30791"
     }
   ],
   "daily_stages": [
@@ -87,6 +102,15 @@
       "wins_awarded": 2,
       "home_points": 751080729,
       "opp_points": 827808986,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "thu",
+      "stage_num": 4,
+      "wins_awarded": 2,
+      "home_points": 1899126848,
+      "opp_points": 1915085210,
       "winner": "opp",
       "source": "bridge_daily_battle_info"
     }

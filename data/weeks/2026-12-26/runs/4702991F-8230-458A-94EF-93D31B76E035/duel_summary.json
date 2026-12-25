@@ -1,0 +1,118 @@
+{
+  "bridge_own": {
+    "name": "JU1CE",
+    "serverId": "117",
+    "tag": "P1MP",
+    "todayScore": 187358279,
+    "unionId": "31658",
+    "unionScore": 0
+  },
+  "bridge_opponent": {
+    "name": "Теньфеникса",
+    "serverId": "115",
+    "tag": "FenX",
+    "todayScore": 203812204,
+    "unionId": "30791",
+    "unionScore": 7
+  },
+  "bridge_daily_stages": [
+    {
+      "activityId": 580010101,
+      "day": 1,
+      "loserScore": 911586626,
+      "mvpPlayer": "TheRequiem",
+      "mvpPlayerId": "126899568757",
+      "mvpScore": 43524200,
+      "mvpUnionId": "31658",
+      "opponentScore": 1033862374,
+      "ownScore": 911586626,
+      "winner": "opponent",
+      "winnerScore": 1033862374,
+      "winnerTag": "FenX",
+      "winnerUnionId": "30791"
+    },
+    {
+      "activityId": 580010201,
+      "day": 2,
+      "loserScore": 628435512,
+      "mvpPlayer": "InvaderPimp",
+      "mvpPlayerId": "126870650997",
+      "mvpScore": 18767594,
+      "mvpUnionId": "31658",
+      "opponentScore": 737511882,
+      "ownScore": 628435512,
+      "winner": "opponent",
+      "winnerScore": 737511882,
+      "winnerTag": "FenX",
+      "winnerUnionId": "30791"
+    },
+    {
+      "activityId": 580010301,
+      "day": 3,
+      "loserScore": 751080729,
+      "mvpPlayer": "Vitalii125Rus",
+      "mvpPlayerId": "123339227251",
+      "mvpScore": 22221527,
+      "mvpUnionId": "30791",
+      "opponentScore": 827808986,
+      "ownScore": 751080729,
+      "winner": "opponent",
+      "winnerScore": 827808986,
+      "winnerTag": "FenX",
+      "winnerUnionId": "30791"
+    },
+    {
+      "activityId": 580010401,
+      "day": 4,
+      "loserScore": 1899126848,
+      "mvpPlayer": "Гворий",
+      "mvpPlayerId": "125643612275",
+      "mvpScore": 61942172,
+      "mvpUnionId": "30791",
+      "opponentScore": 1915085210,
+      "ownScore": 1899126848,
+      "winner": "opponent",
+      "winnerScore": 1915085210,
+      "winnerTag": "FenX",
+      "winnerUnionId": "30791"
+    }
+  ],
+  "daily_stages": [
+    {
+      "day": "mon",
+      "stage_num": 1,
+      "wins_awarded": 1,
+      "home_points": 911586626,
+      "opp_points": 1033862374,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "tue",
+      "stage_num": 2,
+      "wins_awarded": 2,
+      "home_points": 628435512,
+      "opp_points": 737511882,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "wed",
+      "stage_num": 3,
+      "wins_awarded": 2,
+      "home_points": 751080729,
+      "opp_points": 827808986,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "thu",
+      "stage_num": 4,
+      "wins_awarded": 2,
+      "home_points": 1899126848,
+      "opp_points": 1915085210,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    }
+  ]
+}

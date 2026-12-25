@@ -12,10 +12,10 @@
   },
   "status": "in_progress",
   "live_tabs": [],
-  "captured_at_server": "2026-12-24T07:00:27-02:00",
+  "captured_at_server": "2026-12-25T07:01:22-02:00",
   "capture_window_server": [
     "2026-12-22T07:00:34-02:00",
-    "2026-12-24T07:00:27-02:00"
+    "2026-12-25T07:01:22-02:00"
   ],
   "captured_at_approximate": false,
   "snapshots": {
@@ -33,27 +33,32 @@
       "at": "2026-12-24T07:00:27-02:00",
       "source": "capture log",
       "approximate": false
+    },
+    "thu": {
+      "at": "2026-12-25T07:01:22-02:00",
+      "source": "capture log",
+      "approximate": false
     }
   },
   "score": {
     "home": 0,
-    "opp": 5
+    "opp": 7
   },
-  "wins_remaining": 8,
-  "decided": null,
+  "wins_remaining": 6,
+  "decided": "opp",
   "leading_live": {},
   "total_wins": 13,
   "wins_to_clinch": 7,
   "weekly_points": {
-    "home": 2291102867,
-    "opp": 2596701129
+    "home": 4190229715,
+    "opp": 4511786339
   },
   "official_points": null,
   "quota": 11400000,
   "home_quota": {
-    "met": 79,
-    "near": 3,
-    "below": 17,
+    "met": 92,
+    "near": 0,
+    "below": 7,
     "members": 99,
     "left": 0,
     "zero_points": 1,
@@ -62,10 +67,11 @@
   "roster": {
     "members": 99,
     "source": "query_public_info+memberDic",
-    "captured_at_server": "2026-12-24T07:00:27-02:00",
+    "captured_at_server": "2026-12-25T07:01:22-02:00",
     "snapshot_days": [
       "tue",
-      "thu"
+      "thu",
+      "fri"
     ]
   },
   "stages": [
@@ -148,18 +154,26 @@
       "day": "thu",
       "stage": 4,
       "wins": 2,
-      "status": "pending",
-      "home_points": 0,
-      "opp_points": 0,
-      "home_players": 0,
-      "opp_players": 0,
-      "winner": null,
-      "margin": 0,
-      "home_share": null,
-      "home_top10_share": null,
-      "home_median": 0,
-      "mvp_home": null,
-      "mvp_opp": null
+      "status": "final",
+      "home_points": 1899126848,
+      "opp_points": 1915085210,
+      "home_players": 96,
+      "opp_players": 97,
+      "winner": "opp",
+      "margin": 15958362,
+      "home_share": 49.79,
+      "home_top10_share": 21.7,
+      "home_median": 18309034,
+      "mvp_home": {
+        "player": "Tyronekiller",
+        "points": 51932926,
+        "rank": 3
+      },
+      "mvp_opp": {
+        "player": "Гворий",
+        "points": 61942172,
+        "rank": 1
+      }
     },
     {
       "day": "fri",
@@ -226,7 +240,7 @@
         "live": false
       },
       "thu": {
-        "rows": 0,
+        "rows": 193,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -253,7 +267,7 @@
         "live": false
       },
       "week": {
-        "rows": 199,
+        "rows": 200,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -263,24 +277,24 @@
       }
     },
     "checksum": {
-      "exact": 198,
+      "exact": 199,
       "mismatch": 2
     },
     "checksum_issues": [
       {
         "player": "annabellе",
         "tag": "FenX",
-        "weekly": 22161599,
+        "weekly": 43959579,
         "sum_days": 0,
-        "diff": 22161599,
+        "diff": 43959579,
         "status": "mismatch"
       },
       {
         "player": "аннабель",
         "tag": "FenX",
         "weekly": 7280274,
-        "sum_days": 29441873,
-        "diff": -22161599,
+        "sum_days": 51239853,
+        "diff": -43959579,
         "status": "mismatch"
       }
     ]
