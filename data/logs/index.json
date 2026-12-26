@@ -4,14 +4,14 @@
   "alliance_id": "31658",
   "alliance_tag": "P1MP",
   "alliance_name": "JU1CE",
-  "updated_at_utc": "2026-12-26T05:33:37Z",
+  "updated_at_utc": "2026-12-26T05:42:00Z",
   "months": [
     {
       "month": "2026-12",
-      "data_version": "9dec668d6a",
-      "oplogs": 8946,
+      "data_version": "ba81552644",
+      "oplogs": 8958,
       "combats": 997,
-      "war": 8788,
+      "war": 8800,
       "members": 46,
       "tech": 30,
       "job": 55,
@@ -20,7 +20,7 @@
     },
     {
       "month": "2026-11",
-      "data_version": "40ff3873b2",
+      "data_version": "01f24dcd52",
       "oplogs": 102,
       "combats": 29,
       "war": 0,
@@ -32,7 +32,7 @@
     },
     {
       "month": "2026-10",
-      "data_version": "d3772dc9bb",
+      "data_version": "b4baf7442c",
       "oplogs": 172,
       "combats": 0,
       "war": 0,
@@ -44,7 +44,7 @@
     },
     {
       "month": "2026-09",
-      "data_version": "dae923ff72",
+      "data_version": "953ec1ef99",
       "oplogs": 221,
       "combats": 0,
       "war": 0,
@@ -56,7 +56,7 @@
     },
     {
       "month": "2026-08",
-      "data_version": "1ec90e12ec",
+      "data_version": "0bb0dfef4a",
       "oplogs": 109,
       "combats": 0,
       "war": 0,
@@ -68,7 +68,7 @@
     },
     {
       "month": "2026-07",
-      "data_version": "69dbdf6ffa",
+      "data_version": "81501de3de",
       "oplogs": 3,
       "combats": 0,
       "war": 0,
