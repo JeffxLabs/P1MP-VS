@@ -3,7 +3,7 @@
     "name": "JU1CE",
     "serverId": "117",
     "tag": "P1MP",
-    "todayScore": 187358279,
+    "todayScore": 541121468,
     "unionId": "31658",
     "unionScore": 0
   },
@@ -11,9 +11,9 @@
     "name": "Теньфеникса",
     "serverId": "115",
     "tag": "FenX",
-    "todayScore": 203812204,
+    "todayScore": 567565511,
     "unionId": "30791",
-    "unionScore": 7
+    "unionScore": 9
   },
   "bridge_daily_stages": [
     {
@@ -75,6 +75,21 @@
       "winnerScore": 1915085210,
       "winnerTag": "FenX",
       "winnerUnionId": "30791"
+    },
+    {
+      "activityId": 580010501,
+      "day": 5,
+      "loserScore": 628409545,
+      "mvpPlayer": "RollingStoners",
+      "mvpPlayerId": "127449677941",
+      "mvpScore": 23399922,
+      "mvpUnionId": "31658",
+      "opponentScore": 690383262,
+      "ownScore": 628409545,
+      "winner": "opponent",
+      "winnerScore": 690383262,
+      "winnerTag": "FenX",
+      "winnerUnionId": "30791"
     }
   ],
   "daily_stages": [
@@ -113,6 +128,36 @@
       "opp_points": 1915085210,
       "winner": "opp",
       "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "fri",
+      "stage_num": 5,
+      "wins_awarded": 2,
+      "home_points": 628409545,
+      "opp_points": 690383262,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "sat",
+      "stage_num": 6,
+      "wins_awarded": 4,
+      "home_points": 541121468,
+      "opp_points": 567565511,
+      "winner": "opp",
+      "source": "bridge_today_score"
     }
-  ]
+  ],
+  "bridge_league": {
+    "edition": 0,
+    "groupId": 0,
+    "leagueRank": 0,
+    "playerScore": 0,
+    "rankIndex": 1,
+    "rankItems": [],
+    "records": [],
+    "round": 0,
+    "settlementTime": 0,
+    "status": 0
+  }
 }

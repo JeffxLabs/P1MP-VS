@@ -352,23 +352,23 @@ window.VS_MANIFEST = [
       "name": "Теньфеникса",
       "server": "S115"
     },
-    "status": "in_progress",
+    "status": "final",
     "score": {
       "home": 0,
-      "opp": 7
+      "opp": 13
     },
     "decided": "opp",
     "weekly_points": {
-      "home": 4190229715,
-      "opp": 4511786339
+      "home": 5360700112,
+      "opp": 5805355635
     },
     "members": 99,
-    "captured_at_server": "2026-12-25T07:01:22-02:00",
+    "captured_at_server": "2026-12-26T23:25:29-02:00",
     "capture_window_server": [
       "2026-12-22T07:00:34-02:00",
-      "2026-12-25T07:01:22-02:00"
+      "2026-12-26T23:25:29-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "cbdcdf7535"
+    "data_version": "0cd9c66440"
   }
 ];
