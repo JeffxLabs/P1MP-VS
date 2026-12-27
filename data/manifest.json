@@ -359,16 +359,16 @@
     },
     "decided": "opp",
     "weekly_points": {
-      "home": 5360700112,
-      "opp": 5805355635
+      "home": 5372915218,
+      "opp": 5817151551
     },
     "members": 99,
-    "captured_at_server": "2026-12-26T23:25:29-02:00",
+    "captured_at_server": "2026-12-26T23:48:44-02:00",
     "capture_window_server": [
       "2026-12-22T07:00:34-02:00",
-      "2026-12-26T23:25:29-02:00"
+      "2026-12-26T23:48:44-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "0cd9c66440"
+    "data_version": "9186485449"
   }
 ]

@@ -12,10 +12,10 @@
   },
   "status": "final",
   "live_tabs": [],
-  "captured_at_server": "2026-12-26T23:25:29-02:00",
+  "captured_at_server": "2026-12-26T23:48:44-02:00",
   "capture_window_server": [
     "2026-12-22T07:00:34-02:00",
-    "2026-12-26T23:25:29-02:00"
+    "2026-12-26T23:48:44-02:00"
   ],
   "captured_at_approximate": false,
   "snapshots": {
@@ -45,12 +45,12 @@
       "approximate": false
     },
     "sat": {
-      "at": "2026-12-26T23:25:29-02:00",
+      "at": "2026-12-26T23:48:44-02:00",
       "source": "capture log",
       "approximate": false
     },
     "week": {
-      "at": "2026-12-26T23:25:29-02:00",
+      "at": "2026-12-26T23:48:44-02:00",
       "source": "capture log",
       "approximate": false
     }
@@ -65,8 +65,8 @@
   "total_wins": 13,
   "wins_to_clinch": 7,
   "weekly_points": {
-    "home": 5360700112,
-    "opp": 5805355635
+    "home": 5372915218,
+    "opp": 5817151551
   },
   "official_points": null,
   "quota": 11400000,
@@ -82,7 +82,7 @@
   "roster": {
     "members": 99,
     "source": "query_public_info+memberDic",
-    "captured_at_server": "2026-12-26T23:25:29-02:00",
+    "captured_at_server": "2026-12-26T23:48:44-02:00",
     "snapshot_days": [
       "tue",
       "thu",
@@ -228,11 +228,11 @@
       "winner": "opp",
       "margin": 26444043,
       "home_share": 48.81,
-      "home_top10_share": 32.6,
+      "home_top10_share": 33.0,
       "home_median": 4142744,
       "mvp_home": {
         "player": "RollingStoners",
-        "points": 32695703,
+        "points": 33290662,
         "rank": 2
       },
       "mvp_opp": {

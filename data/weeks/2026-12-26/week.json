@@ -14,7 +14,7 @@
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
     "alliance_name": "JU1CE",
-    "points": 148059869,
+    "points": 148654828,
     "player_id": "127449677941"
   },
   {
@@ -113,7 +113,7 @@
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
     "alliance_name": "JU1CE",
-    "points": 102487380,
+    "points": 103303970,
     "player_id": "126870650997"
   },
   {
@@ -244,6 +244,15 @@
   },
   {
     "rank": 28,
+    "player": "Squad00",
+    "alliance": "[P1MP] JU1CE",
+    "alliance_tag": "P1MP",
+    "alliance_name": "JU1CE",
+    "points": 87123375,
+    "player_id": "128265347189"
+  },
+  {
+    "rank": 29,
     "player": "Narva",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
@@ -252,22 +261,13 @@
     "player_id": "124486795379"
   },
   {
-    "rank": 29,
+    "rank": 30,
     "player": "Cole64",
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
     "alliance_name": "JU1CE",
     "points": 85875314,
     "player_id": "128293167221"
-  },
-  {
-    "rank": 30,
-    "player": "Squad00",
-    "alliance": "[P1MP] JU1CE",
-    "alliance_tag": "P1MP",
-    "alliance_name": "JU1CE",
-    "points": 85579212,
-    "player_id": "128265347189"
   },
   {
     "rank": 31,
@@ -320,7 +320,7 @@
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
     "alliance_name": "JU1CE",
-    "points": 76642926,
+    "points": 76875520,
     "player_id": "127625453685"
   },
   {
@@ -352,6 +352,15 @@
   },
   {
     "rank": 40,
+    "player": "Barsuuuu",
+    "alliance": "[FenX] Теньфеникса",
+    "alliance_tag": "FenX",
+    "alliance_name": "Теньфеникса",
+    "points": 74223584,
+    "player_id": "124467535987"
+  },
+  {
+    "rank": 41,
     "player": "Ksuha03",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
@@ -360,7 +369,7 @@
     "player_id": "122903257203"
   },
   {
-    "rank": 41,
+    "rank": 42,
     "player": "JimmyJam",
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
@@ -369,7 +378,7 @@
     "player_id": "126993596533"
   },
   {
-    "rank": 42,
+    "rank": 43,
     "player": "Nemesis999",
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
@@ -378,7 +387,16 @@
     "player_id": "128150741109"
   },
   {
-    "rank": 43,
+    "rank": 44,
+    "player": "Jеff",
+    "alliance": "[P1MP] JU1CE",
+    "alliance_tag": "P1MP",
+    "alliance_name": "JU1CE",
+    "points": 73167751,
+    "player_id": "127036448885"
+  },
+  {
+    "rank": 45,
     "player": "MAKS-505",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
@@ -387,7 +405,7 @@
     "player_id": "123368128627"
   },
   {
-    "rank": 44,
+    "rank": 46,
     "player": "DrZombie",
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
@@ -396,7 +414,7 @@
     "player_id": "126007566453"
   },
   {
-    "rank": 45,
+    "rank": 47,
     "player": "~Stalker~",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
@@ -405,7 +423,7 @@
     "player_id": "123954921587"
   },
   {
-    "rank": 46,
+    "rank": 48,
     "player": "KaryLive",
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
@@ -414,7 +432,7 @@
     "player_id": "128227704949"
   },
   {
-    "rank": 47,
+    "rank": 49,
     "player": "Aleksey6612",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
@@ -423,7 +441,7 @@
     "player_id": "124084084851"
   },
   {
-    "rank": 48,
+    "rank": 50,
     "player": "Agali",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
@@ -432,16 +450,16 @@
     "player_id": "124511543411"
   },
   {
-    "rank": 49,
+    "rank": 51,
     "player": "BORZ-95",
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
     "alliance_name": "JU1CE",
-    "points": 69235670,
+    "points": 69260079,
     "player_id": "126906794101"
   },
   {
-    "rank": 50,
+    "rank": 52,
     "player": "TanyaKor",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
@@ -450,7 +468,7 @@
     "player_id": "125713711219"
   },
   {
-    "rank": 51,
+    "rank": 53,
     "player": "WHITELINE876",
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
@@ -459,31 +477,13 @@
     "player_id": "127228223605"
   },
   {
-    "rank": 52,
+    "rank": 54,
     "player": "Fox999",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
     "alliance_name": "Теньфеникса",
     "points": 68979661,
     "player_id": "124481503347"
-  },
-  {
-    "rank": 53,
-    "player": "Jеff",
-    "alliance": "[P1MP] JU1CE",
-    "alliance_tag": "P1MP",
-    "alliance_name": "JU1CE",
-    "points": 68415559,
-    "player_id": "127036448885"
-  },
-  {
-    "rank": 54,
-    "player": "Barsuuuu",
-    "alliance": "[FenX] Теньфеникса",
-    "alliance_tag": "FenX",
-    "alliance_name": "Теньфеникса",
-    "points": 68123098,
-    "player_id": "124467535987"
   },
   {
     "rank": 55,
@@ -577,6 +577,15 @@
   },
   {
     "rank": 65,
+    "player": "ViE",
+    "alliance": "[P1MP] JU1CE",
+    "alliance_tag": "P1MP",
+    "alliance_name": "JU1CE",
+    "points": 65415307,
+    "player_id": "126741684341"
+  },
+  {
+    "rank": 66,
     "player": "CuteCat",
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
@@ -585,7 +594,16 @@
     "player_id": "125888503925"
   },
   {
-    "rank": 66,
+    "rank": 67,
+    "player": "DeNcHiK-04",
+    "alliance": "[FenX] Теньфеникса",
+    "alliance_tag": "FenX",
+    "alliance_name": "Теньфеникса",
+    "points": 65039483,
+    "player_id": "123118919795"
+  },
+  {
+    "rank": 68,
     "player": "PeKpyT",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
@@ -594,16 +612,7 @@
     "player_id": "124308578419"
   },
   {
-    "rank": 67,
-    "player": "ViE",
-    "alliance": "[P1MP] JU1CE",
-    "alliance_tag": "P1MP",
-    "alliance_name": "JU1CE",
-    "points": 64591832,
-    "player_id": "126741684341"
-  },
-  {
-    "rank": 68,
+    "rank": 69,
     "player": "StanK",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
@@ -612,7 +621,7 @@
     "player_id": "123468750963"
   },
   {
-    "rank": 69,
+    "rank": 70,
     "player": "Bad°Boy",
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
@@ -621,16 +630,16 @@
     "player_id": "127196545141"
   },
   {
-    "rank": 70,
-    "player": "DeNcHiK-04",
+    "rank": 71,
+    "player": "Ender61",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
     "alliance_name": "Теньфеникса",
-    "points": 63001069,
-    "player_id": "123118919795"
+    "points": 63193685,
+    "player_id": "124511740019"
   },
   {
-    "rank": 71,
+    "rank": 72,
     "player": "Pianoforte",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
@@ -639,22 +648,13 @@
     "player_id": "124959850611"
   },
   {
-    "rank": 72,
+    "rank": 73,
     "player": "★•Raiskaya•★",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
     "alliance_name": "Теньфеникса",
     "points": 61988105,
     "player_id": "124388196467"
-  },
-  {
-    "rank": 73,
-    "player": "Ender61",
-    "alliance": "[FenX] Теньфеникса",
-    "alliance_tag": "FenX",
-    "alliance_name": "Теньфеникса",
-    "points": 61589417,
-    "player_id": "124511740019"
   },
   {
     "rank": 74,
@@ -680,7 +680,7 @@
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
     "alliance_name": "JU1CE",
-    "points": 60978646,
+    "points": 60978898,
     "player_id": "125871415413"
   },
   {
@@ -829,21 +829,21 @@
   },
   {
     "rank": 93,
+    "player": "Slickback",
+    "alliance": "[P1MP] JU1CE",
+    "alliance_tag": "P1MP",
+    "alliance_name": "JU1CE",
+    "points": 56910420,
+    "player_id": "125973545077"
+  },
+  {
+    "rank": 94,
     "player": "Януля🙂",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
     "alliance_name": "Теньфеникса",
     "points": 56459917,
     "player_id": "143310831731"
-  },
-  {
-    "rank": 94,
-    "player": "Slickback",
-    "alliance": "[P1MP] JU1CE",
-    "alliance_tag": "P1MP",
-    "alliance_name": "JU1CE",
-    "points": 56214670,
-    "player_id": "125973545077"
   },
   {
     "rank": 95,
@@ -865,6 +865,15 @@
   },
   {
     "rank": 97,
+    "player": "snowwolf",
+    "alliance": "[FenX] Теньфеникса",
+    "alliance_tag": "FenX",
+    "alliance_name": "Теньфеникса",
+    "points": 54991349,
+    "player_id": "123685183603"
+  },
+  {
+    "rank": 98,
     "player": "Dogboy",
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
@@ -873,7 +882,7 @@
     "player_id": "127444058229"
   },
   {
-    "rank": 98,
+    "rank": 99,
     "player": "Celik",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
@@ -882,22 +891,13 @@
     "player_id": "154437542003"
   },
   {
-    "rank": 99,
+    "rank": 100,
     "player": "ComandanteMike",
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
     "alliance_name": "JU1CE",
     "points": 54425991,
     "player_id": "128124518517"
-  },
-  {
-    "rank": 100,
-    "player": "snowwolf",
-    "alliance": "[FenX] Теньфеникса",
-    "alliance_tag": "FenX",
-    "alliance_name": "Теньфеникса",
-    "points": 54175353,
-    "player_id": "123685183603"
   },
   {
     "rank": 101,
@@ -1027,21 +1027,21 @@
   },
   {
     "rank": 115,
+    "player": "KILLABWOY2002",
+    "alliance": "[P1MP] JU1CE",
+    "alliance_tag": "P1MP",
+    "alliance_name": "JU1CE",
+    "points": 47281484,
+    "player_id": "138982195317"
+  },
+  {
+    "rank": 116,
     "player": "Eldagrim",
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
     "alliance_name": "JU1CE",
     "points": 47281025,
     "player_id": "126681055349"
-  },
-  {
-    "rank": 116,
-    "player": "KILLABWOY2002",
-    "alliance": "[P1MP] JU1CE",
-    "alliance_tag": "P1MP",
-    "alliance_name": "JU1CE",
-    "points": 47272596,
-    "player_id": "138982195317"
   },
   {
     "rank": 117,
@@ -1144,6 +1144,15 @@
   },
   {
     "rank": 128,
+    "player": "GoodBabyGirl",
+    "alliance": "[P1MP] JU1CE",
+    "alliance_tag": "P1MP",
+    "alliance_name": "JU1CE",
+    "points": 44802584,
+    "player_id": "128102621301"
+  },
+  {
+    "rank": 129,
     "player": "sergo333",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
@@ -1152,31 +1161,22 @@
     "player_id": "124369363059"
   },
   {
-    "rank": 129,
+    "rank": 130,
+    "player": "Goodjian",
+    "alliance": "[P1MP] JU1CE",
+    "alliance_tag": "P1MP",
+    "alliance_name": "JU1CE",
+    "points": 44213261,
+    "player_id": "127954968693"
+  },
+  {
+    "rank": 131,
     "player": "Karakhan",
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
     "alliance_name": "JU1CE",
     "points": 44111755,
     "player_id": "127322620021"
-  },
-  {
-    "rank": 130,
-    "player": "GoodBabyGirl",
-    "alliance": "[P1MP] JU1CE",
-    "alliance_tag": "P1MP",
-    "alliance_name": "JU1CE",
-    "points": 43871298,
-    "player_id": "128102621301"
-  },
-  {
-    "rank": 131,
-    "player": "Goodjian",
-    "alliance": "[P1MP] JU1CE",
-    "alliance_tag": "P1MP",
-    "alliance_name": "JU1CE",
-    "points": 43821993,
-    "player_id": "127954968693"
   },
   {
     "rank": 132,
@@ -1220,7 +1220,7 @@
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
     "alliance_name": "Теньфеникса",
-    "points": 41730340,
+    "points": 42197324,
     "player_id": "125334388851"
   },
   {
@@ -1459,21 +1459,21 @@
   },
   {
     "rank": 163,
+    "player": "sadmaster",
+    "alliance": "[FenX] Теньфеникса",
+    "alliance_tag": "FenX",
+    "alliance_name": "Теньфеникса",
+    "points": 31872604,
+    "player_id": "123142520947"
+  },
+  {
+    "rank": 164,
     "player": "Alevil",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
     "alliance_name": "Теньфеникса",
     "points": 31481645,
     "player_id": "125512630387"
-  },
-  {
-    "rank": 164,
-    "player": "sadmaster",
-    "alliance": "[FenX] Теньфеникса",
-    "alliance_tag": "FenX",
-    "alliance_name": "Теньфеникса",
-    "points": 31302614,
-    "player_id": "123142520947"
   },
   {
     "rank": 165,
@@ -1567,21 +1567,21 @@
   },
   {
     "rank": 175,
+    "player": "FerylWeaver",
+    "alliance": "[P1MP] JU1CE",
+    "alliance_tag": "P1MP",
+    "alliance_name": "JU1CE",
+    "points": 25350930,
+    "player_id": "126929625205"
+  },
+  {
+    "rank": 176,
     "player": "Ottomannnn",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
     "alliance_name": "Теньфеникса",
     "points": 25008938,
     "player_id": "124465283187"
-  },
-  {
-    "rank": 176,
-    "player": "FerylWeaver",
-    "alliance": "[P1MP] JU1CE",
-    "alliance_tag": "P1MP",
-    "alliance_name": "JU1CE",
-    "points": 24889079,
-    "player_id": "126929625205"
   },
   {
     "rank": 177,
@@ -1648,6 +1648,15 @@
   },
   {
     "rank": 184,
+    "player": "Elmayo",
+    "alliance": "[P1MP] JU1CE",
+    "alliance_tag": "P1MP",
+    "alliance_name": "JU1CE",
+    "points": 19589302,
+    "player_id": "126732320885"
+  },
+  {
+    "rank": 185,
     "player": "Bezerkers",
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
@@ -1656,7 +1665,7 @@
     "player_id": "126562336885"
   },
   {
-    "rank": 185,
+    "rank": 186,
     "player": "WeaponX",
     "alliance": "[P1MP] JU1CE",
     "alliance_tag": "P1MP",
@@ -1665,22 +1674,13 @@
     "player_id": "126512701557"
   },
   {
-    "rank": 186,
+    "rank": 187,
     "player": "大家一起来玩",
     "alliance": "[FenX] Теньфеникса",
     "alliance_tag": "FenX",
     "alliance_name": "Теньфеникса",
-    "points": 18678822,
+    "points": 18878600,
     "player_id": "124256452723"
-  },
-  {
-    "rank": 187,
-    "player": "Elmayo",
-    "alliance": "[P1MP] JU1CE",
-    "alliance_tag": "P1MP",
-    "alliance_name": "JU1CE",
-    "points": 18651873,
-    "player_id": "126732320885"
   },
   {
     "rank": 188,

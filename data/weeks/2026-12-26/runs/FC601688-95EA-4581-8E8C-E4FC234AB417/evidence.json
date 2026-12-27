@@ -1,0 +1,28 @@
+{
+  "accepted": true,
+  "account": "p1mp",
+  "archive_commit": "7c03dc775d79e42d0caaf527c2d422fad69b0461",
+  "archive_path": "runs/2026-12-26/FC601688-95EA-4581-8E8C-E4FC234AB417/p1mp",
+  "capture": {
+    "account": "p1mp",
+    "capture_mode": "bridge",
+    "ocr_backend": "bridge-direct",
+    "sealed_at": "2026-12-27T01:48:44.439229+00:00",
+    "site_source_commit": "f0cb55b887deaed1660c796a62c81dc5753bb3b3",
+    "week": "2026-12-26",
+    "worker_sha256": "50a7acf623ec63ba2d15f867d8635c46a1233b570ef402ee2913011c89197ec7",
+    "worker_version": 1
+  },
+  "capture_events": 0,
+  "capture_mode": "bridge",
+  "chunks": [],
+  "evidence_file": "bridge-evidence.json",
+  "job_id": "FC601688-95EA-4581-8E8C-E4FC234AB417",
+  "purpose": "capture",
+  "repository": "git@github.com:JeffxLabs/P1MP-VS.git",
+  "requested_accounts": [
+    "p1mp"
+  ],
+  "schema_version": 1,
+  "week": "2026-12-26"
+}
