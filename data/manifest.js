@@ -359,7 +359,7 @@ window.VS_MANIFEST = [
     },
     "decided": "opp",
     "weekly_points": {
-      "home": 5372915218,
+      "home": 5374081163,
       "opp": 5817151551
     },
     "members": 99,
@@ -369,6 +369,6 @@ window.VS_MANIFEST = [
       "2026-12-26T23:48:44-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "9186485449"
+    "data_version": "481cd25047"
   }
 ];
