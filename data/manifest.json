@@ -370,5 +370,36 @@
     ],
     "captured_at_approximate": false,
     "data_version": "481cd25047"
+  },
+  {
+    "id": "2027-01-02",
+    "home": {
+      "tag": "P1MP",
+      "name": "JU1CE",
+      "server": "S117"
+    },
+    "opponent": {
+      "tag": "Myth",
+      "name": "MythicLegions",
+      "server": "S122"
+    },
+    "status": "in_progress",
+    "score": {
+      "home": 0,
+      "opp": 1
+    },
+    "decided": null,
+    "weekly_points": {
+      "home": 1151973986,
+      "opp": 1312344766
+    },
+    "members": 98,
+    "captured_at_server": "2026-12-29T07:00:31-02:00",
+    "capture_window_server": [
+      "2026-12-29T07:00:31-02:00",
+      "2026-12-29T07:00:31-02:00"
+    ],
+    "captured_at_approximate": false,
+    "data_version": "c8b25d2956"
   }
 ]

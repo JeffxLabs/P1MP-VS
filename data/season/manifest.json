@@ -131,5 +131,24 @@
     "roster_count": 99,
     "available_spoils": 230,
     "distributed_spoils_total": 725
+  },
+  {
+    "id": "2026-12-29",
+    "week_id": "2027-01-02",
+    "captured_at_server": "2026-12-29T07:00:31-02:00",
+    "captured_at_ms": 1798534831274,
+    "season_id": 10008,
+    "season_index": 1,
+    "stage": 1,
+    "data_version": "b042a9fa3f",
+    "total_overall": 155543495,
+    "purge": 19851700,
+    "capture": 6030900,
+    "kills": 68957895,
+    "infection": 60703000,
+    "active_overall": 98,
+    "roster_count": 98,
+    "available_spoils": 6,
+    "distributed_spoils_total": 944
   }
 ]

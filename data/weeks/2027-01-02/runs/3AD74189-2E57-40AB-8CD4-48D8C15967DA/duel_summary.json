@@ -1,0 +1,58 @@
+{
+  "bridge_own": {
+    "name": "JU1CE",
+    "serverId": "117",
+    "tag": "P1MP",
+    "todayScore": 356323113,
+    "unionId": "31658",
+    "unionScore": 0
+  },
+  "bridge_opponent": {
+    "name": "MythicLegions",
+    "serverId": "122",
+    "tag": "Myth",
+    "todayScore": 456740058,
+    "unionId": "34475",
+    "unionScore": 1
+  },
+  "bridge_daily_stages": [
+    {
+      "activityId": 580010101,
+      "day": 1,
+      "loserScore": 1151973986,
+      "mvpPlayer": "RollingStoners",
+      "mvpPlayerId": "127449677941",
+      "mvpScore": 77800328,
+      "mvpUnionId": "31658",
+      "opponentScore": 1325225306,
+      "ownScore": 1151973986,
+      "winner": "opponent",
+      "winnerScore": 1325225306,
+      "winnerTag": "Myth",
+      "winnerUnionId": "34475"
+    }
+  ],
+  "bridge_league": {
+    "edition": 0,
+    "groupId": 0,
+    "leagueRank": 0,
+    "playerScore": 0,
+    "rankIndex": 1,
+    "rankItems": [],
+    "records": [],
+    "round": 0,
+    "settlementTime": 0,
+    "status": 0
+  },
+  "daily_stages": [
+    {
+      "day": "mon",
+      "stage_num": 1,
+      "wins_awarded": 1,
+      "home_points": 1151973986,
+      "opp_points": 1325225306,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    }
+  ]
+}
