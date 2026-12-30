@@ -3,7 +3,7 @@
     "name": "JU1CE",
     "serverId": "117",
     "tag": "P1MP",
-    "todayScore": 356323113,
+    "todayScore": 303647181,
     "unionId": "31658",
     "unionScore": 0
   },
@@ -11,9 +11,9 @@
     "name": "MythicLegions",
     "serverId": "122",
     "tag": "Myth",
-    "todayScore": 456740058,
+    "todayScore": 441584441,
     "unionId": "34475",
-    "unionScore": 1
+    "unionScore": 3
   },
   "bridge_daily_stages": [
     {
@@ -28,6 +28,21 @@
       "ownScore": 1151973986,
       "winner": "opponent",
       "winnerScore": 1325225306,
+      "winnerTag": "Myth",
+      "winnerUnionId": "34475"
+    },
+    {
+      "activityId": 580010201,
+      "day": 2,
+      "loserScore": 601856776,
+      "mvpPlayer": "Savitarius",
+      "mvpPlayerId": "135283654778",
+      "mvpScore": 19809342,
+      "mvpUnionId": "34475",
+      "opponentScore": 786231641,
+      "ownScore": 601856776,
+      "winner": "opponent",
+      "winnerScore": 786231641,
       "winnerTag": "Myth",
       "winnerUnionId": "34475"
     }
@@ -51,6 +66,15 @@
       "wins_awarded": 1,
       "home_points": 1151973986,
       "opp_points": 1325225306,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "tue",
+      "stage_num": 2,
+      "wins_awarded": 2,
+      "home_points": 601856776,
+      "opp_points": 786231641,
       "winner": "opp",
       "source": "bridge_daily_battle_info"
     }
