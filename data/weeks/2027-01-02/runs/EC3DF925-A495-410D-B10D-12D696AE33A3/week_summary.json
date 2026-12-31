@@ -1,0 +1,290 @@
+{
+  "id": "2027-01-02",
+  "home": {
+    "tag": "P1MP",
+    "name": "JU1CE",
+    "server": "S117"
+  },
+  "opponent": {
+    "tag": "Myth",
+    "name": "MythicLegions",
+    "server": "S122"
+  },
+  "status": "in_progress",
+  "live_tabs": [],
+  "captured_at_server": "2026-12-31T07:00:31-02:00",
+  "capture_window_server": [
+    "2026-12-29T07:00:31-02:00",
+    "2026-12-31T07:00:31-02:00"
+  ],
+  "captured_at_approximate": false,
+  "snapshots": {
+    "mon": {
+      "at": "2026-12-29T07:00:31-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "tue": {
+      "at": "2026-12-30T07:00:28-02:00",
+      "source": "capture log",
+      "approximate": false
+    },
+    "wed": {
+      "at": "2026-12-31T07:00:31-02:00",
+      "source": "capture log",
+      "approximate": false
+    }
+  },
+  "score": {
+    "home": 0,
+    "opp": 5
+  },
+  "wins_remaining": 8,
+  "decided": null,
+  "leading_live": {},
+  "total_wins": 13,
+  "wins_to_clinch": 7,
+  "weekly_points": {
+    "home": 2373015547,
+    "opp": 2958201375
+  },
+  "official_points": null,
+  "quota": 11400000,
+  "home_quota": {
+    "met": 82,
+    "near": 0,
+    "below": 16,
+    "members": 98,
+    "left": 0,
+    "zero_points": 2,
+    "new_members": 1
+  },
+  "roster": {
+    "members": 98,
+    "source": "query_public_info+memberDic",
+    "captured_at_server": "2026-12-31T07:00:31-02:00",
+    "snapshot_days": [
+      "tue",
+      "wed",
+      "thu"
+    ]
+  },
+  "stages": [
+    {
+      "day": "mon",
+      "stage": 1,
+      "wins": 1,
+      "status": "final",
+      "home_points": 1151973986,
+      "opp_points": 1325225306,
+      "home_players": 93,
+      "opp_players": 96,
+      "winner": "opp",
+      "margin": 173251320,
+      "home_share": 46.5,
+      "home_top10_share": 39.2,
+      "home_median": 7946214,
+      "mvp_home": {
+        "player": "RollingStoners",
+        "points": 77800328,
+        "rank": 1
+      },
+      "mvp_opp": {
+        "player": "◈⃝THANOS◈⃝",
+        "points": 53384592,
+        "rank": 3
+      }
+    },
+    {
+      "day": "tue",
+      "stage": 2,
+      "wins": 2,
+      "status": "final",
+      "home_points": 601856776,
+      "opp_points": 786231641,
+      "home_players": 92,
+      "opp_players": 94,
+      "winner": "opp",
+      "margin": 184374865,
+      "home_share": 43.36,
+      "home_top10_share": 21.6,
+      "home_median": 7201156,
+      "mvp_home": {
+        "player": "InvaderPimp",
+        "points": 19272647,
+        "rank": 2
+      },
+      "mvp_opp": {
+        "player": "Savitarius",
+        "points": 19809342,
+        "rank": 1
+      }
+    },
+    {
+      "day": "wed",
+      "stage": 3,
+      "wins": 2,
+      "status": "final",
+      "home_points": 628904733,
+      "opp_points": 883394898,
+      "home_players": 91,
+      "opp_players": 94,
+      "winner": "opp",
+      "margin": 254490165,
+      "home_share": 41.59,
+      "home_top10_share": 22.4,
+      "home_median": 6456912,
+      "mvp_home": {
+        "player": "Squad00",
+        "points": 19347860,
+        "rank": 5
+      },
+      "mvp_opp": {
+        "player": "Ardleigh",
+        "points": 24707630,
+        "rank": 1
+      }
+    },
+    {
+      "day": "thu",
+      "stage": 4,
+      "wins": 2,
+      "status": "pending",
+      "home_points": 0,
+      "opp_points": 0,
+      "home_players": 0,
+      "opp_players": 0,
+      "winner": null,
+      "margin": 0,
+      "home_share": null,
+      "home_top10_share": null,
+      "home_median": 0,
+      "mvp_home": null,
+      "mvp_opp": null
+    },
+    {
+      "day": "fri",
+      "stage": 5,
+      "wins": 2,
+      "status": "pending",
+      "home_points": 0,
+      "opp_points": 0,
+      "home_players": 0,
+      "opp_players": 0,
+      "winner": null,
+      "margin": 0,
+      "home_share": null,
+      "home_top10_share": null,
+      "home_median": 0,
+      "mvp_home": null,
+      "mvp_opp": null
+    },
+    {
+      "day": "sat",
+      "stage": 6,
+      "wins": 4,
+      "status": "pending",
+      "home_points": 0,
+      "opp_points": 0,
+      "home_players": 0,
+      "opp_players": 0,
+      "winner": null,
+      "margin": 0,
+      "home_share": null,
+      "home_top10_share": null,
+      "home_median": 0,
+      "mvp_home": null,
+      "mvp_opp": null
+    }
+  ],
+  "integrity": {
+    "tabs": {
+      "mon": {
+        "rows": 189,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "tue": {
+        "rows": 186,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "wed": {
+        "rows": 185,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "thu": {
+        "rows": 0,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "fri": {
+        "rows": 0,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "sat": {
+        "rows": 0,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      },
+      "week": {
+        "rows": 197,
+        "contiguous": true,
+        "points_descending": true,
+        "missing_points": 0,
+        "missing_names": 0,
+        "unresolved": {},
+        "live": false
+      }
+    },
+    "checksum": {
+      "exact": 197,
+      "mismatch": 2
+    },
+    "checksum_issues": [
+      {
+        "player": "WinterSoldier🦾",
+        "tag": "Myth",
+        "weekly": 14717079,
+        "sum_days": 0,
+        "diff": 14717079,
+        "status": "mismatch"
+      },
+      {
+        "player": "Xiadz",
+        "tag": "Myth",
+        "weekly": 7617806,
+        "sum_days": 22334885,
+        "diff": -14717079,
+        "status": "mismatch"
+      }
+    ]
+  },
+  "notes": []
+}

@@ -386,20 +386,20 @@ window.VS_MANIFEST = [
     "status": "in_progress",
     "score": {
       "home": 0,
-      "opp": 3
+      "opp": 5
     },
     "decided": null,
     "weekly_points": {
-      "home": 1753830762,
-      "opp": 2083747617
+      "home": 2373015547,
+      "opp": 2958201375
     },
     "members": 98,
-    "captured_at_server": "2026-12-30T07:00:28-02:00",
+    "captured_at_server": "2026-12-31T07:00:31-02:00",
     "capture_window_server": [
       "2026-12-29T07:00:31-02:00",
-      "2026-12-30T07:00:28-02:00"
+      "2026-12-31T07:00:31-02:00"
     ],
     "captured_at_approximate": false,
-    "data_version": "b89f220dd3"
+    "data_version": "f444f4f1d0"
   }
 ];
