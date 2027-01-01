@@ -3,7 +3,7 @@
     "name": "JU1CE",
     "serverId": "117",
     "tag": "P1MP",
-    "todayScore": 648679812,
+    "todayScore": 181008218,
     "unionId": "31658",
     "unionScore": 0
   },
@@ -11,9 +11,9 @@
     "name": "MythicLegions",
     "serverId": "122",
     "tag": "Myth",
-    "todayScore": 1174612294,
+    "todayScore": 260005646,
     "unionId": "34475",
-    "unionScore": 5
+    "unionScore": 7
   },
   "bridge_daily_stages": [
     {
@@ -60,6 +60,21 @@
       "winnerScore": 883394898,
       "winnerTag": "Myth",
       "winnerUnionId": "34475"
+    },
+    {
+      "activityId": 580010401,
+      "day": 4,
+      "loserScore": 1155726020,
+      "mvpPlayer": "아널지",
+      "mvpPlayerId": "135635984506",
+      "mvpScore": 45756470,
+      "mvpUnionId": "34475",
+      "opponentScore": 1792892774,
+      "ownScore": 1155726020,
+      "winner": "opponent",
+      "winnerScore": 1792892774,
+      "winnerTag": "Myth",
+      "winnerUnionId": "34475"
     }
   ],
   "bridge_league": {
@@ -99,6 +114,15 @@
       "wins_awarded": 2,
       "home_points": 628904733,
       "opp_points": 883394898,
+      "winner": "opp",
+      "source": "bridge_daily_battle_info"
+    },
+    {
+      "day": "thu",
+      "stage_num": 4,
+      "wins_awarded": 2,
+      "home_points": 1155726020,
+      "opp_points": 1792892774,
       "winner": "opp",
       "source": "bridge_daily_battle_info"
     }

@@ -1,22 +1,23 @@
 {
   "accepted": true,
   "account": "p1mp",
-  "archive_commit": "c2f9de4271e9897aaddd5deefef9b0b4d9e99879",
-  "archive_path": "runs/2027-01-02/EC3DF925-A495-410D-B10D-12D696AE33A3/p1mp",
+  "archive_commit": "0728980fe5e81f4ad14e9da8ae8d9cb3cde73e15",
+  "archive_path": "runs/2027-01-02/ECB4C280-8F09-47FF-9081-7E205A441701/p1mp",
   "capture": {
     "account": "p1mp",
     "capture_mode": "bridge",
     "captured_tabs": [
-      "wed"
+      "thu"
     ],
     "ocr_backend": "bridge-direct",
     "partial_week": true,
-    "sealed_at": "2026-12-31T09:00:31.265892+00:00",
-    "site_source_commit": "7d18792c8bdadb5c52fff2ad2c4968d829e6371b",
+    "sealed_at": "2027-01-01T09:00:30.751451+00:00",
+    "site_source_commit": "07b9caa2fb5f02a51dd97fe9e53ad78d7beb0b9a",
     "verified_tabs": [
       "mon",
       "tue",
-      "wed"
+      "wed",
+      "thu"
     ],
     "week": "2027-01-02",
     "worker_sha256": "57d376f3f7f294f69938fcd275b9e532f281695b4f489c4e6a95ee2fa23ece18",
@@ -26,7 +27,7 @@
   "capture_mode": "bridge",
   "chunks": [],
   "evidence_file": "bridge-evidence.json",
-  "job_id": "EC3DF925-A495-410D-B10D-12D696AE33A3",
+  "job_id": "ECB4C280-8F09-47FF-9081-7E205A441701",
   "purpose": "capture",
   "repository": "git@github.com:JeffxLabs/P1MP-VS.git",
   "requested_accounts": [
