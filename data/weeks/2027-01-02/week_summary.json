@@ -12,10 +12,10 @@
   },
   "status": "in_progress",
   "live_tabs": [],
-  "captured_at_server": "2027-01-01T07:00:30-02:00",
+  "captured_at_server": "2027-01-02T07:00:31-02:00",
   "capture_window_server": [
     "2026-12-29T07:00:31-02:00",
-    "2027-01-01T07:00:30-02:00"
+    "2027-01-02T07:00:31-02:00"
   ],
   "captured_at_approximate": false,
   "snapshots": {
@@ -38,41 +38,47 @@
       "at": "2027-01-01T07:00:30-02:00",
       "source": "capture log",
       "approximate": false
+    },
+    "fri": {
+      "at": "2027-01-02T07:00:31-02:00",
+      "source": "capture log",
+      "approximate": false
     }
   },
   "score": {
     "home": 0,
-    "opp": 7
+    "opp": 9
   },
-  "wins_remaining": 6,
+  "wins_remaining": 4,
   "decided": "opp",
   "leading_live": {},
   "total_wins": 13,
   "wins_to_clinch": 7,
   "weekly_points": {
-    "home": 3528741567,
-    "opp": 4737686731
+    "home": 4074076863,
+    "opp": 5513174565
   },
   "official_points": null,
   "quota": 11400000,
   "home_quota": {
-    "met": 86,
-    "near": 1,
-    "below": 11,
+    "met": 89,
+    "near": 0,
+    "below": 9,
     "members": 98,
-    "left": 0,
+    "left": 1,
     "zero_points": 2,
     "new_members": 1
   },
   "roster": {
     "members": 98,
     "source": "query_public_info+memberDic",
-    "captured_at_server": "2027-01-01T07:00:30-02:00",
+    "captured_at_server": "2027-01-02T07:00:31-02:00",
     "snapshot_days": [
       "tue",
       "wed",
       "thu",
-      "fri"
+      "fri",
+      "sat"
     ]
   },
   "stages": [
@@ -180,18 +186,26 @@
       "day": "fri",
       "stage": 5,
       "wins": 2,
-      "status": "pending",
-      "home_points": 0,
-      "opp_points": 0,
-      "home_players": 0,
-      "opp_players": 0,
-      "winner": null,
-      "margin": 0,
-      "home_share": null,
-      "home_top10_share": null,
-      "home_median": 0,
-      "mvp_home": null,
-      "mvp_opp": null
+      "status": "final",
+      "home_points": 545335296,
+      "opp_points": 775487834,
+      "home_players": 91,
+      "opp_players": 100,
+      "winner": "opp",
+      "margin": 230152538,
+      "home_share": 41.29,
+      "home_top10_share": 26.2,
+      "home_median": 4929619,
+      "mvp_home": {
+        "player": "JimmyJam",
+        "points": 26890164,
+        "rank": 1
+      },
+      "mvp_opp": {
+        "player": "Dalе🖕",
+        "points": 25868019,
+        "rank": 2
+      }
     },
     {
       "day": "sat",
@@ -250,7 +264,7 @@
         "live": false
       },
       "fri": {
-        "rows": 0,
+        "rows": 191,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -268,7 +282,7 @@
         "live": false
       },
       "week": {
-        "rows": 202,
+        "rows": 203,
         "contiguous": true,
         "points_descending": true,
         "missing_points": 0,
@@ -278,40 +292,49 @@
       }
     },
     "checksum": {
-      "exact": 200,
-      "mismatch": 4
+      "exact": 199,
+      "mismatch": 5,
+      "left": 1
     },
     "checksum_issues": [
       {
+        "player": "JONY-DER-FÜHRER",
+        "tag": "P1MP",
+        "weekly": 6104887,
+        "sum_days": 44218300,
+        "diff": -38113413,
+        "status": "mismatch"
+      },
+      {
         "player": "WinterSoldier🦾",
         "tag": "Myth",
-        "weekly": 45990711,
+        "weekly": 53181759,
         "sum_days": 0,
-        "diff": 45990711,
+        "diff": 53181759,
+        "status": "mismatch"
+      },
+      {
+        "player": "Manu-Sentry",
+        "tag": "Myth",
+        "weekly": 22093923,
+        "sum_days": 0,
+        "diff": 22093923,
         "status": "mismatch"
       },
       {
         "player": "Manu-War",
         "tag": "Myth",
         "weekly": 19330688,
-        "sum_days": 0,
-        "diff": 19330688,
-        "status": "mismatch"
-      },
-      {
-        "player": "Manu-Sentry",
-        "tag": "Myth",
-        "weekly": 18179550,
-        "sum_days": 37510238,
-        "diff": -19330688,
+        "sum_days": 41424611,
+        "diff": -22093923,
         "status": "mismatch"
       },
       {
         "player": "Xiadz",
         "tag": "Myth",
         "weekly": 7617806,
-        "sum_days": 53608517,
-        "diff": -45990711,
+        "sum_days": 60799565,
+        "diff": -53181759,
         "status": "mismatch"
       }
     ]
